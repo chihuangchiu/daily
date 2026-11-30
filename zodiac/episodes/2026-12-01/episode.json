@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-01",
+ "weather": {
+  "city": "台北",
+  "summary": "晴到多雲，清晨偏涼約 16°C，早晚溫差大"
+ },
+ "sky": "月亮與火星同在處女座，射手座太陽三分相牡羊座土星",
+ "opening": "大家週二早安，我是卡卡夫人！今天是十二月第一天，台北晴到多雲，清晨偏涼，記得加件外套。十二月你最期待什麼？留言告訴我！今天月亮在處女座，十二星座運勢，從第十二名倒數！",
+ "open_scene": "雙手放鬆擺在桌上，說到十二月時開心地微笑，輕輕點頭",
+ "signs": [
+  {"rank": 12, "key": "pisces", "love": 2, "work": 1, "money": 1, "color": "薰衣紫", "hex": "#b497d6", "num": "12",
+   "tip": "別人的話別太往心裡去，先顧好自己。", "say": "放寬心，先顧好自己。"},
+  {"rank": 11, "key": "gemini", "love": 2, "work": 1, "money": 3, "color": "檸檬黃", "hex": "#fff44f", "num": "23",
+   "tip": "訊息一下湧進來，先挑重要的回。", "say": "挑重要的，先回覆。"},
+  {"rank": 10, "key": "sagittarius", "love": 2, "work": 3, "money": 3, "color": "寶石藍", "hex": "#0f52ba", "num": "8",
+   "tip": "想做的事很多，先選一件做好。", "say": "選一件事，先做好。"},
+  {"rank": 9, "key": "aquarius", "love": 3, "work": 3, "money": 2, "color": "銀灰色", "hex": "#c0c0c0", "num": "17",
+   "tip": "人緣慢慢回溫，主動傳個訊息吧。", "say": "主動問候，好感加分。"},
+  {"rank": 8, "key": "aries", "love": 2, "work": 4, "money": 3, "color": "酒紅色", "hex": "#8b1e3f", "num": "27",
+   "tip": "工作效率不錯，說話記得放軟。", "say": "做事快，說話軟。"},
+  {"rank": 7, "key": "cancer", "love": 3, "work": 3, "money": 3, "color": "珍珠白", "hex": "#f0ead6", "num": "4",
+   "tip": "和家人聊聊天，心情會更踏實。", "say": "和家人聊聊，更踏實。"},
+  {"rank": 6, "key": "scorpio", "love": 4, "work": 4, "money": 3, "color": "葡萄紫", "hex": "#6f2da8", "num": "13",
+   "tip": "直覺很準，適合整理手邊計畫。", "say": "相信直覺，整理計畫。"},
+  {"rank": 5, "key": "libra", "love": 5, "work": 4, "money": 4, "color": "蜜桃粉", "hex": "#ffcba4", "num": "24",
+   "tip": "金星木星來幫忙，合作談事很順！", "say": "找人合作，事半功倍！"},
+  {"rank": 4, "key": "capricorn", "love": 4, "work": 4, "money": 4, "color": "咖啡棕", "hex": "#6f4e37", "num": "10",
+   "tip": "腳踏實地有回報，努力被看見！", "say": "踏實做事，有回報！"},
+  {"rank": 3, "key": "leo", "love": 5, "work": 4, "money": 5, "color": "金橙色", "hex": "#f4a300", "num": "19",
+   "tip": "木星在你家，自信和財運都在線！", "say": "自信財運，都在線！"},
+  {"rank": 2, "key": "taurus", "love": 5, "work": 5, "money": 4, "color": "森林綠", "hex": "#228b22", "num": "16",
+   "tip": "月亮三分你，做事順心又有效率！", "say": "順心順手，效率高！"},
+  {"rank": 1, "key": "virgo", "love": 5, "work": 5, "money": 5, "color": "海軍藍", "hex": "#1f3a68", "num": "3",
+   "tip": "月亮火星在你家，行動力滿分！", "say": "行動力，今天滿分！"}
+ ],
+ "bonus": [
+  {
+   "chip": "今日開運美食",
+   "title": "熱豆漿配饅頭",
+   "lines": ["處女月亮，樸實早餐最旺", "清晨偏涼，喝熱的暖身子"],
+   "say": "最後是卡卡夫人的開運推薦！早餐來杯熱豆漿配饅頭，簡單暖心又招好運！",
+   "img_prompt": "a cozy breakfast on a warm wooden table: a steaming white ceramic bowl of hot soy milk next to two fluffy white steamed buns in a small bamboo steamer, a few soybeans scattered nearby, gentle steam rising, by a window showing a cool clear morning sky with a soft rising sun and a tiny glowing half moon. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  },
+  {
+   "chip": "今日開運小習慣",
+   "title": "整理桌面五分鐘",
+   "lines": ["處女月亮，整齊帶來好運", "清掉雜物，新的月更順"],
+   "say": "十二月第一天，花五分鐘整理桌面吧！處女座月亮愛整齊，清爽開局好運來！",
+   "img_prompt": "a neat and tidy wooden desk by a window, a small potted green plant, a short stack of plain books with blank covers, a pen holder with a few pencils, a small woven storage box, a softly glowing desk lamp, a clean empty space in the middle of the desk, morning light streaming through the window. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  }
+ ]
+}

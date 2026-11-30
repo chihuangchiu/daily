@@ -443,7 +443,13 @@ def sub_layer(text):
     im = mk(text)
     if im.width - pad <= CARD_W or len(text) <= 10: return fit_width(im, CARD_W + pad)
     cut = (len(text) + 1) // 2
-    a, b = mk(text[:cut]), mk(text[cut:]); y2 = a.height - 48
+    commas = [i for i, ch in enumerate(text) if ch in "，、"]
+    if commas:                                  # break at the comma nearest the middle, never start line 2 with punctuation
+        i = min(commas, key=lambda k: abs(k + 0.5 - len(text) / 2))
+        top, bot = text[:i], text[i + 1:]
+    else:
+        top, bot = text[:cut], text[cut:]
+    a, b = mk(top), mk(bot); y2 = a.height - 48
     out = Image.new("RGBA", (max(a.width, b.width), y2 + b.height), (0, 0, 0, 0))
     out.alpha_composite(a, ((out.width - a.width) // 2, 0)); out.alpha_composite(b, ((out.width - b.width) // 2, y2))
     return fit_width(out, CARD_W + pad)

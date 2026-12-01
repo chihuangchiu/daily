@@ -21,13 +21,13 @@
 確切的 UTC 時間一律用 `python3 pipeline/tools/slots.py D1 D2 …`（範圍內每一天都列上）算，把印出的時間當作 integrationSchedulePostTool 的 date。排程時若該時間已過，改用現在加 10 分鐘。
 
 ## 每支影片的規格
-直式 720x1280、約 120 秒（最終 112–128 秒）、旁白與字幕都用該頻道的語言；開場先播 Calywood 做成的 5 秒動態片段（人物有真實、自然的動作，最後一格就是開場圖），接著無縫接到開場圖本身（人物在時代場景中、正面、長相依真實照片），章節裡再放 4–5 張 Image MCP 示意圖（每一章至少一張；RUNBOOK 4b、4c、4d、4e）。同一語言的 YouTube 與 Facebook 用同一支影片。
+直式 720x1280、約 165 秒（2 分 45 秒；最終 158–172 秒，Nathan 2026-12-01）、旁白與字幕都用該頻道的語言；開場先播 Calywood 做成的 5 秒動態片段（人物有真實、自然的動作，最後一格就是開場圖），接著無縫接到開場圖本身（人物在時代場景中、正面、長相依真實照片），章節裡再放 5–6 張 Image MCP 示意圖（每一章至少一張；RUNBOOK 4b、4c、4d、4e）。同一語言的 YouTube 與 Facebook 用同一支影片。
 
 ## 旁白語音：Gemini TTS（細節照 RUNBOOK 0b「Narration voice: Gemini TTS」）
 - 六種語言都用 Gemini_TTS 的 generate_speech：voice Kore、model gemini-2.5-flash-tts、format wav、language 依 plan.json（cmn-tw／en-US／es-ES／pt-BR／ja-JP／de-DE）。
 - 流程：`python3 pipeline/narrate.py EP --gemini-plan` 產生 EP/tts/plan.json → 每一段呼叫 generate_speech（text、style、language、voice、model、format 照 plan.json；外語可用 RUNBOOK 0b 記錄的短 style），用 `curl -sSf -o EP/tts/<id>.wav` 下載（各段可一次送出多個呼叫）→ 逐段檢查（見下）→ `python3 pipeline/narrate.py EP --gemini` → `rm -rf EP/check` 後 `python3 pipeline/render.py EP sheet` 檢查 → `pipeline/build.sh EP video`。
 - 語氣：第一句鉤子用和後面一樣明快的語速、帶真心的驚訝與讚嘆；之後明快緊湊的說書語調。絕不事後把音檔加速（不要 atempo、不要調 speed）。
-- 長度只靠稿子長短：--gemini 印出的長度不在 112–128 秒就刪或補句子，改完重跑 --gemini-plan，只重新合成文字有變的段落（比對 text），再跑 --gemini。各語言合適的字數看 RUNBOOK 0b 最新的實測紀錄。
+- 長度只靠稿子長短：--gemini 印出的長度不在 158–172 秒就刪或補句子，改完重跑 --gemini-plan，只重新合成文字有變的段落（比對 text），再跑 --gemini。各語言合適的字數看 RUNBOOK 0b 最新的實測紀錄。
 - Gemini 出錯檢查：每支都跑 `python3 pipeline/tools/gemini_check.py EP <lang>`（sherpa-onnx Whisper base 模型放在 /home/claude/models/sherpa-onnx-whisper-base，沒有就從 k2-fsa 的 asr-models release 下載 sherpa-onnx-whisper-base.tar.bz2），標 <<< 或 SLOW 的段落用 `pipeline/tools/halves.sh <lang> EP/tts/<id>.wav` 檢查前後半（halves.sh 需要 /tmp/claude-0/s/asr1.py，見 RUNBOOK 0b），有重複、念出 style 或多加字就重新合成；同一段失敗兩次，就把那句和前後句用逗號接成一段。人名或數字念錯就改寫該句重合成。
 - spoken 欄位寫正確的字（數字可用該語言的文字或中文數字），不要用同音字技巧。
 - 備案：Gemini TTS 試了 3 次、間隔合計超過 5 分鐘仍找不到，或某段重試 3 次仍失敗，那一支改用本機語音（`pipeline/build.sh EP check`，語速 0.92–1.10），照常排程，並在完成訊息註明「這支用本機語音」。
@@ -43,7 +43,7 @@
 end 場景旁白依序：
 1. 兩行合成一句、念出頻道名稱（第一行以逗號結尾）：中「這裡是「今天，誰改變了世界」，」＋「M月D日，我們記得某某。」（spoken 不要「」）；英 "This is Who Changed the World Today," ＋ "and on <Month D>, we remember <name>."；西 "Esto es Quién cambió el mundo hoy," ＋ "y este D de <mes>, recordamos a <name>."；葡 "Aqui é Quem mudou o mundo hoje," ＋ "e neste D de <mês>, lembramos de <name>."；日「こちらは『今日、世界を変えたのは誰』、」＋「M月D日、<name>を思い出します。」；德 "Das ist Wer hat heute die Welt verändert," ＋ "und am D. <Monat> erinnern wir an <name>."
 2. 訂閱分享明天見：中「喜歡這個故事，記得追蹤訂閱、分享給朋友，我們明天見！」；英 "If you enjoyed this story, subscribe and share. See you tomorrow!"；西 "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"；葡 "Se gostou, inscreva-se e compartilhe. Até amanhã!"；日「気に入ったら、チャンネル登録と共有を。また明日！」；德 "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
-這些都算進 112–128 秒；放不下時先刪支線內容，真的放不下才省略訂閱分享句並在完成訊息說明。畫面不另加文字或圖示。
+這些都算進 158–172 秒；放不下時先刪支線內容，真的放不下才省略訂閱分享句並在完成訊息說明。畫面不另加文字或圖示。
 
 ## 人物與共用
 - 中文版選題：優先台灣歷史，其次影響世界的偉人（RUNBOOK 第 2 步的規則）。
@@ -76,8 +76,9 @@ end 場景旁白依序：
 5. 範圍內所有頻道都已經排好、沒有任何需要做的事：不發任何通知，也不要用 SendUserMessage，直接結束。
 
 ## 長度
-- 中文：約 7 個場景、約 40 行：鉤子＋開場 → 4 章 → 今天的影響＋一個問題 → 片尾；用 Gemini 時 spoken 約 420–440 字（不含標點）。其他語言照 RUNBOOK 0b 記錄的字數。寧可刪支線也不要加速。
-- narrate.py --gemini 印出的長度要在 112–128 秒；build.sh video 後用 ffprobe 再確認，達到或超過 180 秒絕不發布。
+- 目標約 165 秒（2:45，Nathan 2026-12-01 從 120 秒改長）。多出的時間用來把故事講得更完整（多一章、多一些具體細節與轉折），不是放慢語速或拉長停頓。
+- 中文：約 9 個場景、約 55 行：鉤子＋開場 → 5 章 → 今天的影響＋一個問題 → 片尾；用 Gemini（主體用快速 style）時 spoken 約 650 字（不含標點）。其他語言照 RUNBOOK 0b 的 165 秒起始字數（en ~2000、es ~2100、pt ~1950、ja ~950、de ~2050 字元），頭幾次實測後修正。寧可刪支線也不要加速。
+- narrate.py --gemini 印出的長度要在 158–172 秒；build.sh video 後用 ffprobe 再確認，達到或超過 180 秒絕不發布（YouTube Shorts 上限）。
 
 ## 影片畫面
 - 每一格左上角的頁首是該頻道名稱、右上角是 D 的 MM.DD，由 render.py 依 lang 自動處理。用 Read 檢查 sheet 時順便確認頁首文字。
@@ -91,7 +92,7 @@ end 場景旁白依序：
   2. Calywood generate_video_from_image，**model 一律用 "minimax"**（Nathan 2026-11-10；MiniMax H3，5 秒 720p NT$15，送出時鎖價、失敗不收費）：image_url 用起始圖的下載網址，last_frame_url 用開場圖的下載網址，duration 5、resolution 720p；英文 prompt（MiniMax 必填）描述從起始姿勢到最後姿勢的自然動作，加一兩個背景小動作，結尾寫「Natural, realistic body motion; the camera stays almost still. Silent, no music. Keep the hand-drawn sepia ink-wash style and colours exactly as in the images. No text.」。不要以鏡頭推近為主要動作；不要寫 blink。不要用 generate_video 或 generate_video_multimodal。
   3. 用 get_task 每 30 秒查一次（最多等 10 分鐘）。下載用 get_task 回傳的影片連結；工作區連不到那個網址時，改用 `https://storage.googleapis.com/alchemy-dance-media-cacafly-nathan-project/videos/<task_id>.mp4`（403 代表還沒好，每分鐘試一次，最多 10 分鐘；下載迴圈在單次指令裡跑完，timeout 設 600000 毫秒）。存成 opening.mp4，ffprobe 確認至少 4.9 秒，抽 1.0、2.5、4.0 秒與最後一格和開場圖並排檢查（同一個人、動作自然、色調一致、最後一格和開場圖相同）。不合格或失敗就修改 prompt 重送（同一人物 MiniMax 最多 3 次；「copyright restrictions」直接重送）。MiniMax 3 次都不行，才不帶 model（預設 Seedance）再試一次，並在完成訊息註明。
   4. title data 加 "video": "opening.mp4", "video_secs": 5, "video_align": "end"（保留 image 與 image_shift）。render.py 會在片段最後 0.8 秒把畫面漸漸融合成開場圖，最後一格就是開場圖本身，接到靜態圖不會跳（Nathan 2026-11-16；RUNBOOK 4d 第 5 步）。最後一格和開場圖只有些微差異可以接受；姿勢或構圖明顯不同仍要重做。
-- 章節示意圖 4–5 張（4c）：create-image，size 1536x1024、quality high、png，prompt 結尾加 STYLE；畫故事的關鍵時刻、地點、物件，四章每章至少一張，「今天的影響」可再放一張。人物出現時只用背影或遠景（膚色、髮型符合真實人物）。存成 img1.png … img5.png，各放在 stack 場景自己的一個 phase：{type:"image", src, caption}（中文 16 字內、外語約 32 字元內），旁邊最多一行短文字，每張至少停留 2 行字幕。
+- 章節示意圖 5–6 張（4c）：create-image，size 1536x1024、quality high、png，prompt 結尾加 STYLE；畫故事的關鍵時刻、地點、物件，五章每章至少一張，「今天的影響」可再放一張。人物出現時只用背影或遠景（膚色、髮型符合真實人物）。存成 img1.png … img5.png，各放在 stack 場景自己的一個 phase：{type:"image", src, caption}（中文 16 字內、外語約 32 字元內），旁邊最多一行短文字，每張至少停留 2 行字幕。
 - 下載網址用 curl 存檔，再用 Read 逐張檢查：不得有文字、扭曲的手或臉、臉和照片不像、像照片的寫實感、色調不一致、時代錯置或不當內容（16 世紀的儀器不要畫成望遠鏡之類），不合格就重產（每張最多 3 次）。
 - 產圖或片段失敗就停止（Nathan 2026-10-20）：某一位人物的開場圖、起始圖、開場片段做不出來，或章節圖做不到至少 4 張（「用照片畫臉」做不到不算失敗，改用背影版即可；現代名人因 copyright 被拒時可先換人一次），用到這位人物的影片就不製作、不上傳、不排程、不記 covered，而且整次執行停在這裡；已經排好的保留。立刻用 PushNotification 通知 Nathan（內容用 <routine_summary> 包起來），第一句寫「M/D 的歷史影片因產圖失敗而停止，沒有排程」（起始圖或片段失敗就寫「因開場片段失敗」），接著寫哪一項失敗、確切錯誤訊息、已選好的人物與題目，以及範圍內各天哪些頻道已排好；若是工具沒連上，提醒他到 Customize → Connectors 重新連線。
 

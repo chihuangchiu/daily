@@ -422,7 +422,7 @@ def gemini_assemble(ep, ep_dir):
     wavfile.write(os.path.join(ep_dir, "narration.wav"), SR, (audio * 32767).astype(np.int16))
     json.dump(dict(total=round(t, 3), speed=1.0, engine="gemini", scenes=timeline),
               open(os.path.join(ep_dir, "timeline.json"), "w"), ensure_ascii=False, indent=1)
-    note = "" if 112 <= t <= 128 else "  WARNING: outside 112-128 s, lengthen/shorten the script"
+    note = "" if 158 <= t <= 172 else "  WARNING: outside 158-172 s, lengthen/shorten the script"
     print(f"narration {t:.1f}s (gemini, no tempo change){note}")
 
 

@@ -6,7 +6,7 @@ set -euo pipefail
 EP="$(cd "$1" && pwd)"
 MODE="${2:-video}"
 HERE="$(cd "$(dirname "$0")" && pwd)"
-TARGET="${TARGET:-120}"
+TARGET="${TARGET:-165}"
 
 if [ "$MODE" = "check" ]; then
   python3 "$HERE/narrate.py" "$EP" --target "$TARGET"

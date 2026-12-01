@@ -61,10 +61,14 @@ same time as the Japanese YouTube post (Tokyo 07:00; slots.py lists it as "ja YT
 - Generic rule for any language with a FB page: one upload, one integrationSchedulePostTool call with YouTube + FB, FB content = plain
   title line + blank line + article + hashtags without #Shorts. slots.py lists every channel id per language.
 
-## 0b. Length, hook and on-screen text (Nathan 2026-10-22) — overrides the older numbers below
-- **Length: about 120 s** (TARGET=120 is now build.sh's default). Final video 112–128 s; speed in check 0.92–1.10.
-  Narration size: Chinese ~460–500 characters (~40–45 lines, 7 scenes: hook/title → 4 chapters → legacy + question →
-  end); English ~300–320 words; Spanish/Portuguese ~280–310; German ~270–290; Japanese ~600 characters.
+## 0b. Length, hook and on-screen text (Nathan 2026-10-22; length changed 2026-12-01) — overrides the older numbers below
+- **Length: about 165 s (2:45)** (Nathan 2026-12-01; TARGET=165 is build.sh's default). Final video 158–172 s, and never
+  180 s or more (YouTube Shorts limit); speed in check 0.92–1.10. Structure: ~9 scenes, ~55 lines: hook/title → 5 chapters
+  → legacy + question → end; 5–6 chapter images (each chapter at least one).
+  Starting sizes for Gemini Kore, scaled ×1.35 from the 120 s measurements below (correct them from the first runs and
+  note the real numbers here): zh ~650 spoken characters with the fast body style; en ~2000 characters (spoken field incl.
+  spaces/punctuation); es ~2100; pt ~1950 (pt reads slow); ja ~950; de ~2050.
+  The "Measured script sizes" lines below are for the old 120 s target: multiply by ~1.35.
   Keep the strongest 4 chapters; drop side facts rather than speeding up.
 - **Hook in the first 2 seconds.** Line 0 of the title scene is a spoken hook: the single most surprising or emotional
   fact, said in under ~2 s (Chinese ≤ 16 characters, English ≤ 10 words), e.g. 「他一個人，讓全歐洲為鋼琴瘋狂。」 /
@@ -106,7 +110,7 @@ same time as the Japanese YouTube post (Tokyo 07:00; slots.py lists it as "ja YT
   (the Chinese video also goes to Facebook, hence 追蹤訂閱); en "If you enjoyed this story, subscribe and share. See you
   tomorrow!"; es "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"; pt "Se gostou, inscreva-se e compartilhe.
   Até amanhã!"; ja 「気に入ったら、チャンネル登録と共有を。また明日！」; de "Wenn's dir gefällt, abonniere und teile. Bis
-  morgen!" It costs ~3.5–4 s and must fit the 112–128 s rule: cut a side sentence first, never speed up; drop the line
+  morgen!" It costs ~3.5–4 s and must fit the 158–172 s rule: cut a side sentence first, never speed up; drop the line
   only if it truly does not fit (say so in the report). No extra on-screen text or like/bell icons.
 - **sherpa-onnx < 2** (requirements.txt): 2.0.0 skips almost every English word as OOV with the Kokoro lexicon
   (log full of "OOV word skipped", English narration half as long). Found 2026-10-24.

@@ -1,0 +1,463 @@
+{
+ "date": "2026-12-13",
+ "mmdd": "12.13",
+ "lang": "es",
+ "person": "Heinrich Heine",
+ "event": "nacimiento (1797, Düsseldorf, Alemania)",
+ "title": "Heine: donde queman libros, acaban quemando personas | Hace 229 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Donde queman libros, acaban quemando personas.",
+    [
+     "¿Quién cambió el mundo hoy? 13 de diciembre.",
+     "¿Quién cambió el mundo hoy? Trece de diciembre."
+    ],
+    [
+     "Un día como hoy, hace 229 años, en Düsseldorf,",
+     "Un día como hoy, hace doscientos veintinueve años, en Düsseldorf,"
+    ],
+    "nació el poeta alemán Heinrich Heine, de familia judía;",
+    "y algo que escribió con veintipocos años se cumpliría."
+   ],
+   "data": {
+    "hook": "Donde queman libros,\nqueman personas",
+    "sub": "1797  ──  2026",
+    "sub_at": 2,
+    "name": "Heine",
+    "name_years": "Heinrich Heine · 1797 – 1856",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.4,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  El hijo del pañero",
+   "lines": [
+    "De niño lo llamaban Harry; su padre vendía telas;",
+    "probó el comercio y el derecho, pero amaba la poesía;",
+    "con veintipocos años, escribió una tragedia, Almansor;",
+    "en ella, se quema el Corán en una plaza de Granada,",
+    "y un personaje, Hassan, dice: Eso fue solo un preludio;",
+    "donde queman libros, acaban quemando también personas.",
+    [
+     "En 1825, se bautizó como cristiano;",
+     "En mil ochocientos veinticinco, se bautizó como cristiano;"
+    ],
+    "lo llamó su billete de entrada a la cultura europea."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Hijo de un pañero, Düsseldorf"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Almansor",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Una tragedia escrita en 1820–21",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "text": "Queman libros",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "→ queman personas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "1825",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Billete a la cultura europea",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  El Libro de los cantares",
+   "lines": [
+    [
+     "En 1827, su Libro de los cantares lo hizo famoso;",
+     "En mil ochocientos veintisiete, su Libro de los cantares lo hizo famoso;"
+    ],
+    "un poema habla de Loreley, una roca junto al Rin,",
+    "donde el canto de una doncella estrella las barcas.",
+    [
+     "En 1837, Friedrich Silcher le puso música,",
+     "En mil ochocientos treinta y siete, Friedrich Silcher le puso música,"
+    ],
+    "y se volvió una canción popular en toda Alemania;",
+    ["Schubert y Schumann musicalizaron otros poemas.", "Schubert y Schumann musicalizaron otros poemas suyos."]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1827",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Libro de los cantares",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "La roca de Loreley, sobre el Rin"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "1837",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Música de Friedrich Silcher",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Schubert · Schumann",
+        "style": "huge",
+        "size": 70,
+        "color": "red"
+       },
+       {
+        "text": "Canciones con sus poemas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Rumbo a París",
+   "lines": [
+    [
+     "En 1831, fue a París a escribir para un diario alemán;",
+     "En mil ochocientos treinta y uno, fue a París a escribir para un diario alemán;"
+    ],
+    [
+     "en 1835, la Confederación Germánica vetó sus escritos,",
+     "en mil ochocientos treinta y cinco, la Confederación Germánica vetó sus escritos,"
+    ],
+    "y quedó como un exiliado que no podía volver a casa."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Llegada a París, 1831"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Exilio",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Sus escritos, vetados en 1835",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Un cuento de invierno",
+   "lines": [
+    [
+     "En 1843, por fin visitó a su madre en Hamburgo;",
+     "En mil ochocientos cuarenta y tres, por fin visitó a su madre en Hamburgo;"
+    ],
+    [
+     "en 1844 publicó Alemania. Un cuento de invierno,",
+     "en mil ochocientos cuarenta y cuatro publicó Alemania, un cuento de invierno,"
+    ],
+    "un largo poema que ridiculiza la censura con humor."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "De vuelta en invierno, 1843"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1844",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Alemania. Un cuento de invierno",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  La tumba de colchones",
+   "lines": [
+    [
+     "En 1848, enfermó y pasó ocho años en cama;",
+     "En mil ochocientos cuarenta y ocho, enfermó y pasó ocho años en cama;"
+    ],
+    "la llamaba su tumba de colchones;",
+    "dictando a secretarios, siguió escribiendo poemas;",
+    [
+     "el 17 de febrero de 1856, murió en París.",
+     "el diecisiete de febrero de mil ochocientos cincuenta y seis, murió en París."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "8 años",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "En cama",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "La «tumba de colchones»"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1856",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Murió en París",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Después del fuego",
+   "lines": [
+    [
+     "El 10 de mayo de 1933, los nazis quemaron libros en Berlín,",
+     "El diez de mayo de mil novecientos treinta y tres, los nazis quemaron libros en Berlín,"
+    ],
+    "y entre ellos ardieron los libros de Heine;",
+    "luego, los nazis asesinaron a millones de judíos,",
+    "y su frase se volvió una profecía.",
+    "Hoy, bajo esa plaza, hay una sala de estantes vacíos,",
+    "y junto a ella se cita la frase de Heine;",
+    "si vinieran a quemar libros, ¿cuál salvarías tú?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1933",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Quema de libros en Berlín",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Una profecía",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "La biblioteca vacía, Berlín"
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "bg": {
+       "char": "?",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si vinieran a quemar libros,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       },
+       {
+        "text": "¿cuál salvarías tú?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 13 de diciembre, recordamos a Heinrich Heine.",
+     "y este trece de diciembre, recordamos a Heinrich Heine."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Heine",
+    "years": "1797 – 1856"
+   }
+  }
+ ]
+}

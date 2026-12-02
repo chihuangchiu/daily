@@ -1,0 +1,435 @@
+{
+ "date": "2026-12-07",
+ "mmdd": "12.07",
+ "lang": "en",
+ "person": "Theodor Schwann",
+ "event": "born (1810, Neuss, Germany)",
+ "title": "Schwann: One Dinner Chat Revealed What All Life Is Made Of | Born 216 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "One dinner chat revealed what all life is built from!",
+    [
+     "Who changed the world today? December 7.",
+     "Who changed the world today? December seventh."
+    ],
+    [
+     "216 years ago today,",
+     "Two hundred and sixteen years ago today,"
+    ],
+    "in Neuss, Germany,",
+    "the biologist Theodor Schwann was born."
+   ],
+   "data": {
+    "hook": "One dinner revealed\nwhat life is made of",
+    "sub": "1810  ──  2026",
+    "sub_at": 2,
+    "name": "Schwann",
+    "name_years": "Theodor Schwann · 1810 – 1882",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.31,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  The young assistant",
+   "lines": [
+    [
+     "In 1834, he earned his medical degree in Berlin,",
+     "In eighteen thirty-four, he earned his medical degree in Berlin,"
+    ],
+    [
+     "and became assistant to Johannes Müller.",
+     "and became assistant to Johannes Müller;"
+    ],
+    [
+     "In 1836, from the stomach lining,",
+     "in eighteen thirty-six, from the stomach lining,"
+    ],
+    "he drew out a substance that digests food,",
+    [
+     "and named it pepsin:",
+     "and named it pepsin,"
+    ],
+    "the first enzyme ever prepared from animal tissue."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Berlin, 1836: the hunt for pepsin"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1836",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "The first animal enzyme",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  Yeast is alive",
+   "lines": [
+    [
+     "In 1837, he studied the yeast used in brewing.",
+     "In eighteen thirty-seven, he studied the yeast used in brewing;"
+    ],
+    [
+     "Under the microscope, he showed that yeast cells are alive,",
+     "under the microscope, he showed that yeast cells are alive,"
+    ],
+    [
+     "and that fermentation is a process of life.",
+     "and that fermentation is a process of life;"
+    ],
+    [
+     "It was ahead of its time; Pasteur later proved him right.",
+     "it was far ahead of its time, and Louis Pasteur later proved him right."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Yeast: tiny living cells"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Alive",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Later proven by Pasteur",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  One dinner",
+   "lines": [
+    [
+     "In 1838, over dinner, the botanist Matthias Schleiden",
+     "In eighteen thirty-eight, over dinner, the botanist Matthias Schleiden"
+    ],
+    [
+     "told him that plant cells all have a nucleus.",
+     "told him that plant cells all have a nucleus;"
+    ],
+    [
+     "Schwann remembered seeing the same thing in animal cells.",
+     "Schwann remembered seeing the same thing in animal cells;"
+    ],
+    "were animals and plants built from the same building blocks?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "The 1838 dinner"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Nucleus",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "In animal cells too",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  The cell theory",
+   "lines": [
+    [
+     "In 1839, his book compared animal and plant tissues.",
+     "In eighteen thirty-nine, he published a book comparing animal and plant tissues;"
+    ],
+    [
+     "It showed that animals, like plants, are made of cells,",
+     "it showed that animals, like plants, are made of cells,"
+    ],
+    [
+     "so he and Schleiden became the founders of cell theory.",
+     "so he and Schleiden became the founders of cell theory;"
+    ],
+    "in that book, he also coined the word metabolism."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Plants and animals: the same cells"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Metabolism",
+        "style": "huge",
+        "size": 96,
+        "color": "red"
+       },
+       {
+        "text": "A word he coined",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Forty years in Belgium",
+   "lines": [
+    [
+     "In 1839, he became a professor of anatomy in Belgium,",
+     "In eighteen thirty-nine, he became a professor of anatomy in Belgium;"
+    ],
+    [
+     "in 1845, Britain's Royal Society gave him the Copley Medal,",
+     "in eighteen forty-five, Britain's Royal Society gave him the Copley Medal,"
+    ],
+    [
+     "and in 1848, he moved to Liège, where he taught for good.",
+     "and in eighteen forty-eight, he moved to Liège, where he taught for the rest of his career."
+    ],
+    [
+     "He described the cells that wrap around nerve fibers,",
+     "He described the cells that wrap around nerve fibers,"
+    ],
+    [
+     "now called Schwann cells.",
+     "now called Schwann cells;"
+    ],
+    [
+     "In 1878, Liège celebrated his forty years of teaching.",
+     "in eighteen seventy-eight, Liège celebrated his forty years of teaching;"
+    ],
+    [
+     "At Christmas 1881, visiting family, he had a stroke,",
+     "at Christmas eighteen eighty-one, visiting family, he had a stroke,"
+    ],
+    [
+     "and he died in Cologne on January 11, 1882.",
+     "and he died in Cologne on January eleventh, eighteen eighty-two."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1839",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Professor in Belgium",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Liège: the cells that wrap our nerves"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "until": 7,
+      "items": [
+       {
+        "text": "40",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Years of teaching",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "1882",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Died in Cologne",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Your answer",
+   "lines": [
+    [
+     "One dinner chat changed how we see life.",
+     "One dinner chat changed how we see life;"
+    ],
+    [
+     "Today, every biology textbook starts with one idea:",
+     "today, every biology textbook starts with one idea:"
+    ],
+    [
+     "all living things are made of cells.",
+     "all living things are made of cells,"
+    ],
+    "and scientists still study Schwann cells to help repair nerves.",
+    "His question for you:",
+    "One look through a microscope: what would you want to see?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "text": "Cells",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "The building blocks of life",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "His question",
+        "style": "kicker"
+       },
+       {
+        "text": "One look through a microscope:",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       },
+       {
+        "text": "what would you want to see?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 7, we remember Theodor Schwann.",
+     "and on December seventh, we remember Theodor Schwann."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Schwann",
+    "years": "1810 – 1882"
+   }
+  }
+ ]
+}

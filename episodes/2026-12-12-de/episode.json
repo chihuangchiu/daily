@@ -1,0 +1,483 @@
+{
+ "date": "2026-12-12",
+ "mmdd": "12.12",
+ "lang": "de",
+ "person": "Guglielmo Marconi",
+ "event": "erstes transatlantisches Funksignal (1901, Signal Hill, Neufundland)",
+ "title": "Marconi: Drei leise Klicks über den Atlantik | Vor 125 Jahren",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Drei leise Klicks über den Atlantik. Oder doch nicht?",
+    [
+     "Wer hat heute die Welt verändert? Der 12. Dezember.",
+     "Wer hat heute die Welt verändert? Der zwölfte Dezember."
+    ],
+    [
+     "Heute vor 125 Jahren, am Signal Hill in Neufundland,",
+     "Heute vor hundertfünfundzwanzig Jahren, am Signal Hill in Neufundland,"
+    ],
+    "lauschte Guglielmo Marconi auf ein Signal."
+   ],
+   "data": {
+    "hook": "Drei leise Klicks\nüber den Atlantik",
+    "sub": "1901  ──  2026",
+    "sub_at": 2,
+    "name": "Marconi",
+    "name_years": "Guglielmo Marconi · 1874 – 1937",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.3,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Der Junge auf dem Dachboden",
+   "lines": [
+    [
+     "1874 in Bologna geboren,",
+     "Achtzehnhundertvierundsiebzig in Bologna geboren,"
+    ],
+    "las er von Hertz' unsichtbaren Wellen",
+    "und fragte sich: Tragen sie Nachrichten?",
+    "Auf dem Dachboden der Eltern baute er erste Geräte;",
+    [
+     "1895 schickte er ein Signal hinter einen Hügel,",
+     "achtzehnhundertfünfundneunzig schickte er ein Signal hinter einen Hügel,"
+    ],
+    [
+     "und ein Schuss von drüben meldete: »Es klappt!«",
+     "und ein Schuss von drüben meldete: Es klappt!"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1874",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Bologna, Italien",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Unsichtbare Wellen",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "Nachrichten ohne Draht?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Dachbodenlabor, Villa Griffone"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "1895: Signal hinter dem Hügel"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Ein Patent in London",
+   "lines": [
+    [
+     "Italien winkte ab; 1896 zog er nach London",
+     "Italien winkte ab; achtzehnhundertsechsundneunzig zog er nach London"
+    ],
+    "und bekam das weltweit erste Patent für Funktelegrafie;",
+    [
+     "1897 gründete er eine Funkfirma,",
+     "achtzehnhundertsiebenundneunzig gründete er eine Funkfirma,"
+    ],
+    [
+     "und 1899 funkte er über den Ärmelkanal.",
+     "und achtzehnhundertneunundneunzig funkte er über den Ärmelkanal."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1896",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Auf nach London",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "Weltweit erstes",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Patent für Funktelegrafie",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Über den Ärmelkanal, 1899"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Wette auf den Atlantik",
+   "lines": [
+    "Dann kam der Atlantik;",
+    "Experten meinten, die Erdkrümmung blockiere Wellen;",
+    "in Cornwall baute er einen riesigen Mastenring,",
+    [
+     "doch im September 1901 riss ihn ein Sturm um;",
+     "doch im September neunzehnhunderteins riss ihn ein Sturm um;"
+    ],
+    "mit einer Ersatzantenne fuhr er nach Neufundland."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Erdkrümmung",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Kommen die Wellen vorbei?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Die Station Poldhu, Cornwall"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Neufundland",
+        "style": "huge",
+        "size": 95,
+        "color": "red"
+       },
+       {
+        "text": "Über den Ozean",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  12. Dezember 1901",
+   "lines": [
+    "Dort riss der Wind einen Drachen fort,",
+    [
+     "ein zweiter hob 150 Meter Antennendraht.",
+     "ein zweiter hob hundertfünfzig Meter Antennendraht."
+    ],
+    [
+     "Am 12. Dezember, kurz nach Mittag, berichtete er,",
+     "Am zwölften Dezember, kurz nach Mittag, berichtete er,"
+    ],
+    "drei leise Klicks gehört zu haben: ein S im Morsecode,",
+    [
+     "aus England, rund 3.400 Kilometer entfernt.",
+     "aus England, rund dreitausendvierhundert Kilometer entfernt."
+    ],
+    "Doch nichts wurde aufgezeichnet;",
+    "nur sein Assistent hörte mit,",
+    "und manche Forscher zweifeln bis heute;",
+    [
+     "1902, auf dem Dampfer Philadelphia,",
+     "neunzehnhundertzwei, auf dem Dampfer Philadelphia,"
+    ],
+    [
+     "wurden Signale aus über 3.000 km auf Papier gedruckt.",
+     "wurden Signale aus über dreitausend Kilometern auf Papier gedruckt."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Drachen auf dem Signal Hill, 1901"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "· · ·",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "3.400 Kilometer entfernt",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "until": 8,
+      "items": [
+       {
+        "text": "Kein Beleg",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Nur sein Assistent hörte mit",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 8,
+      "items": [
+       {
+        "text": "1902",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Beweis auf Papierband",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Rettungsleine auf See",
+   "lines": [
+    "Bald funkten immer mehr Schiffe;",
+    [
+     "1909 teilte er den Nobelpreis mit Ferdinand Braun;",
+     "neunzehnhundertneun teilte er den Nobelpreis mit Ferdinand Braun;"
+    ],
+    [
+     "1912 funkte die sinkende Titanic um Hilfe,",
+     "neunzehnhundertzwölf funkte die sinkende Titanic um Hilfe,"
+    ],
+    [
+     "und die Carpathia rettete rund 700 Überlebende.",
+     "und die Carpathia rettete rund siebenhundert Überlebende."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1909",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Physik-Nobelpreis mit Braun",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Rettung durch die Carpathia, 1912"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Deine Antwort",
+   "lines": [
+    [
+     "Marconi starb 1937 in Rom;",
+     "Marconi starb neunzehnhundertsiebenunddreißig in Rom;"
+    ],
+    "Funk war nicht das Werk eines Mannes; viele halfen mit,",
+    "doch er machte ihn praxistauglich;",
+    "Handys und WLAN nutzen bis heute unsichtbare Wellen;",
+    "und welche drei Buchstaben würdest du senden?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Viele Hände",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Radio · Handy · WLAN",
+        "style": "huge",
+        "size": 60,
+        "color": "red"
+       },
+       {
+        "text": "Alles auf unsichtbaren Wellen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Und welche drei Buchstaben",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "würdest du senden?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 12. Dezember erinnern wir an Guglielmo Marconi.",
+     "und am zwölften Dezember erinnern wir an Guglielmo Marconi."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Marconi",
+    "years": "1874 – 1937"
+   }
+  }
+ ]
+}

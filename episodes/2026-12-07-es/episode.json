@@ -1,0 +1,444 @@
+{
+ "date": "2026-12-07",
+ "mmdd": "12.07",
+ "lang": "es",
+ "person": "Theodor Schwann",
+ "event": "nacimiento (1810, Neuss, Alemania)",
+ "title": "Schwann: una cena reveló de qué está hecha la vida | Hace 216 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "¡Una cena reveló de qué está hecha toda la vida!",
+    [
+     "¿Quién cambió el mundo hoy? 7 de diciembre.",
+     "¿Quién cambió el mundo hoy? Siete de diciembre."
+    ],
+    [
+     "Un día como hoy, hace 216 años,",
+     "Un día como hoy, hace doscientos dieciséis años,"
+    ],
+    [
+     "en Neuss, Alemania,",
+     "en Nóis, Alemania,"
+    ],
+    [
+     "nació el biólogo Theodor Schwann.",
+     "nació el biólogo Teodor Shuan."
+    ]
+   ],
+   "data": {
+    "hook": "Una cena reveló de\nqué estamos hechos",
+    "sub": "1810  ──  2026",
+    "sub_at": 2,
+    "name": "Schwann",
+    "name_years": "Theodor Schwann · 1810 – 1882",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.31,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  El joven asistente",
+   "lines": [
+    [
+     "En 1834 se graduó en medicina en Berlín,",
+     "En mil ochocientos treinta y cuatro se graduó en medicina en Berlín,"
+    ],
+    [
+     "y fue asistente de Johannes Müller.",
+     "y fue asistente de Johannes Müller;"
+    ],
+    [
+     "En 1836, de la mucosa del estómago,",
+     "en mil ochocientos treinta y seis, de la mucosa del estómago,"
+    ],
+    "extrajo una sustancia que digiere los alimentos,",
+    [
+     "y la llamó pepsina:",
+     "y la llamó pepsina,"
+    ],
+    "la primera enzima obtenida de un tejido animal."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Berlín, 1836: la pepsina"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1836",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "La primera enzima animal",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  La levadura está viva",
+   "lines": [
+    [
+     "En 1837 estudió la levadura de la cerveza.",
+     "En mil ochocientos treinta y siete estudió la levadura de la cerveza;"
+    ],
+    [
+     "Con el microscopio, demostró que sus células están vivas,",
+     "con el microscopio, demostró que sus células están vivas,"
+    ],
+    [
+     "y que la fermentación es un proceso de la vida.",
+     "y que la fermentación es un proceso de la vida;"
+    ],
+    [
+     "Se adelantó a su tiempo; después Pasteur le dio la razón.",
+     "se adelantó a su tiempo, y más tarde Pasteur le dio la razón."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Levadura: células vivas"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Viva",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Pasteur le dio la razón",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Una cena",
+   "lines": [
+    [
+     "En 1838, durante una cena, el botánico Matthias Schleiden",
+     "En mil ochocientos treinta y ocho, durante una cena, el botánico Matías Shláiden"
+    ],
+    [
+     "le contó que las células de las plantas tienen núcleo.",
+     "le contó que las células de las plantas tienen núcleo;"
+    ],
+    [
+     "Schwann recordó haber visto lo mismo en células animales.",
+     "Shuan recordó haber visto lo mismo en células animales;"
+    ],
+    "¿y si animales y plantas estaban hechos de las mismas piezas?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "La cena de 1838"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Núcleo",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "También en células animales",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  La teoría celular",
+   "lines": [
+    [
+     "En 1839, su libro comparó tejidos animales y vegetales.",
+     "En mil ochocientos treinta y nueve, su libro comparó tejidos animales y vegetales;"
+    ],
+    [
+     "Mostró que animales y plantas están hechos de células,",
+     "mostró que animales y plantas están hechos de células,"
+    ],
+    [
+     "así, él y Schleiden fundaron la teoría celular.",
+     "así, él y Shláiden fundaron la teoría celular;"
+    ],
+    [
+     "En ese libro también acuñó la palabra metabolismo.",
+     "en ese libro también acuñó la palabra metabolismo."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Plantas y animales: células"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Metabolismo",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Una palabra suya",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Cuarenta años en Bélgica",
+   "lines": [
+    [
+     "En 1839 fue profesor de anatomía en Bélgica,",
+     "En mil ochocientos treinta y nueve fue profesor de anatomía en Bélgica;"
+    ],
+    [
+     "en 1845, la Real Sociedad británica le dio la Medalla Copley,",
+     "en mil ochocientos cuarenta y cinco, la Real Sociedad británica le dio la Medalla Copley,"
+    ],
+    [
+     "y en 1848 se mudó a Lieja, donde enseñó toda su carrera.",
+     "y en mil ochocientos cuarenta y ocho se mudó a Lieja, donde enseñó toda su carrera."
+    ],
+    "Describió las células que envuelven las fibras nerviosas,",
+    [
+     "hoy llamadas células de Schwann.",
+     "hoy llamadas células de Shuan;"
+    ],
+    [
+     "En 1878, Lieja celebró sus cuarenta años de docencia.",
+     "en mil ochocientos setenta y ocho, Lieja celebró sus cuarenta años de docencia;"
+    ],
+    [
+     "En Navidad de 1881, de visita familiar, sufrió un derrame,",
+     "en la Navidad de mil ochocientos ochenta y uno, de visita familiar, sufrió un derrame,"
+    ],
+    [
+     "y murió en Colonia el 11 de enero de 1882.",
+     "y murió en Colonia el once de enero de mil ochocientos ochenta y dos."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1839",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Profesor en Bélgica",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Lieja: las células de Schwann"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "until": 7,
+      "items": [
+       {
+        "text": "40",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Años enseñando",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "1882",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Murió en Colonia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Tu respuesta",
+   "lines": [
+    [
+     "Una cena cambió nuestra forma de ver la vida.",
+     "Una cena cambió nuestra forma de ver la vida;"
+    ],
+    [
+     "Hoy, todo libro de biología empieza con una idea:",
+     "hoy, todo libro de biología empieza con una idea:"
+    ],
+    [
+     "todos los seres vivos están hechos de células.",
+     "todos los seres vivos están hechos de células,"
+    ],
+    [
+     "Y aún se estudian las células de Schwann para reparar nervios.",
+     "y aún se estudian las células de Shuan para reparar nervios."
+    ],
+    "Su pregunta para ti:",
+    "Si miraras por un microscopio, ¿qué te gustaría ver?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "text": "Células",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Las piezas de la vida",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "?",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Su pregunta",
+        "style": "kicker"
+       },
+       {
+        "text": "Si miraras por un microscopio,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       },
+       {
+        "text": "¿qué te gustaría ver?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 7 de diciembre, recordamos a Theodor Schwann.",
+     "y este siete de diciembre, recordamos a Teodor Shuan."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Schwann",
+    "years": "1810 – 1882"
+   }
+  }
+ ]
+}

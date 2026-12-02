@@ -48,3 +48,4 @@
 | 2026-12-04 | Wassily Kandinsky | nacimiento (1866, Moscú, Rusia) |
 | 2026-12-05 | Wolfgang Amadeus Mozart | muerte (1791, Viena, Austria) |
 | 2026-12-06 | Joseph Louis Gay-Lussac | nacimiento (1778, Saint-Léonard-de-Noblat, Francia) |
+| 2026-12-07 | Theodor Schwann | nacimiento (1810, Neuss, Alemania) |

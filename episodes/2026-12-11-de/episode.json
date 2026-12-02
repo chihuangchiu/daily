@@ -1,0 +1,425 @@
+{
+ "date": "2026-12-11",
+ "mmdd": "12.11",
+ "lang": "de",
+ "person": "Robert Koch",
+ "event": "geboren (1843, Clausthal)",
+ "title": "Robert Koch: Der Landarzt, der den Tuberkulose-Erreger fand | Vor 183 Jahren",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ein Landarzt entlarvte den Tuberkulose-Killer!",
+    [
+     "Wer hat heute die Welt verändert? Der 11. Dezember.",
+     "Wer hat heute die Welt verändert? Der elfte Dezember."
+    ],
+    [
+     "Heute vor 183 Jahren wurde in Clausthal",
+     "Heute vor hundertdreiundachtzig Jahren wurde in Clausthal"
+    ],
+    "Robert Koch geboren."
+   ],
+   "data": {
+    "hook": "Ein Landarzt entlarvte\nden Tuberkulose-Killer",
+    "sub": "1843  ──  2026",
+    "sub_at": 2,
+    "name": "Koch",
+    "name_years": "Robert Koch · 1843 – 1910",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.4,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Das Mikroskop des Landarztes",
+   "lines": [
+    [
+     "1872 wurde er Kreisarzt in Wollstein;",
+     "Achtzehnhundertzweiundsiebzig wurde er Kreisarzt in Wollstein;"
+    ],
+    "seine Frau schenkte ihm ein Mikroskop,",
+    "und hinter einem Vorhang richtete er ein Labor ein;",
+    "damals tötete Milzbrand Rinder und Schafe."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1872",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Ein Landarzt",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Sein kleines Labor in Wollstein"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Das Geheimnis des Milzbrands",
+   "lines": [
+    "Im Blut toter Tiere sah er stäbchenförmige Bakterien;",
+    "auch Mäuse bekamen davon Milzbrand;",
+    "ihre Sporen überleben jahrelang im Boden.",
+    [
+     "1876 zeigte er das in Breslau;",
+     "Achtzehnhundertsechsundsiebzig zeigte er das in Breslau;"
+    ],
+    "erstmals bewiesen: ein Erreger, eine Krankheit."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Milzbrand",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Stäbchenförmige Bakterien",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Sporen",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Jahrelang lebendig im Boden",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Milzbrand-Vortrag in Breslau, 1876"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Ein Labor in Berlin",
+   "lines": [
+    [
+     "1880 kam er ans Kaiserliche Gesundheitsamt in Berlin;",
+     "Achtzehnhundertachtzig kam er ans Kaiserliche Gesundheitsamt in Berlin;"
+    ],
+    "er färbte und fotografierte Bakterien",
+    "und züchtete sie rein auf festen Nährböden.",
+    "Dann jagte er den schlimmsten Killer: die Tuberkulose;",
+    "nach einer Schätzung tötete sie jeden siebten Menschen",
+    "in Europa und Amerika;",
+    "eine bessere Färbung machte ihren Erreger sichtbar."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Reinkulturen im Berliner Labor"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 6,
+      "items": [
+       {
+        "text": "1 von 7",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Starb an Tuberkulose",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "Sichtbar",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Der 24. März 1882",
+   "lines": [
+    [
+     "Am Abend des 24. März 1882",
+     "Am Abend des vierundzwanzigsten März achtzehnhundertzweiundachtzig"
+    ],
+    "sprach Koch in Berlins Physiologischer Gesellschaft;",
+    "in Tuberkulosekranken fand er stets winzige Stäbchen;",
+    "er züchtete sie, und sie machten Versuchstiere krank.",
+    "Danach wurde es still im Saal:",
+    "kein Beifall, kein Widerspruch;",
+    "im Publikum war der junge Paul Ehrlich tief bewegt;",
+    [
+     "heute ist der 24. März der Welttuberkulosetag.",
+     "heute ist der vierundzwanzigste März der Welttuberkulosetag."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Berlin, 24. März 1882"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 7,
+      "items": [
+       {
+        "text": "Stille",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Kein Beifall, kein Widerspruch",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "24. März",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Welttuberkulosetag",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Die Cholera und die Regeln",
+   "lines": [
+    "Dann jagte er die Cholera in Ägypten und Indien;",
+    [
+     "in Kalkutta fand er Anfang 1884 einen kommaförmigen Erreger",
+     "in Kalkutta fand er Anfang achtzehnhundertvierundachtzig einen kommaförmigen Erreger"
+    ],
+    "und zeigte, dass ihn schmutziges Trinkwasser verbreitet.",
+    "Seine Regeln, die Kochschen Postulate,",
+    "zeigen, ob ein Erreger eine Krankheit auslöst;",
+    [
+     "1890 scheiterte sein Heilmittel gegen Tuberkulose,",
+     "achtzehnhundertneunzig scheiterte sein Heilmittel gegen Tuberkulose,"
+    ],
+    "doch Tuberkulin wurde später zum Test auf die Krankheit."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Wasserbecken in Kalkutta, 1884"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "Kochsche Postulate",
+        "style": "huge",
+        "size": 70,
+        "color": "red"
+       },
+       {
+        "text": "Beweis: Dieser Erreger macht krank",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1890",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Ein gescheitertes Heilmittel",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Deine Antwort",
+   "lines": [
+    [
+     "1905 erhielt er für die TB-Forschung den Nobelpreis.",
+     "Neunzehnhundertfünf erhielt er für die Tuberkuloseforschung den Nobelpreis."
+    ],
+    "Er lehrte die Welt, Krankheiten mit Beweisen aufzuklären;",
+    "welche Krankheit braucht noch ihren eigenen Robert Koch?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Der Nobelpreis, 1905"
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "Beweise",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Dem Täter auf der Spur",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Welche Krankheit braucht noch",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "ihren eigenen Robert Koch?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 11. Dezember erinnern wir an Robert Koch.",
+     "und am elften Dezember erinnern wir an Robert Koch."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Koch",
+    "years": "1843 – 1910"
+   }
+  }
+ ]
+}

@@ -52,3 +52,4 @@
 | 2026-12-08 | Jean Sibelius | Geburtstag (1865, Hämeenlinna, Finnland) |
 | 2026-12-09 | Grace Hopper | Geburtstag (1906, New York City, USA) |
 | 2026-12-10 | Eleanor Roosevelt | Allgemeine Erklärung der Menschenrechte verabschiedet (1948, Paris) |
+| 2026-12-11 | Robert Koch | Geburtstag (1843, Clausthal, Deutschland) |

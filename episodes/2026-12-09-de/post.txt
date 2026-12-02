@@ -1,0 +1,23 @@
+Titel: Grace Hopper: Sie lehrte Computer Englisch | Vor 120 Jahren geboren
+
+Am 9. Dezember 1906 wurde die Computerpionierin Grace Hopper in New York City geboren.
+
+Schon als Mädchen wollte sie wissen, wie Dinge funktionieren, und zerlegte die Wecker zu Hause. Sie studierte Mathematik am Vassar College, und 1934 promovierte sie in Yale in Mathematik.
+
+Im Zweiten Weltkrieg wollte sie zur Marine, doch man lehnte sie ab: zu alt und zu leicht. Mit Sondergenehmigung trat sie im Dezember 1943 in die Marinereserve ein. 1944 schickte die Marine sie nach Harvard, um den Mark I zu programmieren, eine Rechenmaschine so groß wie eine Wand. Sie gehörte zu seinen ersten drei Programmierern und schrieb sein Handbuch.
+
+Am 9. September 1947 hatte Harvards Mark II eine Störung. Ihr Team fand eine Motte, die in einem Relais steckte, klebte sie ins Logbuch und schrieb dazu: „First actual case of bug being found“ – der erste echte Fall eines gefundenen Bugs. Ingenieure nannten technische Fehler schon lange „Bug“ (englisch für Käfer), der Witz lag also im Wort „actual“, echt. Hopper erzählte die Geschichte gern und machte sie berühmt; das Logbuch liegt heute im Smithsonian.
+
+1949 kam sie zum Team, das den UNIVAC-Computer baute. Computer verstanden damals nur Zahlen, doch sie fragte: Warum schreibt man Programme nicht mit englischen Wörtern? Anfang der 1950er-Jahre baute sie A-0, einen der ersten Compiler, der Befehle in Maschinencode übersetzte. Dann kam FLOW-MATIC, das mit englischen Wörtern programmiert wurde, und 1959 ging daraus die Sprache COBOL hervor.
+
+1966 zwang die Altersgrenze sie aus der Marine; sie nannte es den traurigsten Tag ihres Lebens. Doch ein Jahr später holte die Marine sie zurück. Bei Vorträgen verteilte sie rund 30 Zentimeter lange Drähte: so weit kommt Strom in einer milliardstel Sekunde, einer Nanosekunde. 1986 ging sie mit 79 Jahren als Konteradmiralin in den Ruhestand, an Bord des alten Kriegsschiffs USS Constitution, damals die älteste aktive Offizierin der US-Marine.
+
+Sie starb am Neujahrstag 1992. Der Zerstörer USS Hopper trägt ihren Namen, Banken und Behörden nutzen COBOL bis heute, und am stolzesten war sie, wie sie sagte, auf die jungen Menschen, die sie ausgebildet hatte.
+
+Ihre Frage an dich: Was sollten Computer noch verstehen?
+
+Schreib deine Antwort in die Kommentare.
+
+Die Erzählstimme ist KI-generiert, und dieses Video wurde mit Hilfe von KI erstellt. Wenn dir ein Fehler auffällt, schreib es gern in die Kommentare.
+
+#AnDiesemTag #WerHatHeuteDieWeltVerändert #GraceHopper #COBOL #Computergeschichte #FrauenInDerTechnik #Programmieren

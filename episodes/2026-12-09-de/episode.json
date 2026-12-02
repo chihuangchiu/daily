@@ -1,0 +1,413 @@
+{
+ "date": "2026-12-09",
+ "mmdd": "12.09",
+ "lang": "de",
+ "person": "Grace Hopper",
+ "event": "Geburtstag (1906, New York City)",
+ "title": "Grace Hopper: Sie lehrte Computer Englisch | Vor 120 Jahren geboren",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Sie lehrte Computer, Englisch zu verstehen!",
+    [
+     "Wer hat heute die Welt verändert? Der 9. Dezember.",
+     "Wer hat heute die Welt verändert? Der neunte Dezember."
+    ],
+    [
+     "Heute vor 120 Jahren",
+     "Heute vor hundertzwanzig Jahren"
+    ],
+    "wurde in New York City",
+    "die Computerpionierin Grace Hopper geboren."
+   ],
+   "data": {
+    "hook": "Sie lehrte Computer,\nEnglisch zu verstehen",
+    "sub": "1906  ──  2026",
+    "sub_at": 2,
+    "name": "Hopper",
+    "name_years": "Grace Hopper · 1906 – 1992",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.29,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Wecker auseinandernehmen",
+   "lines": [
+    "Schon als Mädchen zerlegte sie zu Hause Wecker,",
+    "um zu sehen, wie sie ticken.",
+    [
+     "1934 promovierte sie in Yale in Mathematik.",
+     "Neunzehnhundertvierunddreißig promovierte sie in Yale in Mathematik."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Die Wecker zu Hause zerlegt"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1934",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Doktortitel in Mathematik, Yale",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Krieg und eine Riesenmaschine",
+   "lines": [
+    "Im Zweiten Weltkrieg wollte sie zur Marine,",
+    [
+     "doch man lehnte sie ab: zu alt und zu leicht.",
+     "doch man lehnte sie ab: zu alt und zu leicht;"
+    ],
+    [
+     "Mit Sondergenehmigung kam sie 1943 doch hinein.",
+     "mit Sondergenehmigung kam sie neunzehnhundertdreiundvierzig doch hinein."
+    ],
+    [
+     "1944 schickte die Marine sie nach Harvard,",
+     "Neunzehnhundertvierundvierzig schickte die Marine sie nach Harvard,"
+    ],
+    [
+     "um den wandgroßen Mark I zu programmieren.",
+     "um den wandgroßen Mark Eins zu programmieren;"
+    ],
+    [
+     "Sie gehörte zu seinen ersten drei Programmierern.",
+     "sie gehörte zu seinen ersten drei Programmierern."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1943",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Eintritt in die Marine",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Harvard Mark I, 1944"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Ein echter Bug",
+   "lines": [
+    [
+     "Am 9. September 1947 streikte Harvards Mark II.",
+     "Am neunten September neunzehnhundertsiebenundvierzig streikte Harvards Mark Zwei;"
+    ],
+    [
+     "Ihr Team fand eine Motte in einem Relais,",
+     "ihr Team fand eine Motte in einem Relais,"
+    ],
+    "klebte sie ins Logbuch",
+    "und notierte: Erster echter Fall eines gefundenen Bugs.",
+    [
+     "Bug heißt Käfer, und Fehler nannte man längst so.",
+     "Bug heißt Käfer, und Fehler nannte man längst so;"
+    ],
+    [
+     "Der Witz lag im Wort echt,",
+     "der Witz lag im Wort echt,"
+    ],
+    "und Hopper machte die Geschichte berühmt."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Die Motte im Logbuch, 1947"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Bug",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Ein altes Wort für Fehler",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Computer lernen Englisch",
+   "lines": [
+    [
+     "1949 kam sie zum Team, das den UNIVAC baute.",
+     "Neunzehnhundertneunundvierzig kam sie zum Team, das den UNIVAC baute;"
+    ],
+    "Computer verstanden damals nur Zahlen,",
+    [
+     "doch sie fragte: Warum nicht englische Wörter?",
+     "doch sie fragte: Warum nicht englische Wörter?"
+    ],
+    [
+     "Anfang der 1950er-Jahre baute sie A-0,",
+     "Anfang der Fünfzigerjahre baute sie A-Null,"
+    ],
+    "einen der ersten Compiler,",
+    [
+     "der Befehle in Maschinencode übersetzte.",
+     "der Befehle in Maschinencode übersetzte;"
+    ],
+    [
+     "Dann kam FLOW-MATIC mit englischen Wörtern,",
+     "dann kam FLOW-MATIC mit englischen Wörtern,"
+    ],
+    [
+     "und 1959 ging daraus COBOL hervor.",
+     "und neunzehnhundertneunundfünfzig ging daraus COBOL hervor."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Am UNIVAC, 1950er-Jahre"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 6,
+      "items": [
+       {
+        "text": "A-0",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Einer der ersten Compiler",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "COBOL",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Entstanden 1959",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Die Admiralin kehrt zurück",
+   "lines": [
+    [
+     "1966 zwang die Altersgrenze sie aus der Marine,",
+     "Neunzehnhundertsechsundsechzig zwang die Altersgrenze sie aus der Marine,"
+    ],
+    [
+     "für sie der traurigste Tag ihres Lebens.",
+     "für sie der traurigste Tag ihres Lebens;"
+    ],
+    [
+     "Doch ein Jahr später holte man sie zurück.",
+     "doch ein Jahr später holte man sie zurück."
+    ],
+    [
+     "1986 ging sie mit 79 als Konteradmiralin in Pension,",
+     "Neunzehnhundertsechsundachtzig ging sie mit neunundsiebzig als Konteradmiralin in Pension,"
+    ],
+    "auf dem Kriegsschiff USS Constitution,",
+    "als älteste aktive Offizierin der US-Marine."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1966",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Der traurigste Tag",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Abschied auf der USS Constitution"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Deine Antwort",
+   "lines": [
+    [
+     "Sie starb am Neujahrstag 1992.",
+     "Sie starb am Neujahrstag neunzehnhundertzweiundneunzig;"
+    ],
+    [
+     "Der Zerstörer USS Hopper trägt ihren Namen,",
+     "der Zerstörer USS Hopper trägt ihren Namen,"
+    ],
+    "Banken und Behörden nutzen COBOL bis heute,",
+    "und am stolzesten war sie auf ihre jungen Schützlinge.",
+    "Ihre Frage an dich:",
+    "Was sollten Computer noch verstehen?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "text": "USS Hopper",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Ein Zerstörer mit ihrem Namen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Ihre Frage",
+        "style": "kicker"
+       },
+       {
+        "text": "Was sollten Computer",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       },
+       {
+        "text": "noch verstehen?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 9. Dezember erinnern wir an Grace Hopper.",
+     "und am neunten Dezember erinnern wir an Grace Hopper."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Hopper",
+    "years": "1906 – 1992"
+   }
+  }
+ ]
+}

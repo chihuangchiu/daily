@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-09",
+ "mmdd": "12.09",
+ "lang": "en",
+ "person": "Grace Hopper",
+ "event": "born (1906, New York City)",
+ "title": "Grace Hopper: She Taught Computers to Understand English | Born 120 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "She taught computers to understand English!",
+    [
+     "Who changed the world today? December 9.",
+     "Who changed the world today? December ninth."
+    ],
+    [
+     "120 years ago today,",
+     "One hundred and twenty years ago today,"
+    ],
+    "in New York City,",
+    "computer pioneer Grace Hopper was born."
+   ],
+   "data": {
+    "hook": "She taught computers\nto understand English",
+    "sub": "1906  ──  2026",
+    "sub_at": 2,
+    "name": "Hopper",
+    "name_years": "Grace Hopper · 1906 – 1992",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.29,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  Taking clocks apart",
+   "lines": [
+    "As a girl, she wanted to see how things worked,",
+    "so she took apart the alarm clocks at home;",
+    "she studied math at Vassar;",
+    [
+     "in 1934, she earned a math PhD at Yale.",
+     "in nineteen thirty-four, she earned a math PhD at Yale."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Taking the alarm clocks apart"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1934",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "A PhD in math from Yale",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  War and a giant machine",
+   "lines": [
+    "In World War Two, she tried to join the Navy,",
+    "but was turned down: too old, and too light;",
+    [
+     "with special permission, she joined in December 1943.",
+     "with special permission, she joined in December, nineteen forty-three."
+    ],
+    [
+     "In 1944, the Navy sent her to Harvard,",
+     "In nineteen forty-four, the Navy sent her to Harvard,"
+    ],
+    "to program the Mark I, a wall-sized machine;",
+    "she was one of its first three programmers,",
+    "and she wrote its manual."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1943",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Joining the Navy",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Harvard Mark I, 1944"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  A real bug",
+   "lines": [
+    [
+     "On September 9, 1947, Harvard's Mark II had a fault;",
+     "On September ninth, nineteen forty-seven, Harvard's Mark Two had a fault;"
+    ],
+    "her team found a moth in a relay,",
+    "taped it into the logbook,",
+    "and wrote: First actual case of bug being found.",
+    "Engineers had long called a glitch a bug;",
+    "the joke was in the word actual,",
+    "and Hopper made the story famous."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "The moth in the logbook, 1947"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Bug",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "An old word for a glitch",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Teaching computers English",
+   "lines": [
+    [
+     "In 1949, she joined the team building the UNIVAC;",
+     "In nineteen forty-nine, she joined the team building the UNIVAC;"
+    ],
+    "computers then took only numbers,",
+    "but she asked: why not English words?",
+    [
+     "In the early 1950s, she built A-0,",
+     "In the early nineteen fifties, she built A-zero,"
+    ],
+    "one of the first compilers,",
+    "turning instructions into machine code;",
+    "then came FLOW-MATIC, using English words,",
+    [
+     "and in 1959, COBOL grew out of it.",
+     "and in nineteen fifty-nine, COBOL grew out of it."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "At the UNIVAC, 1950s"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 6,
+      "items": [
+       {
+        "text": "A-0",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "One of the first compilers",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "COBOL",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Born in 1959",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  The admiral who came back",
+   "lines": [
+    [
+     "In 1966, the age limit forced her out of the Navy,",
+     "In nineteen sixty-six, the age limit forced her out of the Navy,"
+    ],
+    "the saddest day of her life, she said;",
+    "but a year later, the Navy called her back.",
+    "At talks, she handed out foot-long wires:",
+    "how far electricity travels in a billionth of a second.",
+    [
+     "In 1986, at 79, she retired as a rear admiral,",
+     "In nineteen eighty-six, at seventy-nine, she retired as a rear admiral,"
+    ],
+    "aboard the old warship USS Constitution,",
+    "the oldest active-duty officer in the US Navy."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1966",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "The saddest day",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Nanoseconds, one foot each"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Retiring aboard USS Constitution"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Your answer",
+   "lines": [
+    [
+     "She died on New Year's Day, 1992;",
+     "She died on New Year's Day, nineteen ninety-two;"
+    ],
+    "the destroyer USS Hopper bears her name,",
+    "banks and governments still run COBOL today,",
+    "and she was proudest of the young people she trained.",
+    "Her question for you:",
+    "What one more thing should computers understand?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "text": "USS Hopper",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "A destroyer in her name",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Her question",
+        "style": "kicker"
+       },
+       {
+        "text": "What one more thing",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       },
+       {
+        "text": "should computers understand?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 9, we remember Grace Hopper.",
+     "and on December ninth, we remember Grace Hopper."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Hopper",
+    "years": "1906 – 1992"
+   }
+  }
+ ]
+}

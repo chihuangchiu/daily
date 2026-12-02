@@ -1,0 +1,23 @@
+Title: Grace Hopper: She Taught Computers to Understand English | Born 120 Years Ago Today
+
+On December 9, 1906, the computer pioneer Grace Hopper was born in New York City.
+
+As a girl, she wanted to see how things worked, so she took apart the alarm clocks at home. She studied mathematics at Vassar, and in 1934 she earned a PhD in mathematics at Yale.
+
+When World War Two came, she tried to join the Navy, but was turned down: too old, and too light. With special permission, she joined the Navy Reserve in December 1943. In 1944, the Navy sent her to Harvard to program the Mark I, a calculating machine the size of a wall. She was one of its first three programmers, and she wrote its manual.
+
+On September 9, 1947, Harvard's Mark II had a fault. Her team found a moth trapped in a relay, taped it into the logbook and wrote: "First actual case of bug being found." Engineers had long called a glitch a "bug", so the joke was in the word "actual". Hopper loved telling the story and made it famous; the logbook is now at the Smithsonian.
+
+In 1949, she joined the team building the UNIVAC computer. Computers then took only numbers, but she asked: why not write programs in English words? In the early 1950s, she built A-0, one of the first compilers, which turned instructions into machine code. Then came FLOW-MATIC, programmed with English words, and in 1959 the COBOL language grew out of it.
+
+In 1966, the age limit forced her out of the Navy; she called it the saddest day of her life. But a year later, the Navy called her back. At her talks, she handed out wires about a foot long: how far electricity travels in a billionth of a second, one nanosecond. In 1986, at 79, she retired as a rear admiral aboard the old warship USS Constitution, then the oldest active-duty officer in the US Navy.
+
+She died on New Year's Day, 1992. The destroyer USS Hopper bears her name, banks and governments still run COBOL today, and she said she was proudest of the young people she had trained.
+
+Her question for you: What one more thing should computers understand?
+
+Tell us your answer in the comments.
+
+The narration is an AI voice, and this video was made with the help of AI. If you spot a mistake, please let us know in the comments.
+
+#OnThisDay #WhoChangedTheWorldToday #GraceHopper #COBOL #ComputerHistory #WomenInSTEM #Programming

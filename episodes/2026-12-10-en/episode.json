@@ -1,0 +1,420 @@
+{
+ "date": "2026-12-10",
+ "mmdd": "12.10",
+ "lang": "en",
+ "person": "Eleanor Roosevelt",
+ "event": "Universal Declaration of Human Rights adopted (1948, Paris)",
+ "title": "Eleanor Roosevelt: She Got a Divided World to Agree on Human Rights | 78 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "She got a divided world to agree on human rights!",
+    [
+     "Who changed the world today? December 10.",
+     "Who changed the world today? December tenth."
+    ],
+    [
+     "78 years ago today, in Paris,",
+     "Seventy-eight years ago today, in Paris,"
+    ],
+    "the UN adopted the Universal Declaration of Human Rights,",
+    "and leading its drafters was Eleanor Roosevelt."
+   ],
+   "data": {
+    "hook": "She got a divided world\nto agree on human rights",
+    "sub": "1948  ──  2026",
+    "sub_at": 2,
+    "name": "Roosevelt",
+    "name_years": "Eleanor Roosevelt · 1884 – 1962",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.37,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A shy orphan",
+   "lines": [
+    [
+     "In 1884, she was born in New York City;",
+     "In eighteen eighty-four, she was born in New York City;"
+    ],
+    "a shy girl, she lost both parents before age ten.",
+    "At fifteen, she went to a girls' school in England,",
+    "where the headmistress took a special interest in her;",
+    [
+     "in 1905, she married Franklin Roosevelt.",
+     "in nineteen oh five, she married Franklin Roosevelt."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1884",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Born in New York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A girls' school in England"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  A new mission",
+   "lines": [
+    [
+     "In 1933, her husband became US president;",
+     "In nineteen thirty-three, her husband became US president;"
+    ],
+    "as First Lady, she held her own press conferences.",
+    [
+     "In 1945, President Roosevelt died,",
+     "In nineteen forty-five, President Roosevelt died,"
+    ],
+    "and President Truman named her a US delegate to the UN;",
+    [
+     "in 1946, she became chair of its Human Rights Commission.",
+     "in nineteen forty-six, she became chair of its Human Rights Commission."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1933",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "First Lady",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Chairing the Human Rights Commission"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  A text for all humanity",
+   "lines": [
+    "Eighteen nations sat on the commission;",
+    "key drafters included France's René Cassin,",
+    "Lebanon's Charles Malik, and China's P. C. Chang.",
+    "East and West argued over every word;",
+    "Chang said the text must not belong to the West alone;",
+    "Eleanor pushed for plain words anyone could understand;",
+    "Hansa Mehta of India changed Article 1,",
+    "from all men to all human beings;",
+    "in under two years, thirty articles were ready."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "18",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Nations",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 8,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Arguing over every word"
+       }
+      ]
+     },
+     {
+      "at": 8,
+      "items": [
+       {
+        "text": "30",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Articles",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Applause in Paris",
+   "lines": [
+    [
+     "In September 1948, she spoke at the Sorbonne in Paris;",
+     "In September, nineteen forty-eight, she spoke at the Sorbonne in Paris;"
+    ],
+    [
+     "On December 9, she told the General Assembly",
+     "On December ninth, she told the General Assembly"
+    ],
+    "it was not a treaty, and not a statement of law,",
+    "but it could become a Magna Carta for all people.",
+    [
+     "The next day, December 10, the Assembly voted:",
+     "The next day, December tenth, the Assembly voted:"
+    ],
+    "forty-eight in favor, none against, eight abstaining;",
+    "it was adopted, and the delegates rose to applaud her."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Speaking at the Sorbonne, 1948"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Magna Carta",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Not a treaty, not a law",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "text": "48 : 0 : 8",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "For : against : abstained",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "A standing ovation"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Not a law, yet it changed the world",
+   "lines": [
+    "It has no legal force, but became a moral yardstick,",
+    "and the basis for many later human rights treaties;",
+    "it has been translated into over five hundred languages.",
+    [
+     "Since 1950, December 10 has been Human Rights Day;",
+     "Since nineteen fifty, December tenth has been Human Rights Day;"
+    ],
+    [
+     "she died in New York in 1962.",
+     "she died in New York in nineteen sixty-two."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Moral yardstick",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "No legal force",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "500+",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Languages",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Dec 10",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Human Rights Day",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Your answer",
+   "lines": [
+    "She once said universal human rights begin",
+    "in small places, close to home. Her question for you:",
+    "Close to home, which right matters most to you?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "In small places, close to home"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Her question",
+        "style": "kicker"
+       },
+       {
+        "text": "Close to home,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "which right matters most to you?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 10, we remember Eleanor Roosevelt.",
+     "and on December tenth, we remember Eleanor Roosevelt."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Roosevelt",
+    "years": "1884 – 1962"
+   }
+  }
+ ]
+}

@@ -1,0 +1,413 @@
+{
+ "date": "2026-12-07",
+ "mmdd": "12.07",
+ "lang": "de",
+ "person": "Theodor Schwann",
+ "event": "Geburtstag (1810, Neuss, Deutschland)",
+ "title": "Schwann: Ein Abendessen zeigte, woraus Leben besteht | Vor 216 Jahren",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ein Abendessen zeigte, woraus alles Leben besteht!",
+    [
+     "Wer hat heute die Welt verändert? Der 7. Dezember.",
+     "Wer hat heute die Welt verändert? Der siebte Dezember."
+    ],
+    [
+     "Heute vor 216 Jahren",
+     "Heute vor zweihundertsechzehn Jahren"
+    ],
+    "wurde in Neuss am Rhein",
+    "der Biologe Theodor Schwann geboren."
+   ],
+   "data": {
+    "hook": "Ein Abendessen zeigte,\nworaus Leben besteht",
+    "sub": "1810  ──  2026",
+    "sub_at": 2,
+    "name": "Schwann",
+    "name_years": "Theodor Schwann · 1810 – 1882",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.31,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Der junge Assistent",
+   "lines": [
+    [
+     "1834 schloss er in Berlin sein Medizinstudium ab",
+     "Achtzehnhundertvierunddreißig schloss er in Berlin sein Medizinstudium ab"
+    ],
+    [
+     "und wurde Assistent von Johannes Müller.",
+     "und wurde Assistent von Johannes Müller;"
+    ],
+    [
+     "1836 gewann er aus der Magenschleimhaut",
+     "achtzehnhundertsechsunddreißig gewann er aus der Magenschleimhaut"
+    ],
+    "einen Stoff, der die Nahrung verdaut,",
+    [
+     "und nannte ihn Pepsin:",
+     "und nannte ihn Pepsin,"
+    ],
+    "das erste Enzym, das man aus tierischem Gewebe gewann."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Berlin 1836: Jagd nach Pepsin"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1836",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Das erste tierische Enzym",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Hefe lebt",
+   "lines": [
+    [
+     "1837 untersuchte er Bierhefe.",
+     "Achtzehnhundertsiebenunddreißig untersuchte er Bierhefe;"
+    ],
+    [
+     "Unter dem Mikroskop zeigte er, dass Hefezellen leben",
+     "unter dem Mikroskop zeigte er, dass Hefezellen lebendig sind"
+    ],
+    [
+     "und dass Gärung ein Lebensvorgang ist.",
+     "und dass die Gärung ein Lebensvorgang ist;"
+    ],
+    [
+     "Er war seiner Zeit voraus; Pasteur gab ihm später recht.",
+     "er war seiner Zeit voraus, und Pasteur gab ihm später recht."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Hefe: winzige lebende Zellen"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Lebendig",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Pasteur gab ihm recht",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Ein Abendessen",
+   "lines": [
+    [
+     "1838, bei einem Abendessen,",
+     "Achtzehnhundertachtunddreißig, bei einem Abendessen,"
+    ],
+    "erzählte ihm der Botaniker Matthias Schleiden,",
+    [
+     "dass alle Pflanzenzellen einen Zellkern haben.",
+     "dass alle Pflanzenzellen einen Zellkern haben;"
+    ],
+    [
+     "Schwann hatte dasselbe schon in Tierzellen gesehen.",
+     "Schwann hatte dasselbe schon in Tierzellen gesehen;"
+    ],
+    "bestanden Tiere und Pflanzen aus denselben Bausteinen?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Das Abendessen von 1838"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Zellkern",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Auch in Tierzellen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Die Zelltheorie",
+   "lines": [
+    [
+     "1839 verglich er in einem Buch Tier- und Pflanzengewebe.",
+     "Achtzehnhundertneununddreißig verglich er in einem Buch Gewebe von Tieren und Pflanzen;"
+    ],
+    [
+     "Es zeigte: Tiere bestehen, wie Pflanzen, aus Zellen,",
+     "es zeigte, dass Tiere, wie Pflanzen, aus Zellen bestehen,"
+    ],
+    [
+     "so wurden er und Schleiden Begründer der Zelltheorie.",
+     "und so wurden er und Schleiden zu Begründern der Zelltheorie;"
+    ],
+    "in diesem Buch prägte er auch das Wort Metabolismus."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Pflanze und Tier: gleiche Zellen"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Metabolismus",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "Ein Wort, das er prägte",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Vierzig Jahre in Belgien",
+   "lines": [
+    [
+     "Im selben Jahr wurde er Professor in Belgien;",
+     "Im selben Jahr wurde er Professor für Anatomie in Belgien;"
+    ],
+    [
+     "1845 verlieh ihm die Royal Society die Copley-Medaille,",
+     "achtzehnhundertfünfundvierzig verlieh ihm die Royal Society die Copley-Medaille,"
+    ],
+    [
+     "und 1848 ging er nach Lüttich, wo er bis zuletzt lehrte.",
+     "und achtzehnhundertachtundvierzig ging er nach Lüttich, wo er bis zuletzt lehrte."
+    ],
+    "Er beschrieb Zellen, die Nervenfasern umhüllen:",
+    [
+     "die Schwann-Zellen.",
+     "die Schwann-Zellen;"
+    ],
+    [
+     "Weihnachten 1881 erlitt er einen Schlaganfall,",
+     "an Weihnachten achtzehnhunderteinundachtzig erlitt er einen Schlaganfall,"
+    ],
+    [
+     "und am 11. Januar 1882 starb er in Köln.",
+     "und am elften Januar achtzehnhundertzweiundachtzig starb er in Köln."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "Belgien",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Professor für Anatomie",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Lüttich: Zellen um die Nerven"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1882",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Gestorben in Köln",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Deine Antwort",
+   "lines": [
+    [
+     "Ein Abendessen veränderte unseren Blick auf das Leben.",
+     "Ein Abendessen veränderte unseren Blick auf das Leben;"
+    ],
+    [
+     "Heute beginnt jedes Biologiebuch mit einer Idee:",
+     "heute beginnt jedes Biologiebuch mit einer einzigen Idee:"
+    ],
+    [
+     "Alle Lebewesen bestehen aus Zellen,",
+     "alle Lebewesen bestehen aus Zellen,"
+    ],
+    "und Forscher untersuchen Schwann-Zellen bis heute,",
+    "um verletzte Nerven heilen zu helfen.",
+    "Seine Frage an dich:",
+    "Ein Blick durchs Mikroskop: Was würdest du sehen wollen?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 5,
+      "items": [
+       {
+        "text": "Zellen",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Die Bausteine des Lebens",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Seine Frage",
+        "style": "kicker"
+       },
+       {
+        "text": "Ein Blick durchs Mikroskop:",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       },
+       {
+        "text": "Was würdest du sehen wollen?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 7. Dezember erinnern wir an Theodor Schwann.",
+     "und am siebten Dezember erinnern wir an Theodor Schwann."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Schwann",
+    "years": "1810 – 1882"
+   }
+  }
+ ]
+}

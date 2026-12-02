@@ -52,3 +52,4 @@
 | 2026-12-08 | Jean Sibelius | born (1865, Hämeenlinna, Finland) | yes |
 | 2026-12-09 | Grace Hopper | born (1906, New York City, USA) | yes |
 | 2026-12-10 | Eleanor Roosevelt | Universal Declaration of Human Rights adopted (1948, Paris) | yes |
+| 2026-12-11 | Robert Koch | born (1843, Clausthal, Germany) | yes |

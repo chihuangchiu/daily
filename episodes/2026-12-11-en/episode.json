@@ -1,0 +1,432 @@
+{
+ "date": "2026-12-11",
+ "mmdd": "12.11",
+ "lang": "en",
+ "person": "Robert Koch",
+ "event": "born (1843, Clausthal, Germany)",
+ "title": "Robert Koch: The Country Doctor Who Caught TB's Killer | 183 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "A country doctor caught the killer behind tuberculosis!",
+    [
+     "Who changed the world today? December 11.",
+     "Who changed the world today? December eleventh."
+    ],
+    [
+     "183 years ago today, in a German mining town,",
+     "One hundred eighty-three years ago today, in a German mining town,"
+    ],
+    "Robert Koch was born."
+   ],
+   "data": {
+    "hook": "A country doctor\ncaught TB's killer",
+    "sub": "1843  ──  2026",
+    "sub_at": 2,
+    "name": "Koch",
+    "name_years": "Robert Koch · 1843 – 1910",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.4,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A country doctor's microscope",
+   "lines": [
+    [
+     "In 1872, he became a country doctor in Wollstein, Prussia;",
+     "In eighteen seventy-two, he became a country doctor in Wollstein, Prussia;"
+    ],
+    "his wife gave him a microscope,",
+    "and he hung a curtain in his office to make a tiny lab;",
+    "anthrax was killing cattle and sheep."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1872",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "A country doctor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "His home lab in Wollstein"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  The secret of anthrax",
+   "lines": [
+    "In the blood of dead animals, he saw rod-shaped germs;",
+    "in mice, they caused anthrax too;",
+    "the germs formed spores that live in soil for years.",
+    [
+     "In 1876, he showed his results in Breslau:",
+     "In eighteen seventy-six, he showed his results in Breslau:"
+    ],
+    "the first proof that one germ causes one disease."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Anthrax",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Rod-shaped germs",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Spores",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Alive in the soil for years",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Showing anthrax in Breslau, 1876"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  A lab in Berlin",
+   "lines": [
+    [
+     "In 1880, he moved to the Imperial Health Office in Berlin;",
+     "In eighteen eighty, he moved to the Imperial Health Office in Berlin;"
+    ],
+    "he stained bacteria and photographed them,",
+    "and grew each germ pure on solid media.",
+    "Then he hunted the most feared killer: tuberculosis;",
+    "by one estimate, it killed one in seven people",
+    "in Europe and America;",
+    "a better stain finally made its germ visible."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Growing pure cultures in Berlin"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 6,
+      "items": [
+       {
+        "text": "1 in 7",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Killed by tuberculosis",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "Visible",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  March 24, 1882",
+   "lines": [
+    [
+     "On the evening of March 24, 1882,",
+     "On the evening of March twenty-fourth, eighteen eighty-two,"
+    ],
+    "Koch stood before Berlin's Physiological Society;",
+    "in TB patients, he always found a tiny rod-shaped germ;",
+    "he grew it in the lab, and it gave animals the disease.",
+    "When he finished, the room fell silent:",
+    "no applause, no objections;",
+    "in the audience, young Paul Ehrlich was deeply moved;",
+    [
+     "a century later, March 24 became World TB Day.",
+     "a century later, March twenty-fourth became World TB Day."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Berlin, 24 March 1882"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 7,
+      "items": [
+       {
+        "text": "Silence",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "No applause, no objections",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "March 24",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "World TB Day",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Cholera and the rules",
+   "lines": [
+    [
+     "In 1883, he chased cholera to Egypt and India;",
+     "In eighteen eighty-three, he chased cholera to Egypt and India;"
+    ],
+    [
+     "in Calcutta in early 1884, he found a comma-shaped germ,",
+     "in Calcutta in early eighteen eighty-four, he found a comma-shaped germ,"
+    ],
+    "and showed it spreads through dirty drinking water.",
+    "He also wrote rules, Koch's postulates,",
+    "to prove that a germ causes a disease;",
+    [
+     "in 1890, his tuberculosis cure failed,",
+     "in eighteen ninety, his tuberculosis cure failed,"
+    ],
+    "but tuberculin later became a test for TB."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Calcutta's water tanks, 1884"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "Koch's postulates",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "Proving a germ causes a disease",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1890",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "A failed cure",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Your answer",
+   "lines": [
+    [
+     "In 1905, his tuberculosis work won him the Nobel Prize;",
+     "In nineteen oh five, his tuberculosis work won him the Nobel Prize;"
+    ],
+    [
+     "he died in Baden-Baden on May 27, 1910.",
+     "he died in Baden-Baden on May twenty-seventh, nineteen ten."
+    ],
+    "He taught the world to track down disease with evidence,",
+    "so which disease still needs its own Robert Koch?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Nobel Prize, 1905"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Evidence",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Finding the culprit",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "So which disease still needs",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "its own Robert Koch?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 11, we remember Robert Koch.",
+     "and on December eleventh, we remember Robert Koch."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Koch",
+    "years": "1843 – 1910"
+   }
+  }
+ ]
+}

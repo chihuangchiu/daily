@@ -49,3 +49,4 @@
 | 2026-12-05 | Wolfgang Amadeus Mozart | died (1791, Vienna, Austria) | yes |
 | 2026-12-06 | Joseph Louis Gay-Lussac | born (1778, Saint-Léonard-de-Noblat, France) | yes |
 | 2026-12-07 | Theodor Schwann | born (1810, Neuss, Germany) | yes |
+| 2026-12-08 | Jean Sibelius | born (1865, Hämeenlinna, Finland) | yes |

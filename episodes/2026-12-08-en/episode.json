@@ -1,0 +1,441 @@
+{
+ "date": "2026-12-08",
+ "mmdd": "12.08",
+ "lang": "en",
+ "person": "Jean Sibelius",
+ "event": "born (1865, Hämeenlinna, Finland)",
+ "title": "Sibelius: One Piece of Music Woke Up a Whole Nation | Born 161 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "One piece of music woke up a whole nation!",
+    [
+     "Who changed the world today? December 8.",
+     "Who changed the world today? December eighth."
+    ],
+    [
+     "161 years ago today,",
+     "One hundred and sixty-one years ago today,"
+    ],
+    "in Hämeenlinna, Finland,",
+    "the composer Jean Sibelius was born."
+   ],
+   "data": {
+    "hook": "One piece of music\nwoke up a nation",
+    "sub": "1865  ──  2026",
+    "sub_at": 2,
+    "name": "Sibelius",
+    "name_years": "Jean Sibelius · 1865 – 1957",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.39,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  The violin boy",
+   "lines": [
+    [
+     "His father, a doctor, died when he was small.",
+     "His father, a doctor, died when he was small;"
+    ],
+    [
+     "As a boy, he loved the violin.",
+     "as a boy, he loved the violin;"
+    ],
+    "he went to Helsinki to study law,",
+    "but chose music instead."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Hämeenlinna, his hometown"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Music",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "He left law behind",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  A voice from the myths",
+   "lines": [
+    "From Finland's ancient epic, the Kalevala,",
+    "he took the tragic hero Kullervo,",
+    [
+     "for a huge work with soloists and male choir.",
+     "for a huge work with soloists and male choir;"
+    ],
+    [
+     "In 1892, Kullervo premiered in Helsinki,",
+     "in eighteen ninety-two, Kullervo premiered in Helsinki,"
+    ],
+    "and the young Sibelius made his name."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Kullervo premiere, Helsinki 1892"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1892",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "A triumph",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Finlandia",
+   "lines": [
+    "As Russia tightened its grip,",
+    [
+     "Finnish newspapers faced censorship.",
+     "Finnish newspapers faced censorship;"
+    ],
+    [
+     "In November 1899, Helsinki held the Press Celebrations,",
+     "in November eighteen ninety-nine, Helsinki held the Press Celebrations,"
+    ],
+    [
+     "a stand for a free press.",
+     "a stand for a free press;"
+    ],
+    "Sibelius wrote music for its stage scenes,",
+    "and its finale, Finland Awakens, became Finlandia.",
+    [
+     "To slip past censors, it often used other titles.",
+     "To slip past censors, it often used other titles;"
+    ],
+    "its hymn-like melody later got words,",
+    [
+     "and became one of Finland's great national songs.",
+     "and became one of Finland's great national songs;"
+    ],
+    "it's also sung as the hymn Be Still, My Soul."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Press Celebrations, 1899"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 7,
+      "items": [
+       {
+        "text": "Finlandia",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Finland Awakens",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "Hymn",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Be Still, My Soul",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  The swans of Ainola",
+   "lines": [
+    [
+     "In 1904, he and his wife, Aino, moved into Ainola.",
+     "In nineteen oh-four, he and his wife, Aino, moved into Ainola;"
+    ],
+    [
+     "On April 21, 1915, he saw sixteen swans circling,",
+     "on April twenty-first, nineteen fifteen, he saw sixteen swans circling overhead,"
+    ],
+    "and marveled: God, how beautiful!",
+    [
+     "They became the theme of his Fifth Symphony's finale.",
+     "They became the theme of his Fifth Symphony's finale;"
+    ],
+    [
+     "On December 8 that year, his fiftieth birthday,",
+     "and on December eighth that year, his fiftieth birthday,"
+    ],
+    "he conducted its premiere,",
+    "and Finland celebrated it like a national holiday."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1904",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Home at Ainola",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Sixteen swans, 1915"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "50",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "A birthday premiere",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Thirty years of silence",
+   "lines": [
+    [
+     "In 1926 came Tapiola, his last major orchestral work.",
+     "In nineteen twenty-six came Tapiola, his last major orchestral work;"
+    ],
+    "then nearly thirty years of near silence.",
+    [
+     "In the 1940s, he burned piles of manuscripts",
+     "In the nineteen forties, he burned piles of manuscripts"
+    ],
+    "in the dining-room stove,",
+    [
+     "very likely including his Eighth Symphony.",
+     "very likely including his Eighth Symphony;"
+    ],
+    "afterwards, Aino said, he seemed calmer.",
+    [
+     "He died at Ainola on September 20, 1957, aged 91,",
+     "He died at Ainola on September twentieth, nineteen fifty-seven, at the age of ninety-one,"
+    ],
+    "and rests in its garden."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1926",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "His last great work",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "The stove at Ainola"
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "1957",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Died at Ainola",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Your answer",
+   "lines": [
+    [
+     "One piece of music let a nation hear its own voice.",
+     "One piece of music let a nation hear its own voice;"
+    ],
+    [
+     "Today, Finlandia is still the sound of Finland,",
+     "today, Finlandia is still the sound of Finland,"
+    ],
+    "and Ainola is now a museum.",
+    "His question for you:",
+    "Which piece of music would stand for your home?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "Finlandia",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "The sound of Finland",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "His question",
+        "style": "kicker"
+       },
+       {
+        "text": "Which piece of music",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "would stand for your home?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 8, we remember Jean Sibelius.",
+     "and on December eighth, we remember Jean Sibelius."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Sibelius",
+    "years": "1865 – 1957"
+   }
+  }
+ ]
+}

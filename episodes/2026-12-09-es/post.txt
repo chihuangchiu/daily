@@ -1,0 +1,23 @@
+Título: Grace Hopper: enseñó a las computadoras a entender inglés | Hace 120 años
+
+El 9 de diciembre de 1906 nació en la ciudad de Nueva York la pionera de la computación Grace Hopper.
+
+De niña quería saber cómo funcionaban las cosas, así que desarmó los despertadores de su casa. Estudió matemáticas en Vassar, y en 1934 obtuvo un doctorado en matemáticas en Yale.
+
+Durante la Segunda Guerra Mundial quiso entrar en la Marina, pero la rechazaron: era demasiado mayor y pesaba muy poco. Con un permiso especial, entró en la reserva de la Marina en diciembre de 1943. En 1944 la Marina la envió a Harvard a programar la Mark I, una máquina de calcular del tamaño de una pared. Fue una de las tres primeras personas que la programaron, y escribió su manual.
+
+El 9 de septiembre de 1947, la Mark II de Harvard falló. Su equipo encontró una polilla atrapada en un relé, la pegó con cinta en el cuaderno de registro y escribió en inglés: "First actual case of bug being found" (primer caso real de un bug encontrado). Los ingenieros ya llamaban "bug", bicho, a una falla desde hacía mucho, así que el chiste estaba en la palabra "real". A Hopper le encantaba contar la historia y la hizo famosa; el cuaderno está hoy en el Smithsonian.
+
+En 1949 se unió al equipo que construía la computadora UNIVAC. Entonces las computadoras solo aceptaban números, pero ella preguntó: ¿por qué no escribir programas con palabras en inglés? A principios de los años 50 creó el A-0, uno de los primeros compiladores, que convertía instrucciones en código de máquina. Después llegó FLOW-MATIC, que se programaba con palabras en inglés, y en 1959 de él nació el lenguaje COBOL.
+
+En 1966 el límite de edad la sacó de la Marina; ella dijo que fue el día más triste de su vida. Pero un año después la Marina la llamó de vuelta. En sus charlas repartía cables de unos 30 centímetros: la distancia que recorre la electricidad en una milmillonésima de segundo, un nanosegundo. En 1986, a los 79 años, se retiró como contraalmirante a bordo de la vieja fragata USS Constitution; era entonces la oficial en activo de más edad de la Marina de Estados Unidos.
+
+Murió el día de Año Nuevo de 1992. El destructor USS Hopper lleva su nombre, bancos y gobiernos aún usan COBOL, y ella decía que de lo que más se enorgullecía era de los jóvenes que había formado.
+
+Su pregunta para ti: ¿Qué otra cosa deberían entender las computadoras?
+
+Cuéntanos tu respuesta en los comentarios.
+
+La narración es una voz generada por IA y este video se hizo con ayuda de IA. Si encuentras un error, avísanos en los comentarios.
+
+#UnDíaComoHoy #QuiénCambióElMundoHoy #GraceHopper #COBOL #HistoriaDeLaComputación #MujeresEnLaCiencia #Programación

@@ -1,0 +1,401 @@
+{
+ "date": "2026-12-09",
+ "mmdd": "12.09",
+ "lang": "es",
+ "person": "Grace Hopper",
+ "event": "nacimiento (1906, Nueva York, Estados Unidos)",
+ "title": "Grace Hopper: enseñó a las computadoras a entender inglés | Hace 120 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "¡Enseñó a las computadoras a entender inglés!",
+    [
+     "¿Quién cambió el mundo hoy? 9 de diciembre.",
+     "¿Quién cambió el mundo hoy? Nueve de diciembre."
+    ],
+    [
+     "Un día como hoy, hace 120 años,",
+     "Un día como hoy, hace ciento veinte años,"
+    ],
+    "en Nueva York,",
+    "nació la pionera de la computación Grace Hopper."
+   ],
+   "data": {
+    "hook": "Les enseñó inglés\na las computadoras",
+    "sub": "1906  ──  2026",
+    "sub_at": 2,
+    "name": "Hopper",
+    "name_years": "Grace Hopper · 1906 – 1992",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.29,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Desarmando relojes",
+   "lines": [
+    "De niña, quería saber cómo funcionaba todo,",
+    "y desarmó los despertadores de su casa;",
+    [
+     "en 1934 obtuvo un doctorado en matemáticas en Yale.",
+     "en mil novecientos treinta y cuatro obtuvo un doctorado en matemáticas en Yale."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Desarmando los despertadores"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1934",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Doctorado en matemáticas, Yale",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  La guerra y una máquina gigante",
+   "lines": [
+    "En la Segunda Guerra, quiso entrar en la Marina,",
+    "pero la rechazaron: era mayor y pesaba muy poco;",
+    [
+     "con un permiso especial, entró en diciembre de 1943.",
+     "con un permiso especial, entró en diciembre de mil novecientos cuarenta y tres."
+    ],
+    [
+     "Luego, en 1944, la Marina la envió a Harvard,",
+     "Luego, la Marina la envió a Harvard,"
+    ],
+    "a programar la Mark I, del tamaño de una pared;",
+    "y fue de las tres primeras personas en programarla."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1943",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Entra en la Marina",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Harvard Mark I, 1944"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Un bicho de verdad",
+   "lines": [
+    [
+     "El 9 de septiembre de 1947, la Mark II de Harvard falló;",
+     "El nueve de septiembre de mil novecientos cuarenta y siete, la Mark Dos de Harvard falló;"
+    ],
+    "su equipo encontró una polilla en un relé,",
+    "la pegó en el cuaderno de registro,",
+    "y escribió: primer caso real de bug encontrado.",
+    "Los ingenieros ya llamaban bug, bicho, a una falla;",
+    "el chiste estaba en la palabra real,",
+    "y Hopper hizo famosa la historia."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "La polilla en el registro, 1947"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Bug",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Una vieja palabra para una falla",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Programar con palabras",
+   "lines": [
+    [
+     "En 1949, se unió al equipo que construía la UNIVAC;",
+     "En mil novecientos cuarenta y nueve, se unió al equipo que construía la Univac;"
+    ],
+    "entonces, las computadoras solo entendían números,",
+    "pero ella preguntó: ¿por qué no palabras en inglés?",
+    [
+     "A principios de los años 50, creó el A-0,",
+     "A principios de los años cincuenta, creó el A-cero,"
+    ],
+    "uno de los primeros compiladores,",
+    "que convertía instrucciones en código de máquina;",
+    "luego llegó FLOW-MATIC, con palabras en inglés,",
+    [
+     "y en 1959, de él nació COBOL.",
+     "y en mil novecientos cincuenta y nueve, de él nació Cobol."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "En la UNIVAC, años 50"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 6,
+      "items": [
+       {
+        "text": "A-0",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Uno de los primeros compiladores",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "COBOL",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Nació en 1959",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  La almirante que volvió",
+   "lines": [
+    [
+     "En 1966, el límite de edad la sacó de la Marina:",
+     "En mil novecientos sesenta y seis, el límite de edad la sacó de la Marina:"
+    ],
+    "el día más triste de su vida, dijo;",
+    "pero al año, la Marina la llamó de vuelta.",
+    [
+     "En sus charlas, repartía cables de unos 30 cm:",
+     "En sus charlas, repartía cables de unos treinta centímetros:"
+    ],
+    "lo que viaja la electricidad en un nanosegundo.",
+    [
+     "En 1986, a los 79 años, se retiró como contraalmirante,",
+     "En mil novecientos ochenta y seis, a los setenta y nueve años, se retiró como contraalmirante,"
+    ],
+    [
+     "a bordo de la vieja fragata USS Constitution,",
+     "a bordo de la vieja fragata Constitution,"
+    ],
+    "la oficial en activo de más edad de la Marina."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1966",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "El día más triste",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Nanosegundos de 30 cm"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Su retiro en el USS Constitution"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Tu respuesta",
+   "lines": [
+    [
+     "Murió el día de Año Nuevo de 1992;",
+     "Murió el día de Año Nuevo de mil novecientos noventa y dos;"
+    ],
+    [
+     "el destructor USS Hopper lleva su nombre,",
+     "el destructor Hopper lleva su nombre,"
+    ],
+    [
+     "y bancos y gobiernos aún usan COBOL.",
+     "y bancos y gobiernos aún usan Cobol."
+    ],
+    "Su pregunta para ti:",
+    "¿Qué otra cosa deberían entender las computadoras?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "text": "USS Hopper",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Un destructor con su nombre",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "?",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Su pregunta",
+        "style": "kicker"
+       },
+       {
+        "text": "¿Qué otra cosa deberían",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       },
+       {
+        "text": "entender las computadoras?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 9 de diciembre, recordamos a Grace Hopper.",
+     "y este nueve de diciembre, recordamos a Grace Hopper."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Hopper",
+    "years": "1906 – 1992"
+   }
+  }
+ ]
+}

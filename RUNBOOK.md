@@ -282,7 +282,9 @@ same time as the Japanese YouTube post (Tokyo 07:00; slots.py lists it as "ja YT
   Calywood MiniMax: all 7 clips clean on the first accepted try (Richards: 1 RENDER_FAILED, free); queue ~5–40 min this run.
   The media branch has no README.md now, only other projects' mp4s (qi-bu-shi-post.mp4, you-zi-yin-post.mp4): add/remove only our own file.
 - **2026-12-02 weekly run, 12/07 Schwann zh (made to the old 120 s target):** 483 spoken chars (no punct.), fast body style
-  「明快的台灣紀錄片旁白，語速快。」, 13 chunks (scene-joined), no repeats → 116.3 s (≈0.24 s/char incl. pauses; for 165 s ≈ 660–680 chars).
+  「明快的台灣紀錄片旁白，語速快。」, 13 chunks (scene-joined), no repeats → 116.3 s. Redone to 165 s the same evening: 665 chars → 151.3 s
+  (too short), 727 chars (16 chunks, 5 chapters + legacy, 5 images) → 164.1 s (≈0.226 s/char; zh fast style: aim ~720–740 for 165 s).
+  Old posts replaced with deleteUnpublishedPost (preview → delete, workflowCancelled true) before scheduling the new pair.
 - A subtitle-only fix (spoken text unchanged) can be patched in both episode.json and timeline.json without
   re-running narrate.py.
 

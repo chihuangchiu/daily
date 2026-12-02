@@ -53,3 +53,4 @@
 | 2026-12-09 | Grace Hopper | nacimiento (1906, Nueva York, Estados Unidos) |
 | 2026-12-10 | Eleanor Roosevelt | aprobación de la Declaración Universal de Derechos Humanos (1948, París) |
 | 2026-12-11 | Robert Koch | nacimiento (1843, Clausthal, Alemania) |
+| 2026-12-12 | Guglielmo Marconi | primera señal inalámbrica transatlántica (1901, Signal Hill, Terranova) |

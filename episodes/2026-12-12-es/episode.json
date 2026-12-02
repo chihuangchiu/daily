@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-12",
+ "mmdd": "12.12",
+ "lang": "es",
+ "person": "Guglielmo Marconi",
+ "event": "primera señal inalámbrica transatlántica (1901, Signal Hill, Terranova)",
+ "title": "Marconi: tres clics débiles a través del Atlántico | Hace 125 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Tres clics débiles cruzaron el Atlántico. ¿O no?",
+    [
+     "¿Quién cambió el mundo hoy? 12 de diciembre.",
+     "¿Quién cambió el mundo hoy? Doce de diciembre."
+    ],
+    [
+     "Un día como hoy, hace 125 años, en Terranova,",
+     "Un día como hoy, hace ciento veinticinco años, en Terranova,"
+    ],
+    "Guglielmo Marconi esperaba una señal en Signal Hill."
+   ],
+   "data": {
+    "hook": "Tres clics débiles\ncruzan el Atlántico",
+    "sub": "1901  ──  2026",
+    "sub_at": 2,
+    "name": "Marconi",
+    "name_years": "Guglielmo Marconi · 1874 – 1937",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.3,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  El chico del desván",
+   "lines": [
+    [
+     "Nació en Bolonia, Italia, en 1874;",
+     "Nació en Bolonia, Italia, en mil ochocientos setenta y cuatro;"
+    ],
+    "leyó sobre las ondas invisibles de Hertz,",
+    "y se preguntó si podrían llevar mensajes;",
+    "en el desván familiar, armó sus primeros aparatos;",
+    [
+     "en 1895, mandó una señal tras una colina lejana,",
+     "en mil ochocientos noventa y cinco, mandó una señal tras una colina lejana,"
+    ],
+    "y un disparo desde el otro lado dijo: ¡funcionó!"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1874",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Bolonia, Italia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Ondas invisibles",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "¿Mensajes sin cables?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "El desván de Villa Griffone"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "1895: una señal tras la colina"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Una patente en Londres",
+   "lines": [
+    [
+     "Italia no se interesó; en 1896, se fue a Londres,",
+     "Italia no se interesó; en mil ochocientos noventa y seis, se fue a Londres,"
+    ],
+    "y obtuvo la primera patente mundial de radiotelegrafía;",
+    [
+     "en 1897, fundó su propia empresa,",
+     "en mil ochocientos noventa y siete, fundó su propia empresa,"
+    ],
+    [
+     "y en 1899, sus señales cruzaron el canal de la Mancha.",
+     "y en mil ochocientos noventa y nueve, sus señales cruzaron el canal de la Mancha."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1896",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Rumbo a Londres",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "Primicia mundial",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Patente de radiotelegrafía",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Cruzando la Mancha, 1899"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  La apuesta del Atlántico",
+   "lines": [
+    "Luego vino el Atlántico;",
+    "los expertos decían que la curva de la Tierra",
+    "bloquearía las ondas;",
+    "en Poldhu, Cornualles, alzó un gran anillo de mástiles,",
+    [
+     "pero en septiembre de 1901, una tormenta lo derribó;",
+     "pero en septiembre de mil novecientos uno, una tormenta lo derribó;"
+    ],
+    "con una antena más simple, zarpó a Terranova."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "Una Tierra curva",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "¿Pasarán las ondas?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "La estación de Poldhu, Cornualles"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Terranova",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Al otro lado del océano",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  12 de diciembre de 1901",
+   "lines": [
+    "En Signal Hill, el viento se llevó una cometa,",
+    [
+     "y otra alzó un cable de antena de unos 150 metros.",
+     "y otra alzó un cable de antena de unos ciento cincuenta metros."
+    ],
+    [
+     "El 12 de diciembre, tras el mediodía, contó haber oído",
+     "El doce de diciembre, tras el mediodía, contó haber oído"
+    ],
+    "tres clics débiles: la letra S en código Morse,",
+    [
+     "desde Inglaterra, a unos 3500 kilómetros.",
+     "desde Inglaterra, a unos tres mil quinientos kilómetros."
+    ],
+    "Pero no quedó registro; solo lo oyó su asistente,",
+    "y algunos científicos aún lo dudan;",
+    [
+     "luego, en 1902, en el transatlántico Philadelphia,",
+     "luego, en mil novecientos dos, en el transatlántico Philadelphia,"
+    ],
+    [
+     "señales a más de 3000 km quedaron impresas en cinta.",
+     "señales a más de tres mil kilómetros quedaron impresas en cinta."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "La cometa de Signal Hill, 1901"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "· · ·",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "A unos 3500 km",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "until": 7,
+      "items": [
+       {
+        "text": "Sin registro",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Solo lo oyó su asistente",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "1902",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Prueba en cinta de papel",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Un salvavidas en el mar",
+   "lines": [
+    "Pronto, más y más barcos llevaron radio;",
+    [
+     "en 1909, compartió el Nobel de Física con Karl Braun;",
+     "en mil novecientos nueve, compartió el Nobel de Física con Karl Braun;"
+    ],
+    [
+     "en 1912, el Titanic pidió ayuda por radio al hundirse,",
+     "en mil novecientos doce, el Titanic pidió ayuda por radio al hundirse,"
+    ],
+    [
+     "y el Carpathia rescató a unos 700 sobrevivientes.",
+     "y el Carpathia rescató a unos setecientos sobrevivientes."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1909",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Nobel compartido con Braun",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "El rescate del Carpathia, 1912"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Tu respuesta",
+   "lines": [
+    [
+     "Marconi murió en Roma en 1937;",
+     "Marconi murió en Roma en mil novecientos treinta y siete;"
+    ],
+    "la radio no fue obra de un solo hombre; muchos ayudaron,",
+    "pero él hizo práctica la telegrafía sin hilos;",
+    "hoy, teléfonos y wifi siguen usando ondas invisibles;",
+    "y si pudieras enviar tres letras, ¿cuáles serían?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Muchas manos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Radio · Teléfono · Wi-Fi",
+        "style": "huge",
+        "size": 60,
+        "color": "red"
+       },
+       {
+        "text": "Todo en ondas invisibles",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "?",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Y si pudieras enviar tres letras,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "¿cuáles serían?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 12 de diciembre, recordamos a Guglielmo Marconi.",
+     "y este doce de diciembre, recordamos a Guglielmo Marconi."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Marconi",
+    "years": "1874 – 1937"
+   }
+  }
+ ]
+}

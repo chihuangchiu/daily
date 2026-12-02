@@ -51,3 +51,4 @@
 | 2026-12-07 | Theodor Schwann | nacimiento (1810, Neuss, Alemania) |
 | 2026-12-08 | Jean Sibelius | nacimiento (1865, Hämeenlinna, Finlandia) |
 | 2026-12-09 | Grace Hopper | nacimiento (1906, Nueva York, Estados Unidos) |
+| 2026-12-10 | Eleanor Roosevelt | aprobación de la Declaración Universal de Derechos Humanos (1948, París) |

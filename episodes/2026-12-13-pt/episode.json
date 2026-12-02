@@ -1,0 +1,463 @@
+{
+ "date": "2026-12-13",
+ "mmdd": "12.13",
+ "lang": "pt",
+ "person": "Heinrich Heine",
+ "event": "born (1797, Düsseldorf, Germany)",
+ "title": "Heine: onde queimam livros, acabam queimando pessoas | Há 229 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Onde queimam livros, acabam queimando pessoas.",
+    [
+     "Quem mudou o mundo hoje? 13 de dezembro.",
+     "Quem mudou o mundo hoje? Treze de dezembro."
+    ],
+    [
+     "Há 229 anos, em Düsseldorf, na Alemanha,",
+     "Há duzentos e vinte e nove anos, em Düsseldorf, na Alemanha,"
+    ],
+    "nascia o poeta Heinrich Heine, de família judia;",
+    "e uma frase sua de juventude se cumpriria."
+   ],
+   "data": {
+    "hook": "Onde queimam livros,\nacabam queimando pessoas",
+    "sub": "1797  ──  2026",
+    "sub_at": 2,
+    "name": "Heine",
+    "name_years": "Heinrich Heine · 1797 – 1856",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.4,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  O filho do comerciante",
+   "lines": [
+    "De menino, o chamavam de Harry; o pai vendia tecidos;",
+    "tentou o comércio e o direito, mas só amava a poesia;",
+    "aos vinte e poucos, escreveu a tragédia Almansor;",
+    "nela, o Corão é queimado numa praça de Granada,",
+    "e um personagem, Hassan, diz: Isso foi só um prelúdio;",
+    "onde queimam livros, acabam queimando também pessoas.",
+    [
+     "Em 1825, foi batizado cristão;",
+     "Em mil oitocentos e vinte e cinco, foi batizado cristão;"
+    ],
+    "e o chamou de seu ingresso para a cultura europeia."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Filho de comerciante, Düsseldorf"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Almansor",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Tragédia escrita em 1820–21",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "text": "Queimar livros",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "→ queimar pessoas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "1825",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Ingresso para a cultura europeia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  O Livro das Canções",
+   "lines": [
+    [
+     "Em 1827, seu Livro das Canções o tornou famoso;",
+     "Em mil oitocentos e vinte e sete, seu Livro das Canções o tornou famoso;"
+    ],
+    "um poema fala da Lorelei, uma rocha no Reno,",
+    "onde o canto de uma moça leva os barqueiros às pedras.",
+    [
+     "Em 1837, Friedrich Silcher o musicou,",
+     "Em mil oitocentos e trinta e sete, Friedrich Silcher o musicou,"
+    ],
+    "e o poema virou canção popular em toda a Alemanha;",
+    "Schubert e Schumann musicaram outros poemas dele."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1827",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "O Livro das Canções",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "A rocha Lorelei, no Reno"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "1837",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Música de Friedrich Silcher",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Schubert · Schumann",
+        "style": "huge",
+        "size": 70,
+        "color": "red"
+       },
+       {
+        "text": "Canções sobre seus poemas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Rumo a Paris",
+   "lines": [
+    [
+     "Em 1831, foi a Paris escrever para um jornal alemão;",
+     "Em mil oitocentos e trinta e um, foi a Paris escrever para um jornal alemão;"
+    ],
+    [
+     "em 1835, a Confederação Germânica proibiu sua obra,",
+     "em mil oitocentos e trinta e cinco, a Confederação Germânica proibiu sua obra,"
+    ],
+    "e ele virou um exilado sem poder voltar."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Chegando a Paris, 1831"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Exílio",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Escritos proibidos em 1835",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Um conto de inverno",
+   "lines": [
+    [
+     "Em 1843, enfim visitou a mãe em Hamburgo;",
+     "Em mil oitocentos e quarenta e três, enfim visitou a mãe em Hamburgo;"
+    ],
+    [
+     "em 1844, publicou Alemanha: Um Conto de Inverno,",
+     "em mil oitocentos e quarenta e quatro, publicou Alemanha: Um Conto de Inverno,"
+    ],
+    "um longo poema que zomba da censura com humor."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "De volta para casa no inverno, 1843"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1844",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Alemanha: Um Conto de Inverno",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  O túmulo de colchões",
+   "lines": [
+    [
+     "Em 1848, adoeceu e passou oito anos de cama;",
+     "Em mil oitocentos e quarenta e oito, adoeceu e passou oito anos de cama;"
+    ],
+    "chamava aquilo de seu túmulo de colchões;",
+    "ditando a secretários, seguiu escrevendo poemas;",
+    [
+     "em 17 de fevereiro de 1856, morreu em Paris.",
+     "em dezessete de fevereiro de mil oitocentos e cinquenta e seis, morreu em Paris."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "8 anos",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "De cama",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "O 'túmulo de colchões'"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1856",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Morreu em Paris",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Depois do fogo",
+   "lines": [
+    [
+     "Em 10 de maio de 1933, em Berlim,",
+     "Em dez de maio de mil novecentos e trinta e três, em Berlim,"
+    ],
+    "os nazistas queimaram livros, inclusive os de Heine;",
+    "depois, assassinaram milhões de judeus,",
+    "e a frase dele virou uma profecia.",
+    "Hoje, sob a praça, há uma sala de estantes vazias,",
+    "e a frase de Heine aparece ao lado;",
+    "se viessem queimar livros, qual você salvaria?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1933",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Queima de livros em Berlim",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Uma profecia",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "A biblioteca vazia, Berlim"
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se viessem queimar livros,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       },
+       {
+        "text": "qual você salvaria?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 13 de dezembro, lembramos de Heinrich Heine.",
+     "e neste treze de dezembro, lembramos de Heinrich Heine."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Heine",
+    "years": "1797 – 1856"
+   }
+  }
+ ]
+}

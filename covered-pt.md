@@ -54,3 +54,4 @@
 | 2026-12-10 | Eleanor Roosevelt | Declaração Universal dos Direitos Humanos adotada (1948, Paris) |
 | 2026-12-11 | Robert Koch | nascimento (1843, Clausthal, Alemanha) |
 | 2026-12-12 | Guglielmo Marconi | primeiro sinal sem fio transatlântico (1901, Signal Hill, Terra Nova) |
+| 2026-12-13 | Heinrich Heine | nascimento (1797, Düsseldorf, Alemanha) |

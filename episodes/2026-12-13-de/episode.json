@@ -1,0 +1,484 @@
+{
+ "date": "2026-12-13",
+ "mmdd": "12.13",
+ "lang": "de",
+ "person": "Heinrich Heine",
+ "event": "Geburtstag (1797, Düsseldorf, Deutschland)",
+ "title": "Heine: Dort wo man Bücher verbrennt … | Vor 229 Jahren",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Dort wo man Bücher verbrennt, verbrennt man auch am Ende Menschen.",
+    [
+     "Wer hat heute die Welt verändert? Der 13. Dezember.",
+     "Wer hat heute die Welt verändert? Der dreizehnte Dezember."
+    ],
+    [
+     "Heute vor 229 Jahren wurde in Düsseldorf",
+     "Heute vor zweihundertneunundzwanzig Jahren wurde in Düsseldorf"
+    ],
+    "der Dichter Heine als Sohn jüdischer Eltern geboren;",
+    "ein Satz aus seiner Jugend sollte wahr werden."
+   ],
+   "data": {
+    "hook": "Erst brennen Bücher,\ndann Menschen",
+    "sub": "1797  ──  2026",
+    "sub_at": 2,
+    "name": "Heine",
+    "name_years": "Heinrich Heine · 1797 – 1856",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.4,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Der Sohn des Tuchhändlers",
+   "lines": [
+    "Als Kind hieß er Harry, Sohn eines Tuchhändlers;",
+    "er versuchte Handel und Jura, doch er liebte nur Verse;",
+    [
+     "mit Anfang zwanzig schrieb er die Tragödie »Almansor«;",
+     "mit Anfang zwanzig schrieb er die Tragödie Almansor;"
+    ],
+    "darin wird in Granada der Koran verbrannt,",
+    [
+     "und die Figur Hassan sagt: »Das war ein Vorspiel nur,",
+     "und die Figur Hassan sagt: Das war ein Vorspiel nur,"
+    ],
+    "dort wo man Bücher verbrennt,",
+    [
+     "verbrennt man auch am Ende Menschen.«",
+     "verbrennt man auch am Ende Menschen."
+    ],
+    [
+     "1825 ließ er sich christlich taufen;",
+     "Achtzehnhundertfünfundzwanzig ließ er sich christlich taufen;"
+    ],
+    [
+     "er nannte es sein »Entréebillet« zur europäischen Kultur.",
+     "er nannte es sein Entréebillet zur europäischen Kultur."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Sohn eines Tuchhändlers, Düsseldorf"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Almansor",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Eine Tragödie, geschrieben 1820–21",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 7,
+      "items": [
+       {
+        "text": "Bücher brennen",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "→ dann Menschen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "1825",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Eintritt in die europäische Kultur",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Das Buch der Lieder",
+   "lines": [
+    [
+     "1827 machte ihn das »Buch der Lieder« berühmt;",
+     "Achtzehnhundertsiebenundzwanzig machte ihn das Buch der Lieder berühmt;"
+    ],
+    [
+     "»Die Lorelei« erzählt von einem Felsen am Rhein,",
+     "Die Lorelei erzählt von einem Felsen am Rhein,"
+    ],
+    "wo eine singende Jungfrau Schiffer ins Riff lockt.",
+    [
+     "1837 vertonte es Friedrich Silcher,",
+     "Achtzehnhundertsiebenunddreißig vertonte es Friedrich Silcher,"
+    ],
+    "und es wurde ein Volkslied, das jeder kannte;",
+    "Schubert und Schumann vertonten andere seiner Gedichte."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1827",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Buch der Lieder",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Der Loreley-Felsen am Rhein"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "1837",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Melodie von Friedrich Silcher",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Schubert · Schumann",
+        "style": "huge",
+        "size": 70,
+        "color": "red"
+       },
+       {
+        "text": "Lieder nach seinen Gedichten",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Auf nach Paris",
+   "lines": [
+    [
+     "1831 zog er nach Paris,",
+     "Achtzehnhunderteinunddreißig zog er nach Paris,"
+    ],
+    "als Korrespondent einer deutschen Zeitung;",
+    [
+     "1835 verbot der Deutsche Bund all seine Schriften,",
+     "achtzehnhundertfünfunddreißig verbot der Deutsche Bund all seine Schriften,"
+    ],
+    "und er wurde ein Exilant, der nicht heimkehren konnte."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Ankunft in Paris, 1831"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Exil",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "1835: alle Schriften verboten",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Ein Wintermärchen",
+   "lines": [
+    [
+     "1843 besuchte er endlich seine Mutter in Hamburg;",
+     "Achtzehnhundertdreiundvierzig besuchte er endlich seine Mutter in Hamburg;"
+    ],
+    [
+     "1844 erschien »Deutschland. Ein Wintermärchen«,",
+     "achtzehnhundertvierundvierzig erschien Deutschland. Ein Wintermärchen,"
+    ],
+    "ein langes Gedicht, das mit scharfen, witzigen Versen",
+    "die deutsche Zensur verspottete."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Heimfahrt im Winter, 1843"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1844",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Deutschland. Ein Wintermärchen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Die Matratzengruft",
+   "lines": [
+    [
+     "1848 erkrankte er und lag acht Jahre im Bett;",
+     "Achtzehnhundertachtundvierzig erkrankte er und lag acht Jahre im Bett;"
+    ],
+    [
+     "er nannte es seine »Matratzengruft«;",
+     "er nannte es seine Matratzengruft;"
+    ],
+    "er diktierte Sekretären und schrieb weiter Gedichte;",
+    [
+     "am 17. Februar 1856 starb er in Paris.",
+     "am siebzehnten Februar achtzehnhundertsechsundfünfzig starb er in Paris."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "8 Jahre",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Im Bett",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Die »Matratzengruft«"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1856",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Gestorben in Paris",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Nach dem Feuer",
+   "lines": [
+    [
+     "Am 10. Mai 1933 verbrannten die Nazis in Berlin Bücher,",
+     "Am zehnten Mai neunzehnhundertdreiunddreißig verbrannten die Nazis in Berlin Bücher,"
+    ],
+    "darunter auch Heines Werke;",
+    "dann ermordeten sie Millionen Juden,",
+    "und sein Satz wurde zur Prophezeiung.",
+    "Unter dem Platz liegt heute ein Raum leerer Regale,",
+    "daneben steht Heines Satz;",
+    "wenn Bücher brennen sollten, welches würdest du retten?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1933",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Bücherverbrennung in Berlin",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Prophezeiung",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Die leere Bibliothek, Berlin"
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Wenn Bücher brennen sollten,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       },
+       {
+        "text": "welches würdest du retten?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 13. Dezember erinnern wir an Heinrich Heine.",
+     "und am dreizehnten Dezember erinnern wir an Heinrich Heine."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Heine",
+    "years": "1797 – 1856"
+   }
+  }
+ ]
+}

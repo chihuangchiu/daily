@@ -1,0 +1,444 @@
+{
+ "date": "2026-12-08",
+ "mmdd": "12.08",
+ "lang": "es",
+ "person": "Jean Sibelius",
+ "event": "nacimiento (1865, Hämeenlinna, Finlandia)",
+ "title": "Sibelius: una obra musical despertó a toda una nación | Hace 161 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "¡Una sola obra musical despertó a toda una nación!",
+    [
+     "¿Quién cambió el mundo hoy? 8 de diciembre.",
+     "¿Quién cambió el mundo hoy? Ocho de diciembre."
+    ],
+    [
+     "Un día como hoy, hace 161 años,",
+     "Un día como hoy, hace ciento sesenta y un años,"
+    ],
+    "en Hämeenlinna, Finlandia,",
+    [
+     "nació el compositor Jean Sibelius.",
+     "nació el compositor Yan Sibelius."
+    ]
+   ],
+   "data": {
+    "hook": "Una obra musical\ndespertó a un país",
+    "sub": "1865  ──  2026",
+    "sub_at": 2,
+    "name": "Sibelius",
+    "name_years": "Jean Sibelius · 1865 – 1957",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.39,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  El niño del violín",
+   "lines": [
+    [
+     "Su padre, un médico, murió cuando él era muy pequeño.",
+     "Su padre, un médico, murió cuando él era muy pequeño;"
+    ],
+    [
+     "De niño, le encantaba tocar el violín.",
+     "de niño, le encantaba tocar el violín;"
+    ],
+    "fue a Helsinki a estudiar derecho,",
+    "pero al final eligió la música."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Hämeenlinna, su ciudad natal"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Música",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Dejó el derecho",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Una voz de los mitos",
+   "lines": [
+    "De la antigua epopeya finlandesa, el Kalevala,",
+    "tomó al trágico héroe Kullervo,",
+    [
+     "para una gran obra con solistas y coro masculino.",
+     "para una gran obra con solistas y coro masculino;"
+    ],
+    [
+     "En 1892, Kullervo se estrenó en Helsinki,",
+     "en mil ochocientos noventa y dos, Kullervo se estrenó en Helsinki,"
+    ],
+    "y el joven Sibelius se hizo un nombre."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Kullervo, Helsinki 1892"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1892",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Un triunfo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Finlandia",
+   "lines": [
+    "Mientras Rusia apretaba su control,",
+    [
+     "los periódicos finlandeses sufrían la censura.",
+     "los periódicos finlandeses sufrían la censura;"
+    ],
+    [
+     "En noviembre de 1899, Helsinki celebró la Fiesta de la Prensa,",
+     "en noviembre de mil ochocientos noventa y nueve, Helsinki celebró la Fiesta de la Prensa,"
+    ],
+    [
+     "en defensa de la libertad de prensa.",
+     "en defensa de la libertad de prensa;"
+    ],
+    "Sibelius compuso la música de sus escenas teatrales,",
+    "y su final, Finlandia despierta, se convirtió en Finlandia.",
+    [
+     "Para burlar a los censores, a menudo usaba otros títulos.",
+     "Para burlar a los censores, a menudo usaba otros títulos;"
+    ],
+    "más tarde, su melodía de himno recibió letra,",
+    [
+     "y es una de las grandes canciones patrias de Finlandia.",
+     "y es una de las grandes canciones patrias de Finlandia;"
+    ],
+    "en inglés, también se canta como el himno Be Still, My Soul."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Fiesta de la Prensa, 1899"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 7,
+      "items": [
+       {
+        "text": "Finlandia",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Finlandia despierta",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "Himno",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Be Still, My Soul",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Los cisnes de Ainola",
+   "lines": [
+    [
+     "En 1904, él y su esposa, Aino, se mudaron a Ainola.",
+     "En mil novecientos cuatro, él y su esposa, Aino, se mudaron a Ainola;"
+    ],
+    [
+     "El 21 de abril de 1915 vio dieciséis cisnes en círculo,",
+     "el veintiuno de abril de mil novecientos quince vio dieciséis cisnes volando en círculo,"
+    ],
+    "y exclamó: ¡Dios mío, qué hermosos!",
+    [
+     "Se volvieron el tema del final de su Quinta Sinfonía.",
+     "Se volvieron el tema del final de su Quinta Sinfonía;"
+    ],
+    [
+     "El 8 de diciembre de ese año, al cumplir cincuenta,",
+     "y el ocho de diciembre de ese año, el día en que cumplía cincuenta,"
+    ],
+    "dirigió su estreno,",
+    "y Finlandia lo celebró como una fiesta nacional."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1904",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Su hogar en Ainola",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Dieciséis cisnes, 1915"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "50",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Un estreno de cumpleaños",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Treinta años de silencio",
+   "lines": [
+    [
+     "En 1926 llegó Tapiola, su última gran obra orquestal;",
+     "En mil novecientos veintiséis llegó Tapiola, su última gran obra orquestal;"
+    ],
+    "después, casi treinta años de casi silencio.",
+    [
+     "En los años cuarenta, quemó montones de manuscritos",
+     "En los años cuarenta, quemó montones de manuscritos"
+    ],
+    "en la estufa del comedor,",
+    [
+     "muy probablemente también su Octava Sinfonía.",
+     "muy probablemente también su Octava Sinfonía;"
+    ],
+    "después, contó Aino, parecía más tranquilo.",
+    [
+     "Murió en Ainola el 20 de septiembre de 1957, a los 91 años,",
+     "Murió en Ainola el veinte de septiembre de mil novecientos cincuenta y siete, a los noventa y un años,"
+    ],
+    "y descansa en su jardín."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1926",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Su última gran obra",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "La estufa de Ainola"
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "1957",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Murió en Ainola",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Tu respuesta",
+   "lines": [
+    [
+     "Una obra musical hizo que un país oyera su propia voz.",
+     "Una obra musical hizo que un país oyera su propia voz;"
+    ],
+    [
+     "Hoy, Finlandia sigue siendo el sonido del país,",
+     "hoy, Finlandia sigue siendo el sonido del país,"
+    ],
+    "y Ainola es ahora un museo.",
+    "Su pregunta para ti:",
+    "¿Qué obra musical representaría a tu tierra?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "Finlandia",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "El sonido de Finlandia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "?",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Su pregunta",
+        "style": "kicker"
+       },
+       {
+        "text": "¿Qué obra musical",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "representaría a tu tierra?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 8 de diciembre, recordamos a Jean Sibelius.",
+     "y este ocho de diciembre, recordamos a Yan Sibelius."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Sibelius",
+    "years": "1865 – 1957"
+   }
+  }
+ ]
+}

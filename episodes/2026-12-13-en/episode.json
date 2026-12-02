@@ -1,0 +1,463 @@
+{
+ "date": "2026-12-13",
+ "mmdd": "12.13",
+ "lang": "en",
+ "person": "Heinrich Heine",
+ "event": "born (1797, Düsseldorf, Germany)",
+ "title": "Heine: Where They Burn Books, They Burn People | 229 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Where they burn books, they end up burning people.",
+    [
+     "Who changed the world today? December 13.",
+     "Who changed the world today? December thirteenth."
+    ],
+    [
+     "229 years ago today, in Düsseldorf, Germany,",
+     "Two hundred twenty-nine years ago today, in Düsseldorf, Germany,"
+    ],
+    "the poet Heinrich Heine was born to a Jewish family;",
+    "a line he wrote in his early twenties would come true."
+   ],
+   "data": {
+    "hook": "Where they burn books,\nthey burn people",
+    "sub": "1797  ──  2026",
+    "sub_at": 2,
+    "name": "Heine",
+    "name_years": "Heinrich Heine · 1797 – 1856",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.4,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  The cloth merchant's son",
+   "lines": [
+    "As a boy he was called Harry; his father sold cloth;",
+    "he tried business, then law, but loved only poetry;",
+    "in his early twenties, he wrote a tragedy, Almansor;",
+    "in it, the Koran is burned in a square in Granada,",
+    "and a character, Hassan, says: That was only a prelude;",
+    "where they burn books, they end up burning people too.",
+    [
+     "In 1825, he was baptized a Christian;",
+     "In eighteen twenty-five, he was baptized a Christian;"
+    ],
+    "he called it his ticket into European culture."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A cloth merchant's son, Düsseldorf"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Almansor",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "A tragedy, written in 1820–21",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "text": "Burn books",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "→ burn people",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "1825",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "A ticket into European culture",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  The Book of Songs",
+   "lines": [
+    [
+     "In 1827, his Book of Songs made him famous;",
+     "In eighteen twenty-seven, his Book of Songs made him famous;"
+    ],
+    "one poem tells of the Lorelei, a rock on the Rhine,",
+    "where a maiden's song lures boatmen onto the reef.",
+    [
+     "In 1837, Friedrich Silcher set it to music,",
+     "In eighteen thirty-seven, Friedrich Silcher set it to music,"
+    ],
+    "and it became a folk song every German knew;",
+    "Schubert and Schumann set his other poems to music."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1827",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "The Book of Songs",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "The Lorelei rock on the Rhine"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "1837",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Music by Friedrich Silcher",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Schubert · Schumann",
+        "style": "huge",
+        "size": 70,
+        "color": "red"
+       },
+       {
+        "text": "Songs on his poems",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Off to Paris",
+   "lines": [
+    [
+     "In 1831, he moved to Paris to write for a German paper;",
+     "In eighteen thirty-one, he moved to Paris to write for a German paper;"
+    ],
+    [
+     "in 1835, the German Confederation banned his writings,",
+     "in eighteen thirty-five, the German Confederation banned his writings,"
+    ],
+    "and he became an exile who could not go home."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Arriving in Paris, 1831"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Exile",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "All his writings banned in 1835",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  A Winter's Tale",
+   "lines": [
+    [
+     "In 1843, he finally visited his mother in Hamburg;",
+     "In eighteen forty-three, he finally visited his mother in Hamburg;"
+    ],
+    [
+     "in 1844 came his long poem, Germany: A Winter's Tale,",
+     "in eighteen forty-four came his long poem, Germany: A Winter's Tale,"
+    ],
+    "mocking German censorship with sharp, funny verse."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Back home in winter, 1843"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1844",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Germany: A Winter's Tale",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  The mattress grave",
+   "lines": [
+    [
+     "In 1848, he fell ill, and spent eight years in bed;",
+     "In eighteen forty-eight, he fell ill, and spent eight years in bed;"
+    ],
+    "he called it his mattress grave;",
+    "dictating to secretaries, he kept on writing poems;",
+    [
+     "on February 17, 1856, he died in Paris.",
+     "on February seventeenth, eighteen fifty-six, he died in Paris."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "8 years",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "In bed",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "The 'mattress grave'"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1856",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Died in Paris",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  After the fire",
+   "lines": [
+    [
+     "On May 10, 1933, the Nazis burned books in Berlin,",
+     "On May tenth, nineteen thirty-three, the Nazis burned books in Berlin,"
+    ],
+    "and Heine's books went into the flames;",
+    "then the Nazis murdered millions of Jews,",
+    "and his line became a prophecy.",
+    "Under that square today lies a room of empty shelves,",
+    "and Heine's line is quoted beside it;",
+    "if they came to burn books, which one would you save?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1933",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Book burning in Berlin",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "A prophecy",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "The empty library, Berlin"
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If they came to burn books,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       },
+       {
+        "text": "which one would you save?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 13, we remember Heinrich Heine.",
+     "and on December thirteenth, we remember Heinrich Heine."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Heine",
+    "years": "1797 – 1856"
+   }
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+{
+ "date": "2026-12-12",
+ "mmdd": "12.12",
+ "lang": "en",
+ "person": "Guglielmo Marconi",
+ "event": "first transatlantic wireless signal (1901, Signal Hill, Newfoundland)",
+ "title": "Marconi: Three Faint Clicks Across the Atlantic | 125 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Three faint clicks crossed the Atlantic. Or did they?",
+    [
+     "Who changed the world today? December 12.",
+     "Who changed the world today? December twelfth."
+    ],
+    [
+     "125 years ago today, on Signal Hill in Newfoundland,",
+     "One hundred twenty-five years ago today, on Signal Hill in Newfoundland,"
+    ],
+    "Guglielmo Marconi listened for a signal."
+   ],
+   "data": {
+    "hook": "Three faint clicks\nacross the Atlantic",
+    "sub": "1901  ──  2026",
+    "sub_at": 2,
+    "name": "Marconi",
+    "name_years": "Guglielmo Marconi · 1874 – 1937",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.3,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  The boy in the attic",
+   "lines": [
+    [
+     "Born in Bologna, Italy, in 1874,",
+     "Born in Bologna, Italy, in eighteen seventy-four,"
+    ],
+    "he read about Hertz's invisible waves,",
+    "and wondered if they could carry messages;",
+    "in his family's attic, he built his first equipment;",
+    [
+     "in 1895, he sent a signal past a distant hill,",
+     "in eighteen ninety-five, he sent a signal past a distant hill,"
+    ],
+    "and a gunshot from the far side said: it worked!"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1874",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Bologna, Italy",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Invisible waves",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Messages without wires?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "The attic lab at Villa Griffone"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "1895: a signal past the hill"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  A patent in London",
+   "lines": [
+    [
+     "Italy wasn't interested, so in 1896, he moved to London,",
+     "Italy wasn't interested, so in eighteen ninety-six, he moved to London,"
+    ],
+    "and won the world's first wireless telegraphy patent;",
+    [
+     "in 1897, he started his own wireless company,",
+     "in eighteen ninety-seven, he started his own wireless company,"
+    ],
+    [
+     "and in 1899, his signals crossed the English Channel.",
+     "and in eighteen ninety-nine, his signals crossed the English Channel."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1896",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Off to London",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "World first",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "A wireless telegraphy patent",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Across the English Channel, 1899"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Betting on the Atlantic",
+   "lines": [
+    "Next came the Atlantic;",
+    "experts said the Earth's curve would block the waves;",
+    "at Poldhu in Cornwall, he built a giant ring of masts,",
+    [
+     "but in September 1901, a storm knocked it down;",
+     "but in September nineteen oh one, a storm knocked it down;"
+    ],
+    "with a simpler aerial, he sailed to Newfoundland."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "A curved Earth",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Can the waves get past it?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "The Poldhu station, Cornwall"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Newfoundland",
+        "style": "huge",
+        "size": 95,
+        "color": "red"
+       },
+       {
+        "text": "Across the ocean",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  December 12, 1901",
+   "lines": [
+    "On Signal Hill, the wind carried off a kite,",
+    [
+     "so another kite lifted a 500-foot antenna wire.",
+     "so another kite lifted a five-hundred-foot antenna wire."
+    ],
+    [
+     "On December 12, just after noon, he reported hearing",
+     "On December twelfth, just after noon, he reported hearing"
+    ],
+    "three faint clicks: the letter S in Morse code,",
+    [
+     "from England, 2,100 miles away.",
+     "from England, twenty-one hundred miles away."
+    ],
+    "But nothing was recorded; only his assistant heard it,",
+    "and some scientists still doubt it;",
+    [
+     "then in 1902, aboard the liner Philadelphia,",
+     "then in nineteen oh two, aboard the liner Philadelphia,"
+    ],
+    [
+     "signals from 2,000 miles away were printed on tape.",
+     "signals from two thousand miles away were printed on tape."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Signal Hill kite, December 1901"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "· · ·",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "2,100 miles away",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "until": 7,
+      "items": [
+       {
+        "text": "No record",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Only his assistant heard it",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "1902",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Proof on paper tape",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  A lifeline at sea",
+   "lines": [
+    "Soon, more and more ships carried wireless;",
+    [
+     "in 1909, he shared the Physics Nobel with Karl Braun;",
+     "in nineteen oh nine, he shared the Physics Nobel with Karl Braun;"
+    ],
+    [
+     "in 1912, the sinking Titanic radioed for help,",
+     "in nineteen twelve, the sinking Titanic radioed for help,"
+    ],
+    [
+     "and the Carpathia rescued about 700 survivors.",
+     "and the Carpathia rescued about seven hundred survivors."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1909",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Nobel Prize, shared with Braun",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Carpathia's rescue, 1912"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Your answer",
+   "lines": [
+    [
+     "Marconi died in Rome in 1937;",
+     "Marconi died in Rome in nineteen thirty-seven;"
+    ],
+    "radio wasn't one man's work; many others helped,",
+    "but he made wireless telegraphy practical;",
+    "today, phones and Wi-Fi still ride invisible waves;",
+    "so if you could send three letters, what would they be?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Many hands",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Radio · Phones · Wi-Fi",
+        "style": "huge",
+        "size": 60,
+        "color": "red"
+       },
+       {
+        "text": "All on invisible waves",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "So if you could send three letters,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "what would they be?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 12, we remember Guglielmo Marconi.",
+     "and on December twelfth, we remember Guglielmo Marconi."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Marconi",
+    "years": "1874 – 1937"
+   }
+  }
+ ]
+}

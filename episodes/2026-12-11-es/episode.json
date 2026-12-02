@@ -1,0 +1,430 @@
+{
+ "date": "2026-12-11",
+ "mmdd": "12.11",
+ "lang": "es",
+ "person": "Robert Koch",
+ "event": "nacimiento (1843, Clausthal, Alemania)",
+ "title": "Robert Koch: el médico rural que atrapó al asesino de la tuberculosis | Hace 183 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "¡Un médico rural atrapó al asesino de la tuberculosis!",
+    [
+     "¿Quién cambió el mundo hoy? 11 de diciembre.",
+     "¿Quién cambió el mundo hoy? Once de diciembre."
+    ],
+    [
+     "Un día como hoy, hace 183 años,",
+     "Un día como hoy, hace ciento ochenta y tres años,"
+    ],
+    "en un pueblo minero alemán, nació Robert Koch."
+   ],
+   "data": {
+    "hook": "Un médico rural atrapó\nal asesino de la TB",
+    "sub": "1843  ──  2026",
+    "sub_at": 2,
+    "name": "Koch",
+    "name_years": "Robert Koch · 1843 – 1910",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.4,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  El microscopio de un médico rural",
+   "lines": [
+    [
+     "En 1872, fue médico rural en Wollstein;",
+     "En mil ochocientos setenta y dos, fue médico rural en Wollstein;"
+    ],
+    "su esposa le regaló un microscopio,",
+    "y con una cortina armó un laboratorio en su consultorio;",
+    "el ántrax mataba vacas y ovejas."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1872",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Médico rural",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Su laboratorio en Wollstein"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  El secreto del ántrax",
+   "lines": [
+    "En la sangre de animales muertos, vio gérmenes como bastones;",
+    "en ratones, también causaban ántrax;",
+    "formaban esporas que viven años en la tierra.",
+    [
+     "En 1876, mostró sus resultados en Breslau:",
+     "En mil ochocientos setenta y seis, mostró sus resultados en Breslau:"
+    ],
+    "la primera prueba de que un germen causa una enfermedad."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Ántrax",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Gérmenes en forma de bastón",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Esporas",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Años vivas en la tierra",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Mostrando el ántrax en Breslau, 1876"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Un laboratorio en Berlín",
+   "lines": [
+    [
+     "En 1880, pasó a la Oficina Imperial de Salud, en Berlín;",
+     "En mil ochocientos ochenta, pasó a la Oficina Imperial de Salud, en Berlín;"
+    ],
+    "teñía las bacterias y las fotografiaba,",
+    "y cultivaba cada germen puro en medios sólidos.",
+    "Luego persiguió al asesino más temido: la tuberculosis;",
+    "según una estimación, mataba a una de cada siete personas",
+    "en Europa y América;",
+    "una tinción mejor por fin hizo visible su germen."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Cultivos puros en Berlín"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 6,
+      "items": [
+       {
+        "text": "1 de cada 7",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Muertes por tuberculosis",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "Visible",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  24 de marzo de 1882",
+   "lines": [
+    [
+     "La noche del 24 de marzo de 1882,",
+     "La noche del veinticuatro de marzo de mil ochocientos ochenta y dos,"
+    ],
+    "Koch habló ante la Sociedad de Fisiología de Berlín;",
+    "en cada enfermo de tuberculosis, halló un bacilo diminuto;",
+    "lo cultivó, y con él enfermó a los animales.",
+    "Al terminar, la sala calló:",
+    "ni aplausos, ni objeciones;",
+    "entre el público, el joven Paul Ehrlich quedó muy conmovido;",
+    "un siglo después, esa fecha se volvió",
+    "el Día Mundial de la Tuberculosis."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Berlín, 24 de marzo de 1882"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 7,
+      "items": [
+       {
+        "text": "Silencio",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Ni aplausos, ni objeciones",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "24 de marzo",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Día Mundial de la Tuberculosis",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  El cólera y las reglas",
+   "lines": [
+    [
+     "En 1883, persiguió el cólera hasta Egipto y la India;",
+     "En mil ochocientos ochenta y tres, persiguió el cólera hasta Egipto y la India;"
+    ],
+    [
+     "en Calcuta, a inicios de 1884, halló un germen como una coma,",
+     "en Calcuta, a inicios de mil ochocientos ochenta y cuatro, halló un germen como una coma,"
+    ],
+    "y mostró que se propaga por el agua sucia de beber.",
+    "Escribió los postulados de Koch,",
+    "para probar que un germen causa una enfermedad;",
+    [
+     "en 1890, su cura para la tuberculosis fracasó,",
+     "en mil ochocientos noventa, su cura para la tuberculosis fracasó,"
+    ],
+    "pero la tuberculina después sirvió para detectarla."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Estanques de agua en Calcuta, 1884"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "Postulados de Koch",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "Probar qué germen causa un mal",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1890",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Una cura fallida",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Tu respuesta",
+   "lines": [
+    [
+     "En 1905, ganó el Nobel por su trabajo sobre la tuberculosis;",
+     "En mil novecientos cinco, ganó el Nobel por su trabajo sobre la tuberculosis;"
+    ],
+    [
+     "murió en Baden-Baden el 27 de mayo de 1910.",
+     "murió en Baden-Baden el veintisiete de mayo de mil novecientos diez."
+    ],
+    "Enseñó a rastrear las enfermedades con pruebas;",
+    "¿qué enfermedad necesita aún su propio Robert Koch?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Premio Nobel, 1905"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Pruebas",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Hallar al culpable",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "?",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "¿Qué enfermedad necesita aún",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "su propio Robert Koch?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 11 de diciembre, recordamos a Robert Koch.",
+     "y este once de diciembre, recordamos a Robert Koch."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Koch",
+    "years": "1843 – 1910"
+   }
+  }
+ ]
+}

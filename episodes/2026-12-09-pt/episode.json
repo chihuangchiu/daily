@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-09",
+ "mmdd": "12.09",
+ "lang": "pt",
+ "person": "Grace Hopper",
+ "event": "born (1906, New York City)",
+ "title": "Grace Hopper: ela fez computadores entenderem inglês | Há 120 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ela fez os computadores entenderem inglês!",
+    [
+     "Quem mudou o mundo hoje? 9 de dezembro.",
+     "Quem mudou o mundo hoje? Nove de dezembro."
+    ],
+    [
+     "Há 120 anos, num dia como hoje,",
+     "Há cento e vinte anos, num dia como hoje,"
+    ],
+    "em Nova York,",
+    "nascia a pioneira da computação Grace Hopper."
+   ],
+   "data": {
+    "hook": "Ela fez computadores\nentenderem inglês",
+    "sub": "1906  ──  2026",
+    "sub_at": 2,
+    "name": "Hopper",
+    "name_years": "Grace Hopper · 1906 – 1992",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.29,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Desmontando relógios",
+   "lines": [
+    "Menina curiosa,",
+    "desmontava os despertadores de casa;",
+    [
+     "em 1934, fez doutorado em matemática em Yale.",
+     "em mil novecentos e trinta e quatro, fez doutorado em matemática em Yale."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Desmontando os despertadores"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1934",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Doutorado em matemática em Yale",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  A guerra e uma máquina gigante",
+   "lines": [
+    "Na Segunda Guerra, tentou entrar na Marinha,",
+    "mas foi recusada: velha demais e leve demais;",
+    [
+     "com permissão especial, entrou em 1943.",
+     "com permissão especial, entrou em mil novecentos e quarenta e três."
+    ],
+    [
+     "Em 1944, foi mandada a Harvard,",
+     "Em mil novecentos e quarenta e quatro, foi mandada a Harvard,"
+    ],
+    "para programar o Mark I, grande como uma parede;",
+    "estava entre os três primeiros a programá-lo,",
+    "e escreveu o seu manual."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1943",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Entrando na Marinha",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Harvard Mark I, 1944"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Um inseto de verdade",
+   "lines": [
+    [
+     "Em 9 de setembro de 1947, o Mark II deu defeito;",
+     "Em nove de setembro de mil novecentos e quarenta e sete, o Mark Dois deu defeito;"
+    ],
+    "a equipe dela achou uma mariposa num relé,",
+    "colou o inseto no diário de bordo,",
+    "e anotou: primeiro caso real de bug encontrado.",
+    "Bug já era gíria antiga para falha;",
+    "a piada estava na palavra real,",
+    "e Hopper tornou a história famosa."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "A mariposa no diário, 1947"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Bug",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Velha palavra para falha",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Computadores em inglês",
+   "lines": [
+    [
+     "Em 1949, foi trabalhar no UNIVAC;",
+     "Em mil novecentos e quarenta e nove, foi trabalhar no UNIVAC;"
+    ],
+    "computadores só aceitavam números,",
+    "mas ela perguntou: por que não em inglês?",
+    [
+     "No início dos anos 1950, criou o A-0,",
+     "No início dos anos cinquenta, criou o A-zero,"
+    ],
+    "um dos primeiros compiladores,",
+    "que traduzia instruções em código de máquina;",
+    "depois veio o FLOW-MATIC, com palavras em inglês,",
+    [
+     "e em 1959, dele surgiu o COBOL.",
+     "e em mil novecentos e cinquenta e nove, dele surgiu o COBOL."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "No UNIVAC, anos 1950"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 6,
+      "items": [
+       {
+        "text": "A-0",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Um dos primeiros compiladores",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "COBOL",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Nascido em 1959",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  A almirante que voltou",
+   "lines": [
+    [
+     "Em 1966, a idade a tirou da Marinha:",
+     "Em mil novecentos e sessenta e seis, a idade a tirou da Marinha:"
+    ],
+    "o dia mais triste da sua vida, disse ela;",
+    "um ano depois, foi chamada de volta.",
+    "Nas palestras, dava fios de trinta centímetros:",
+    "o que a eletricidade percorre",
+    "num bilionésimo de segundo.",
+    [
+     "Em 1986, aos 79, se aposentou como contra-almirante,",
+     "Em mil novecentos e oitenta e seis, aos setenta e nove, se aposentou como contra-almirante,"
+    ],
+    "a bordo do USS Constitution,",
+    "a oficial da ativa mais velha da Marinha americana."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1966",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "O dia mais triste",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Nanossegundos, 30 cm cada"
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Aposentadoria no USS Constitution"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  A sua resposta",
+   "lines": [
+    [
+     "Ela morreu em 1992;",
+     "Ela morreu em mil novecentos e noventa e dois;"
+    ],
+    "o destróier USS Hopper leva o seu nome,",
+    "bancos e governos ainda usam COBOL,",
+    "e o seu maior orgulho eram os jovens que formou.",
+    "A pergunta dela:",
+    "O que mais os computadores deveriam entender?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "text": "USS Hopper",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Um destróier com o seu nome",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "A pergunta dela",
+        "style": "kicker"
+       },
+       {
+        "text": "O que mais os computadores",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       },
+       {
+        "text": "deveriam entender?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 9 de dezembro, lembramos de Grace Hopper.",
+     "e neste nove de dezembro, lembramos de Grace Hopper."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Hopper",
+    "years": "1906 – 1992"
+   }
+  }
+ ]
+}

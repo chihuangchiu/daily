@@ -50,3 +50,4 @@
 | 2026-12-06 | Joseph Louis Gay-Lussac | nascimento (1778, Saint-Léonard-de-Noblat, França) |
 | 2026-12-07 | Theodor Schwann | nascimento (1810, Neuss, Alemanha) |
 | 2026-12-08 | Jean Sibelius | nascimento (1865, Hämeenlinna, Finlândia) |
+| 2026-12-09 | Grace Hopper | nascimento (1906, Nova York, EUA) |

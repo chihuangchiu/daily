@@ -49,3 +49,4 @@
 | 2026-12-05 | Wolfgang Amadeus Mozart | morte (1791, Viena, Áustria) |
 | 2026-12-06 | Joseph Louis Gay-Lussac | nascimento (1778, Saint-Léonard-de-Noblat, França) |
 | 2026-12-07 | Theodor Schwann | nascimento (1810, Neuss, Alemanha) |
+| 2026-12-08 | Jean Sibelius | nascimento (1865, Hämeenlinna, Finlândia) |

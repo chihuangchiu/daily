@@ -1,0 +1,427 @@
+{
+ "date": "2026-12-10",
+ "mmdd": "12.10",
+ "lang": "de",
+ "person": "Eleanor Roosevelt",
+ "event": "Allgemeine Erklärung der Menschenrechte verabschiedet (1948, Paris)",
+ "title": "Eleanor Roosevelt: Sie einte die Welt für die Menschenrechte | Vor 78 Jahren",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Sie einte eine gespaltene Welt für die Menschenrechte!",
+    [
+     "Wer hat heute die Welt verändert? Der 10. Dezember.",
+     "Wer hat heute die Welt verändert? Der zehnte Dezember."
+    ],
+    [
+     "Heute vor 78 Jahren nahm die UNO in Paris",
+     "Heute vor achtundsiebzig Jahren nahm die UNO in Paris"
+    ],
+    "die Allgemeine Erklärung der Menschenrechte an,",
+    "und federführend war Eleanor Roosevelt."
+   ],
+   "data": {
+    "hook": "Sie einte eine\ngespaltene Welt",
+    "sub": "1948  ──  2026",
+    "sub_at": 2,
+    "name": "Roosevelt",
+    "name_years": "Eleanor Roosevelt · 1884 – 1962",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.37,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Ein schüchternes Waisenkind",
+   "lines": [
+    [
+     "1884 wurde sie in New York geboren;",
+     "Achtzehnhundertvierundachtzig wurde sie in New York geboren;"
+    ],
+    "mit neun Jahren war das schüchterne Mädchen Vollwaise.",
+    "Mit fünfzehn kam sie auf ein Internat in England,",
+    "wo die Schulleiterin sie besonders förderte;",
+    [
+     "1905 heiratete sie Franklin Roosevelt.",
+     "neunzehnhundertfünf heiratete sie Franklin Roosevelt."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1884",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Geboren in New York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Ein Mädcheninternat in England"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Eine neue Aufgabe",
+   "lines": [
+    [
+     "1933 wurde ihr Mann Präsident, sie First Lady.",
+     "Neunzehnhundertdreiunddreißig wurde ihr Mann Präsident, sie First Lady."
+    ],
+    [
+     "1945 starb Präsident Roosevelt,",
+     "Neunzehnhundertfünfundvierzig starb Präsident Roosevelt,"
+    ],
+    "und Truman schickte sie als US-Delegierte zur UNO;",
+    [
+     "1946 wurde sie Vorsitzende der Menschenrechtskommission.",
+     "neunzehnhundertsechsundvierzig wurde sie Vorsitzende der Menschenrechtskommission."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1933",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "First Lady",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Vorsitz der Kommission"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Ein Text für alle Menschen",
+   "lines": [
+    "Achtzehn Staaten saßen in der Kommission;",
+    "unter den Verfassern: Frankreichs René Cassin,",
+    "Libanons Charles Malik und Chinas P. C. Chang.",
+    "Ost und West stritten um jedes Wort;",
+    "Chang sagte, der Text gehöre nicht nur dem Westen;",
+    "Eleanor wollte einfache Worte, die jeder versteht.",
+    [
+     "Hansa Mehta aus Indien änderte Artikel 1:",
+     "Hansa Mehta aus Indien änderte Artikel eins:"
+    ],
+    [
+     "aus »alle Männer« wurde »alle Menschen«;",
+     "aus alle Männer wurde alle Menschen;"
+    ],
+    "in unter zwei Jahren waren dreißig Artikel fertig."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "18",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Staaten",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 8,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Streit um jedes Wort"
+       }
+      ]
+     },
+     {
+      "at": 8,
+      "items": [
+       {
+        "text": "30",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Artikel",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Applaus in Paris",
+   "lines": [
+    "Im September sprach sie an der Sorbonne in Paris;",
+    [
+     "am 9. Dezember sagte sie der Generalversammlung,",
+     "am neunten Dezember sagte sie der Generalversammlung,"
+    ],
+    "die Erklärung sei kein Vertrag und kein Gesetz,",
+    "könne aber eine Magna Carta für alle Menschen werden.",
+    [
+     "Am 10. Dezember wurde abgestimmt:",
+     "Am zehnten Dezember wurde abgestimmt:"
+    ],
+    [
+     "48 dafür, keine Gegenstimme, 8 Enthaltungen;",
+     "achtundvierzig dafür, keine Gegenstimme, acht Enthaltungen;"
+    ],
+    "angenommen, und die Delegierten erhoben sich für sie."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Rede an der Sorbonne, 1948"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Magna Carta",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Kein Vertrag, kein Gesetz",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "text": "48 : 0 : 8",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Dafür : dagegen : enthalten",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Stehende Ovationen"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Kein Gesetz, doch ein Maßstab",
+   "lines": [
+    "Rechtlich bindend ist sie nicht,",
+    "doch sie wurde zum moralischen Maßstab",
+    "und zur Basis vieler Menschenrechtsverträge;",
+    "sie wurde in über fünfhundert Sprachen übersetzt.",
+    [
+     "Seit 1950 ist der 10. Dezember Tag der Menschenrechte;",
+     "Seit neunzehnhundertfünfzig ist der zehnte Dezember Tag der Menschenrechte;"
+    ],
+    [
+     "Eleanor starb 1962 in New York.",
+     "Eleanor starb neunzehnhundertzweiundsechzig in New York."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "Maßstab",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Rechtlich nicht bindend",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "500+",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Sprachen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "10. Dez.",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Tag der Menschenrechte",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Deine Antwort",
+   "lines": [
+    "Sie sagte, Menschenrechte beginnen",
+    "an kleinen Orten, nah beim eigenen Zuhause.",
+    "Ihre Frage an dich:",
+    "Welches Recht ist dir im Alltag am wichtigsten?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "An kleinen Orten, nah am Zuhause"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Ihre Frage",
+        "style": "kicker"
+       },
+       {
+        "text": "Welches Recht ist dir",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "im Alltag am wichtigsten?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 10. Dezember erinnern wir an Eleanor Roosevelt.",
+     "und am zehnten Dezember erinnern wir an Eleanor Roosevelt."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Roosevelt",
+    "years": "1884 – 1962"
+   }
+  }
+ ]
+}

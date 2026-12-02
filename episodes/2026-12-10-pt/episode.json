@@ -1,0 +1,422 @@
+{
+ "date": "2026-12-10",
+ "mmdd": "12.10",
+ "lang": "pt",
+ "person": "Eleanor Roosevelt",
+ "event": "Universal Declaration of Human Rights adopted (1948, Paris)",
+ "title": "Eleanor Roosevelt: ela uniu um mundo dividido pelos direitos humanos | Há 78 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ela uniu um mundo dividido pelos direitos humanos!",
+    [
+     "Quem mudou o mundo hoje? 10 de dezembro.",
+     "Quem mudou o mundo hoje? Dez de dezembro."
+    ],
+    [
+     "Há 78 anos, em Paris,",
+     "Há setenta e oito anos, em Paris,"
+    ],
+    "a ONU adotou a Declaração Universal dos Direitos Humanos,",
+    "e quem liderou a redação foi Eleanor Roosevelt."
+   ],
+   "data": {
+    "hook": "Ela uniu um mundo dividido\npelos direitos humanos",
+    "sub": "1948  ──  2026",
+    "sub_at": 2,
+    "name": "Roosevelt",
+    "name_years": "Eleanor Roosevelt · 1884 – 1962",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.37,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Uma órfã tímida",
+   "lines": [
+    [
+     "Em 1884, nasceu em Nova York;",
+     "Em mil oitocentos e oitenta e quatro, nasceu em Nova York;"
+    ],
+    "menina tímida, ficou órfã antes dos dez anos.",
+    "Aos quinze, foi para um colégio de moças na Inglaterra;",
+    [
+     "em 1905, casou-se com Franklin Roosevelt.",
+     "em mil novecentos e cinco, casou-se com Franklin Roosevelt."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1884",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Nascida em Nova York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Um colégio de moças na Inglaterra"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Uma nova missão",
+   "lines": [
+    [
+     "Em 1933, o marido virou presidente;",
+     "Em mil novecentos e trinta e três, o marido virou presidente;"
+    ],
+    "como primeira-dama, dava as próprias coletivas.",
+    [
+     "Em 1945, Roosevelt morreu,",
+     "Em mil novecentos e quarenta e cinco, Roosevelt morreu,"
+    ],
+    "e Truman a nomeou delegada americana na ONU;",
+    [
+     "em 1946, passou a presidir a Comissão de Direitos Humanos.",
+     "em mil novecentos e quarenta e seis, passou a presidir a Comissão de Direitos Humanos."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1933",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Primeira-dama",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Presidindo a comissão"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Um texto para toda a humanidade",
+   "lines": [
+    "Dezoito países estavam na comissão;",
+    "entre os redatores, o francês René Cassin,",
+    "o libanês Charles Malik e o chinês P. C. Chang.",
+    "Leste e Oeste discutiam cada palavra;",
+    "Chang dizia: o texto não pode ser só do Ocidente;",
+    "Eleanor queria palavras simples, que todos entendessem;",
+    [
+     "a indiana Hansa Mehta mudou o Artigo 1,",
+     "a indiana Hansa Mehta mudou o Artigo primeiro,"
+    ],
+    "de todos os homens para todos os seres humanos;",
+    "em menos de dois anos, trinta artigos estavam prontos."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "18",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Países",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 8,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Discutindo cada palavra"
+       }
+      ]
+     },
+     {
+      "at": 8,
+      "items": [
+       {
+        "text": "30",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Artigos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Aplausos em Paris",
+   "lines": [
+    [
+     "Em setembro de 1948, falou na Sorbonne;",
+     "Em setembro de mil novecentos e quarenta e oito, falou na Sorbonne;"
+    ],
+    [
+     "em 9 de dezembro, disse à Assembleia Geral",
+     "em nove de dezembro, disse à Assembleia Geral"
+    ],
+    "que o texto não era um tratado, nem uma declaração de lei,",
+    "mas podia virar uma Magna Carta para todos os povos.",
+    [
+     "No dia 10, a Assembleia votou:",
+     "No dia dez, a Assembleia votou:"
+    ],
+    "quarenta e oito a favor, nenhum contra, oito abstenções;",
+    "foi adotada, e os delegados a aplaudiram de pé."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Discurso na Sorbonne, 1948"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Magna Carta",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Nem tratado, nem lei",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "text": "48 : 0 : 8",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "A favor : contra : abstenções",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Aplaudida de pé"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Não é lei, mas mudou o mundo",
+   "lines": [
+    "Não tem força de lei, mas virou uma régua moral,",
+    "e a base de muitos tratados de direitos humanos;",
+    "foi traduzida para mais de quinhentos idiomas.",
+    [
+     "Desde 1950, 10 de dezembro é o Dia dos Direitos Humanos;",
+     "Desde mil novecentos e cinquenta, dez de dezembro é o Dia dos Direitos Humanos;"
+    ],
+    [
+     "ela morreu em 1962.",
+     "ela morreu em mil novecentos e sessenta e dois."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Régua moral",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Sem força de lei",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "500+",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Idiomas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "10/12",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Dia dos Direitos Humanos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  A sua resposta",
+   "lines": [
+    "Para ela, os direitos humanos universais começam",
+    "em lugares pequenos, perto de casa. A pergunta dela:",
+    "Perto de casa, qual direito importa mais para você?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Em lugares pequenos, perto de casa"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "A pergunta dela",
+        "style": "kicker"
+       },
+       {
+        "text": "Perto de casa,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "qual direito importa mais para você?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 10 de dezembro, lembramos de Eleanor Roosevelt.",
+     "e neste dez de dezembro, lembramos de Eleanor Roosevelt."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Roosevelt",
+    "years": "1884 – 1962"
+   }
+  }
+ ]
+}

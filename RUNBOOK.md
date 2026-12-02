@@ -285,6 +285,22 @@ same time as the Japanese YouTube post (Tokyo 07:00; slots.py lists it as "ja YT
   「明快的台灣紀錄片旁白，語速快。」, 13 chunks (scene-joined), no repeats → 116.3 s. Redone to 165 s the same evening: 665 chars → 151.3 s
   (too short), 727 chars (16 chunks, 5 chapters + legacy, 5 images) → 164.1 s (≈0.226 s/char; zh fast style: aim ~720–740 for 165 s).
   Old posts replaced with deleteUnpublishedPost (preview → delete, workflowCancelled true) before scheduling the new pair.
+- **2026-12-02 weekly run, 12/07–12/13 at 165 s (Schwann, Sibelius, Hopper, E. Roosevelt/UDHR, Koch, Marconi, Heine; 42 videos, all Gemini
+  except 12/08 es = local voice after 12+ min of "concurrency limit").** Measured (spoken chars; zh without punctuation, others incl.
+  spaces/punctuation, years as words; scene-joined chunks, short styles; zh body fast style):
+  zh 724–757 → 162.0–169.1 s (≈0.222 s/char, aim ~735); en 2098–2152 → 163.5–168.6 s (≈0.078–0.080, aim ~2090);
+  es 2164–2200 → 160.6–169.3 s (aim ~2170); pt 2038–2085 → 164.5–169.7 s (≈0.081, aim ~2040); ja 988–1050 → 161.0–171.0 s
+  (spread is large; aim ~995); de 2057–2186 → 162.4–169.1 s (≈0.076–0.082, aim ~2080). Same text can vary ±4 s between takes.
+  Hook: plan's long zh hook style often gave 4.5–6 s (SLOW); short 「驚嘆、明快的台灣紀錄片旁白，語速快。」 gave ~3.8 s.
+  Gemini "concurrency limit" came in waves (up to ~35 min); waiting 2–3 min between single calls always got through with ≤3 helpers.
+  Calywood MiniMax: pass `aspect_ratio: "9:16"` with the 1024x1536 opening, otherwise "adaptive" returns a 720x960 (3:4) clip whose
+  crop no longer matches opening.png at the hand-over (Sibelius try 1 rejected for this). 7 clips, 8 tries, NT$120 total.
+  Disk: interrupted `git pull`s left 4 GB tmp_pack_* files per try in .git/objects/pack (fetching every branch incl. other projects'
+  media); the session allowance filled up. Set `git config remote.origin.fetch '+refs/heads/main:refs/remotes/origin/main'`, delete
+  stale tmp_pack_*, and clone the media branch blob-less + sparse: `git clone --filter=blob:none --no-checkout --depth 1 -b media …`,
+  `git sparse-checkout set --no-cone /README.md`, **`git read-tree HEAD`** (without it the commit deletes other projects' files —
+  happened once for ~5 min, restored), `git ls-files -d | xargs -r git update-index --skip-worktree`, `git add --sparse -f <mp4>`.
+  raw.githubusercontent may 404 for ~1 min after the push: the commit-SHA raw URL works at once.
 - A subtitle-only fix (spoken text unchanged) can be patched in both episode.json and timeline.json without
   re-running narrate.py.
 

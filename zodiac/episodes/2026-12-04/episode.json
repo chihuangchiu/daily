@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-04",
+ "weather": {
+  "city": "台北",
+  "summary": "初冬時節早晚偏涼"
+ },
+ "sky": "月亮在天秤座，與水瓶、雙子三分相，水星四分相木星",
+ "opening": "嗨大家週五早安，我是卡卡夫人！冬天的早晨，記得吃頓暖暖的早餐。這個週末想做什麼？留言告訴我！今天月亮在天秤座，十二星座運勢，從第十二名倒數！",
+ "open_scene": "雙手自然放在桌面上，說到週末時輕輕攤開一隻手，開心地微笑",
+ "signs": [
+  {"rank": 12, "key": "capricorn", "love": 1, "work": 2, "money": 1, "color": "墨綠色", "hex": "#2f4f3e", "num": "22",
+   "tip": "步調放慢一點，事情一樣做得完。", "say": "慢慢來，也做得完。"},
+  {"rank": 11, "key": "cancer", "love": 2, "work": 1, "money": 2, "color": "珍珠白", "hex": "#f0ead6", "num": "2",
+   "tip": "想太多的時候，找朋友聊聊天吧。", "say": "想太多時，找人聊聊。"},
+  {"rank": 10, "key": "pisces", "love": 2, "work": 2, "money": 2, "color": "海水藍", "hex": "#3e8ede", "num": "11",
+   "tip": "直覺很準，做決定前再確認一次。", "say": "先確認，再決定。"},
+  {"rank": 9, "key": "taurus", "love": 2, "work": 3, "money": 2, "color": "奶茶色", "hex": "#c8a27c", "num": "6",
+   "tip": "按部就班來，穩穩累積成果。", "say": "按部就班，穩穩前進。"},
+  {"rank": 8, "key": "aries", "love": 2, "work": 4, "money": 3, "color": "珊瑚紅", "hex": "#ff6f61", "num": "9",
+   "tip": "工作很有衝勁，說話記得放軟。", "say": "有衝勁，話要放軟。"},
+  {"rank": 7, "key": "virgo", "love": 3, "work": 3, "money": 3, "color": "橄欖綠", "hex": "#808000", "num": "15",
+   "tip": "細心幫了大忙，適合整理資料。", "say": "細心整理，事半功倍。"},
+  {"rank": 6, "key": "scorpio", "love": 4, "work": 3, "money": 3, "color": "深酒紅", "hex": "#722f37", "num": "18",
+   "tip": "洞察力敏銳，看準了再出手。", "say": "看準了，再出手。"},
+  {"rank": 5, "key": "leo", "love": 4, "work": 4, "money": 4, "color": "金橘色", "hex": "#ffa62b", "num": "1",
+   "tip": "笑容是武器，多主動打招呼！", "say": "多笑一笑，好運跟著來！"},
+  {"rank": 4, "key": "gemini", "love": 5, "work": 3, "money": 4, "color": "天空藍", "hex": "#87ceeb", "num": "5",
+   "tip": "桃花運不錯，大方表達心意！", "say": "大方表達，心意傳到！"},
+  {"rank": 3, "key": "sagittarius", "love": 4, "work": 5, "money": 5, "color": "紫羅蘭", "hex": "#8a5cc7", "num": "21",
+   "tip": "太陽在本座，計畫推進很順利！", "say": "計畫推進，一路順暢！"},
+  {"rank": 2, "key": "libra", "love": 5, "work": 4, "money": 5, "color": "玫瑰金", "hex": "#b76e79", "num": "24",
+   "tip": "月亮在本座，自信大大加分！", "say": "自信滿滿，人見人愛！"},
+  {"rank": 1, "key": "aquarius", "love": 5, "work": 5, "money": 5, "color": "電光藍", "hex": "#3d7eff", "num": "28",
+   "tip": "月亮三分相挺，靈感源源不絕！", "say": "靈感爆發，好事連連！"}
+ ],
+ "bonus": [
+  {
+   "chip": "今日開運美食",
+   "title": "熱呼呼烤地瓜",
+   "lines": ["天秤月亮，甜度剛剛好", "天冷來一條，暖胃又暖心"],
+   "say": "最後是卡卡夫人的開運推薦！冬天早上來條熱呼呼的烤地瓜，天秤座月亮喜歡剛剛好的甜！",
+   "img_prompt": "a warm roasted sweet potato split open showing golden-orange flesh with gentle steam rising, wrapped halfway in brown paper, resting on a small ceramic plate on a cozy wooden table, a mug of warm tea nearby, a winter morning window with a faint pale crescent moon in a soft pastel sky. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  },
+  {
+   "chip": "週末開運去處",
+   "title": "逛美術館看展",
+   "lines": ["天秤月亮，看展最有感", "週末約朋友，一起慢慢逛"],
+   "say": "週末去逛逛美術館吧！月亮在天秤座，欣賞美的事物，心情和運氣都變好！",
+   "img_prompt": "a bright spacious art museum gallery interior with colorful abstract framed paintings on clean white walls, a smooth wooden bench in the center, a large skylight letting in soft daylight, a small elegant sculpture on a white pedestal, a few potted plants. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  }
+ ]
+}

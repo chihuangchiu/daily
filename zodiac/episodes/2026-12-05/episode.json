@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-05",
+ "weather": {
+  "city": "台北",
+  "summary": "十二月清晨偏涼"
+ },
+ "sky": "月亮在天秤座合相金星，六分相火星、木星，午後走進天蠍座",
+ "opening": "大家週六早安，我是卡卡夫人！十二月的早晨涼涼的，出門記得圍條圍巾。今天心情幾分？留言告訴我！今天月亮在天秤座，十二星座運勢，從第十二名倒數！",
+ "open_scene": "桌上擺著一盞發出暖光的星星小夜燈，雙手放鬆交疊在燈前，說話時輕輕點頭",
+ "signs": [
+  {"rank": 12, "key": "pisces", "love": 3, "work": 1, "money": 2, "color": "薰衣草紫", "hex": "#b497d6", "num": "7",
+   "tip": "感情有甜蜜，工作細節多留意。", "say": "愛情甜，工作細心。"},
+  {"rank": 11, "key": "capricorn", "love": 2, "work": 2, "money": 2, "color": "咖啡色", "hex": "#6f4e37", "num": "8",
+   "tip": "心情有點悶，聽首喜歡的歌吧。", "say": "心情悶，聽首歌。"},
+  {"rank": 10, "key": "cancer", "love": 2, "work": 2, "money": 3, "color": "銀灰色", "hex": "#a8a9ad", "num": "16",
+   "tip": "家裡事情多，耐心溝通最好。", "say": "多點耐心，好好溝通。"},
+  {"rank": 9, "key": "taurus", "love": 2, "work": 3, "money": 2, "color": "抹茶綠", "hex": "#8db255", "num": "4",
+   "tip": "穩穩做事就好，別急著比較。", "say": "穩穩來，不用比。"},
+  {"rank": 8, "key": "aries", "love": 2, "work": 4, "money": 3, "color": "火焰橘", "hex": "#ff7a1a", "num": "19",
+   "tip": "意見不同時，先聽對方說完。", "say": "先聽完，再回應。"},
+  {"rank": 7, "key": "virgo", "love": 3, "work": 4, "money": 4, "color": "米白色", "hex": "#f5f0e1", "num": "3",
+   "tip": "火星在本座，大掃除效率高！", "say": "動手整理，效率加倍！"},
+  {"rank": 6, "key": "scorpio", "love": 5, "work": 4, "money": 3, "color": "葡萄紫", "hex": "#6b3fa0", "num": "13",
+   "tip": "金星在本座，午後魅力大增！", "say": "午後魅力，大大加分！"},
+  {"rank": 5, "key": "gemini", "love": 4, "work": 3, "money": 4, "color": "檸檬黃", "hex": "#f7e03c", "num": "23",
+   "tip": "溝通很順暢，說話很有梗。", "say": "說話有梗，人緣好！"},
+  {"rank": 4, "key": "aquarius", "love": 4, "work": 5, "money": 3, "color": "湖水綠", "hex": "#2ec4b6", "num": "17",
+   "tip": "團體活動順，揪團出遊吧！", "say": "揪團出遊，好開心！"},
+  {"rank": 3, "key": "leo", "love": 4, "work": 5, "money": 5, "color": "向日葵黃", "hex": "#ffc93c", "num": "10",
+   "tip": "木星在本座，努力會被看見！", "say": "努力被看見，好運來！"},
+  {"rank": 2, "key": "sagittarius", "love": 5, "work": 5, "money": 5, "color": "寶石藍", "hex": "#2554c7", "num": "9",
+   "tip": "太陽在本座，出門走走運氣旺！", "say": "出門走走，運氣旺！"},
+  {"rank": 1, "key": "libra", "love": 5, "work": 5, "money": 5, "color": "蜜桃粉", "hex": "#ffb3a7", "num": "6",
+   "tip": "月亮合相金星，人緣桃花都旺！", "say": "人緣桃花，都超旺！"}
+ ],
+ "bonus": [
+  {
+   "chip": "今日開運飲品",
+   "title": "香濃熱可可",
+   "lines": ["月亮合金星，甜蜜加倍", "早晨涼涼，捧杯暖暖手"],
+   "say": "最後是卡卡夫人的開運推薦！來杯香濃熱可可，月亮合相金星，甜蜜好運跟著來！",
+   "img_prompt": "a big cozy mug of rich hot cocoa topped with whipped cream and a few small marshmallows, gentle steam rising in a soft swirl, on a small saucer on a wooden table beside a knitted scarf, a window behind showing a cool early winter morning sky with a faint thin crescent moon and a bright little star next to it. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  },
+  {
+   "chip": "今日開運活動",
+   "title": "寫張小卡給朋友",
+   "lines": ["天秤月亮，適合傳遞心意", "十二月了，說聲謝謝你"],
+   "say": "週六來寫張小卡片吧！月亮在天秤座又合相金星，把心意寫下來，感情更加溫！",
+   "img_prompt": "a blank handmade greeting card decorated with pressed dried flowers and a small gold star sticker, standing open on a cozy wooden desk next to a pastel envelope, colored pencils, a roll of patterned washi tape and a small warm desk lamp, the card and envelope are completely blank. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  }
+ ]
+}

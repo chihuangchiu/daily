@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-06",
+ "weather": {
+  "city": "台北",
+  "summary": "晴到多雲，21至33度，十二月像夏天"
+ },
+ "sky": "月亮與金星同在天蠍座，太陽在射手座，水星四分相木星",
+ "opening": "大家週日早安，我是卡卡夫人！今天台北像夏天，最高三十三度，記得防曬喔。你想把好運用在哪？留言告訴我！今天月亮在天蠍座，十二星座運勢，從第十二名倒數！",
+ "open_scene": "雙手輕輕交疊放在桌上，說到留言時身體微微前傾、親切地笑一下",
+ "signs": [
+  {"rank": 12, "key": "aquarius", "love": 2, "work": 2, "money": 1, "color": "天空藍", "hex": "#87ceeb", "num": "22",
+   "tip": "情緒起伏大，先深呼吸再開口。", "say": "先深呼吸，再開口。"},
+  {"rank": 11, "key": "taurus", "love": 1, "work": 2, "money": 2, "color": "珊瑚紅", "hex": "#ff6f61", "num": "15",
+   "tip": "身邊意見多，聽聽就好不往心裡去。", "say": "聽聽就好，別放心上。"},
+  {"rank": 10, "key": "leo", "love": 2, "work": 3, "money": 2, "color": "玫瑰金", "hex": "#b76e79", "num": "31",
+   "tip": "家事雜事多，一件件慢慢處理。", "say": "雜事多，一件件來。"},
+  {"rank": 9, "key": "gemini", "love": 2, "work": 2, "money": 3, "color": "薄荷綠", "hex": "#98e0b8", "num": "26",
+   "tip": "工作步調亂，列好清單更安心。", "say": "列張清單，更安心。"},
+  {"rank": 8, "key": "aries", "love": 2, "work": 4, "money": 4, "color": "金黃色", "hex": "#ffd700", "num": "5",
+   "tip": "財運有起色，記帳讓心裡有數。", "say": "記個帳，心裡有數。"},
+  {"rank": 7, "key": "libra", "love": 3, "work": 3, "money": 4, "color": "象牙白", "hex": "#fffff0", "num": "18",
+   "tip": "昨天忙社交，今天適合休息充電。", "say": "放慢腳步，好好充電。"},
+  {"rank": 6, "key": "virgo", "love": 4, "work": 3, "money": 4, "color": "森林綠", "hex": "#228b22", "num": "12",
+   "tip": "朋友訊息多，回覆時多點溫柔。", "say": "回訊息，多點溫柔。"},
+  {"rank": 5, "key": "sagittarius", "love": 4, "work": 5, "money": 5, "color": "橘紅色", "hex": "#ff5a1f", "num": "21",
+   "tip": "太陽在本座，自信就是好運氣！", "say": "相信自己，好運來！"},
+  {"rank": 4, "key": "capricorn", "love": 5, "work": 4, "money": 4, "color": "深海藍", "hex": "#1f3a93", "num": "28",
+   "tip": "貴人在身邊，有事就開口問吧！", "say": "有事開口，貴人幫！"},
+  {"rank": 3, "key": "pisces", "love": 5, "work": 3, "money": 5, "color": "海洋藍", "hex": "#1e90ff", "num": "11",
+   "tip": "月亮三分相，靈感直覺特別準！", "say": "相信直覺，靈感多！"},
+  {"rank": 2, "key": "cancer", "love": 5, "work": 5, "money": 5, "color": "珍珠白", "hex": "#f8f6f0", "num": "2",
+   "tip": "月亮來幫忙，感情溝通很順利！", "say": "感情溝通，超順利！"},
+  {"rank": 1, "key": "scorpio", "love": 5, "work": 5, "money": 5, "color": "寶石紅", "hex": "#9b111e", "num": "8",
+   "tip": "月亮金星都在本座，魅力全開！", "say": "魅力全開，好運旺！"}
+ ],
+ "bonus": [
+  {
+   "chip": "今日開運飲品",
+   "title": "冰涼洛神花茶",
+   "lines": ["月亮在天蠍，紅色帶好運", "十二月像夏天，來杯消暑"],
+   "say": "最後是卡卡夫人的開運推薦！來杯冰涼洛神花茶，月亮在天蠍座，紅色飲品帶來好運氣！",
+   "img_prompt": "a tall glass of iced roselle hibiscus tea, deep ruby red color, with clear ice cubes, a thin lemon slice and a sprig of fresh mint, tiny beads of condensation on the glass, a small dish of dried hibiscus flowers beside it on a wooden table, a bright sunny window with blue sky behind. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  },
+  {
+   "chip": "今日開運去處",
+   "title": "河濱公園看夕陽",
+   "lines": ["天蠍水象月，親近水邊好", "白天很熱，傍晚再出門"],
+   "say": "週日去河濱公園看夕陽吧！月亮在水象天蠍座，到水邊走走，心情好放鬆！",
+   "img_prompt": "a peaceful riverside park at sunset, a calm wide river reflecting an orange, pink and purple sky, a paved walking path with an empty wooden bench, soft green grass and a few trees, a distant city skyline silhouette and an arched bridge, the first little stars appearing. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  }
+ ]
+}

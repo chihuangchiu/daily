@@ -24,7 +24,7 @@ ASSET = lambda *p: os.path.join(ZROOT, "assets", *p)
 W, H, FPS = 1080, 1920, 30
 SPEED = 1.33                       # Gemini's delivery is slow; every clip is sped up by this (pitch kept)
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS)]
-FINAL_KBPS = 1300                  # final two-pass video bitrate -> ~16 MB for ~88 s (Postiz/FB fail on big files)
+FINAL_KBPS = 1300                  # max final two-pass video bitrate; lowered for longer episodes to stay ~16.5 MB (Postiz/FB fail on big files)
 
 # Facebook full-screen viewer (measured on an iPhone 17 Pro, 2026-11-23), in 1080x1920 video coordinates:
 # the phone is taller than 9:16, so FB scales the video up and crops ~55 px off each side; its UI sits on top.
@@ -182,9 +182,18 @@ class Ep:
     def signs(self):  # rank 12 -> 1
         return sorted(self.E["signs"], key=lambda s: -s["rank"])
 
+def cn_num(n):
+    """1-99 -> Chinese numerals (二十二, 十五, 八), so TTS reads lucky numbers naturally."""
+    n = int(n); t, u = divmod(n, 10)
+    if n <= 10: return CN_NUM[n] if n else "零"
+    return ("" if t == 1 else CN_NUM[t]) + "十" + (CN_NUM[u] if u else "")
+
 def sign_line(s):
+    # Nathan 2026-12-06: the show is also published as a podcast, so the narration also speaks the
+    # lucky color and lucky number that viewers otherwise only see on the card.
     name = SIGN_INFO[s["key"]][0]
-    return f"第{CN_NUM[s['rank']]}名，{name}{'！' if s['rank'] == 1 else '。'}{s['say']}"
+    return (f"第{CN_NUM[s['rank']]}名，{name}{'！' if s['rank'] == 1 else '。'}{s['say']}"
+            f"幸運色{s['color']}，幸運數字{cn_num(s['num'])}。")
 
 def cmd_plan(ep):
     e = Ep(ep)
@@ -661,7 +670,8 @@ def cmd_video(ep):
     run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", e.w("list.txt"), "-c", "copy", e.w("video_noaudio.mp4")])
     run(["ffmpeg", "-v", "error", "-y", "-i", e.w("video_noaudio.mp4"), "-i", e.w("mix.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "copy",
          "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-shortest", e.w("video_hq.mp4")])
-    kb = FINAL_KBPS
+    # aim for ~16.5 MB whatever the length (the podcast-style narration made episodes ~110 s)
+    kb = min(FINAL_KBPS, int(16_500_000 * 8 / total / 1000) - 140)
     for _ in range(3):
         plog = e.w("x264pass")
         run(["ffmpeg", "-v", "error", "-y", "-i", e.w("video_hq.mp4"), "-c:v", "libx264", "-preset", "medium", "-b:v", f"{kb}k",

@@ -4,7 +4,8 @@
 usage: python3 zodiac/pipeline/sky.py 2026-11-20 [--json out.json]
 
 Prints the moon sign (and a sign change during the day, if any), moon phase, sun sign,
-planet signs / retrogrades, tight aspects, and a suggested 12→1 ranking with 1–5 star
+planet signs / retrogrades, tight aspects, today's / tomorrow's holidays, solar term and
+sun sign change (needs `lunardate` for lunar holidays), and a suggested 12→1 ranking with 1–5 star
 scores for love / work / money. The ranking is a starting point: the run may reorder
 neighbours, but rank 1 should stay one the sky clearly favours.
 """
@@ -26,6 +27,64 @@ def lon(body_cls, d):
     return math.degrees(ephem.Ecliptic(b, epoch=d).lon) % 360
 
 def sign_of(l): return int(l // 30)
+
+# ---- calendar topics for the opening (Nathan 2026-12-06: when the weather is unremarkable, talk about
+# a holiday / solar term instead; on the day the Sun changes sign, wish that sign happy birthday)
+TERMS = ["春分", "清明", "穀雨", "立夏", "小滿", "芒種", "夏至", "小暑", "大暑", "立秋", "處暑", "白露",
+         "秋分", "寒露", "霜降", "立冬", "小雪", "大雪", "冬至", "小寒", "大寒", "立春", "雨水", "驚蟄"]
+FIXED_DAYS = {(1, 1): "元旦", (2, 14): "西洋情人節", (3, 8): "婦女節", (3, 14): "白色情人節", (4, 1): "愚人節",
+              (4, 4): "兒童節", (5, 1): "勞動節", (5, 20): "五二〇告白日", (8, 8): "父親節", (9, 28): "教師節",
+              (10, 10): "國慶日", (10, 31): "萬聖節", (12, 24): "平安夜", (12, 25): "聖誕節", (12, 31): "跨年夜"}
+LUNAR_DAYS = {(1, 1): "春節大年初一", (1, 2): "大年初二", (1, 15): "元宵節", (5, 5): "端午節", (7, 7): "七夕情人節",
+              (8, 15): "中秋節", (9, 9): "重陽節", (12, 8): "臘八", (12, 16): "尾牙"}
+
+def holidays(day):
+    """Taiwan-friendly holidays on a datetime.date (lunar ones need the `lunardate` package)."""
+    import datetime
+    out = []
+    if (day.month, day.day) in FIXED_DAYS: out.append(FIXED_DAYS[(day.month, day.day)])
+    if day.month == 5 and day.weekday() == 6 and 8 <= day.day <= 14: out.append("母親節")
+    try:
+        from lunardate import LunarDate
+    except ImportError:
+        return out + ["（未安裝 lunardate，農曆節日未檢查）"]
+    ld = LunarDate.from_solar_date(day.year, day.month, day.day)
+    if not ld.isLeapMonth and (ld.month, ld.day) in LUNAR_DAYS: out.append(LUNAR_DAYS[(ld.month, ld.day)])
+    nx = day + datetime.timedelta(days=1); ln = LunarDate.from_solar_date(nx.year, nx.month, nx.day)
+    if (ln.month, ln.day) == (1, 1) and not ln.isLeapMonth: out.append("除夕")
+    return out
+
+def sun_steps(t0, t1):
+    """Every 15° the Sun crosses between t0 and t1 -> [(degree, ephem.Date)] (solar terms; 0/30/60… = sign change)."""
+    a, b = lon(ephem.Sun, t0), lon(ephem.Sun, t1)
+    out = []
+    for k in range(int(a // 15) + 1, int((b if b >= a else b + 360) // 15) + 1):
+        deg, lo, hi = (k * 15) % 360, t0, t1
+        for _ in range(40):
+            mid = (lo + hi) / 2
+            if ((lon(ephem.Sun, mid) - deg + 540) % 360) - 180 < 0: lo = mid
+            else: hi = mid
+        out.append((deg, ephem.Date(hi)))
+    return out
+
+def day_topics(y, m, dd):
+    """Holidays, solar term and sun sign change for one Taipei calendar day."""
+    import datetime
+    t0 = ephem.Date(f"{y}/{m}/{dd} 00:00") - 8 * ephem.hour
+    res = dict(holidays=holidays(datetime.date(y, m, dd)), solar_term=None, sun_ingress=None)
+    for deg, t in sun_steps(t0, t0 + 1):
+        hhmm = ephem.Date(t + 8 * ephem.hour).datetime().strftime("%H:%M")
+        res["solar_term"] = dict(name=TERMS[deg // 15], time=hhmm)
+        if deg % 30 == 0:
+            res["sun_ingress"] = dict(sign=SIGNS[deg // 30] + "座", key=KEYS[deg // 30], time=hhmm)
+    return res
+
+def topics_text(t):
+    bits = list(t["holidays"])
+    if t["solar_term"]: bits.append(f"節氣{t['solar_term']['name']}（{t['solar_term']['time']}）")
+    if t["sun_ingress"]:
+        s = t["sun_ingress"]; bits.append(f"太陽 {s['time']} 走進{s['sign']}，祝{s['sign']}生日快樂")
+    return "、".join(bits) or "無"
 
 def main():
     D = sys.argv[1]
@@ -90,10 +149,14 @@ def main():
                moon_phase=phase_txt, moon_illumination=round(moon.phase), sun_sign=SIGNS[sign_of(L["太陽"])] + "座",
                planets={n: f"{SIGNS[sign_of(v)]}座 {v % 30:.0f}°" for n, v in L.items()}, retrograde=retro,
                aspects=aspects, ranking_12_to_1=[r for r in reversed(rows)])
+    import datetime
+    nx = datetime.date(y, m, dd) + datetime.timedelta(days=1)
+    out["today"], out["tomorrow"] = day_topics(y, m, dd), day_topics(nx.year, nx.month, nx.day)
     print(f"{D} 月亮：{out['moon_morning']}→{out['moon_night']}（中午 {out['moon_sign']} {out['moon_degree']}°），"
           f"{phase_txt} {out['moon_illumination']}%｜太陽 {out['sun_sign']}｜逆行：{'、'.join(retro) or '無'}")
     print("行星：" + "，".join(f"{k} {v}" for k, v in out["planets"].items()))
     print("相位：" + ("；".join(aspects) or "無緊密相位"))
+    print(f"今天：{topics_text(out['today'])}｜明天：{topics_text(out['tomorrow'])}")
     print("建議排名（12→1）：")
     for r in out["ranking_12_to_1"]:
         print(f"  {r['rank']:>2} {r['sign']} 愛{r['love']} 事{r['work']} 財{r['money']}  {r['why']}")

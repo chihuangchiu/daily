@@ -1,0 +1,440 @@
+{
+ "date": "2026-12-17",
+ "mmdd": "12.17",
+ "lang": "en",
+ "person": "Wilbur and Orville Wright",
+ "event": "first powered airplane flight (1903, Kill Devil Hills, North Carolina)",
+ "title": "The Wright Brothers: 12 Seconds That Taught Us to Fly | 123 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Twelve seconds that taught the human race to fly.",
+    [
+     "Who changed the world today? December 17.",
+     "Who changed the world today? December seventeenth."
+    ],
+    [
+     "123 years ago today, on the windy dunes of North Carolina,",
+     "One hundred twenty-three years ago today, on the windy dunes of North Carolina,"
+    ],
+    [
+     "Wilbur and Orville Wright made the first powered flight.",
+     "two brothers, Wilbur and Orville Wright, made the first powered flight."
+    ]
+   ],
+   "data": {
+    "hook": "12 seconds that\ntaught us to fly",
+    "sub": "1903  ──  2026",
+    "sub_at": 2,
+    "name": "Wright",
+    "name_years": "Wilbur & Orville Wright · 1903",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.22,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A toy that hit the ceiling",
+   "lines": [
+    [
+     "In 1878, their father brought home a rubber-band toy helicopter,",
+     "In eighteen seventy-eight, their father brought home a rubber-band toy helicopter,"
+    ],
+    "and it flew all the way up to the ceiling;",
+    "later, the boys from Dayton, Ohio, opened a bicycle shop,",
+    "where they learned that balance and control keep a rider up;",
+    [
+     "in 1896, the German glider pioneer Otto Lilienthal died in a crash,",
+     "in eighteen ninety-six, the German glider pioneer Otto Lilienthal died in a crash,"
+    ],
+    [
+     "and the brothers set out to learn how to steer a flyer.",
+     "and the brothers set out to learn how a flying machine could be steered."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1878",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "A rubber-band toy",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A bicycle shop in Dayton"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1896",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Lilienthal dies gliding",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  Chasing the wind",
+   "lines": [
+    "Watching birds, Wilbur had the idea of twisting the wings to turn;",
+    "for steady wind and soft sand, they chose Kitty Hawk, North Carolina;",
+    [
+     "but their gliders failed, and in 1901, Wilbur said:",
+     "but their gliders failed, and in nineteen oh-one, Wilbur said:"
+    ],
+    "not within a thousand years would man ever fly."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Twist the wings",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "An idea from the birds",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Gliders over Kitty Hawk"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1,000 years",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Wilbur, 1901",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  A wind tunnel in a box",
+   "lines": [
+    "Then they found that the old tables of air pressure were wrong,",
+    [
+     "so they built a wind tunnel and tested 100+ wing shapes;",
+     "so they built a wind tunnel and tested over a hundred wing shapes;"
+    ],
+    [
+     "in 1902, their new glider made about a thousand glides,",
+     "in nineteen oh-two, their new glider made about a thousand glides,"
+    ],
+    "and at last, they could steer a machine in the air."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Wrong data",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "So they measured it themselves",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Their homemade wind tunnel"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "≈ 1,000",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Glides in 1902",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Twelve seconds",
+   "lines": [
+    [
+     "No engine was light enough, so their mechanic built one: 12 hp;",
+     "No engine was light enough, so their mechanic built one: twelve horsepower;"
+    ],
+    [
+     "on Dec 14, Wilbur won a coin toss, but the Flyer stalled;",
+     "on December fourteenth, Wilbur won a coin toss, but the Flyer stalled;"
+    ],
+    [
+     "three days later, at 10:35, in a cold, strong wind,",
+     "three days later, at ten thirty-five, in a cold, strong wind,"
+    ],
+    "Orville lay flat on the wing, and the Flyer rose off its rail;",
+    [
+     "it flew twelve seconds, about 120 feet, as five local men watched.",
+     "it flew twelve seconds, about one hundred twenty feet, as five local men watched."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "12 hp",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "A homemade engine",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Dec 14",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "A coin toss, then a stall",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "The first flight, Dec 17, 1903"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Home for Christmas",
+   "lines": [
+    [
+     "They flew four times; the last, with Wilbur, lasted 59 seconds;",
+     "They flew four times that day; the last, with Wilbur, lasted fifty-nine seconds;"
+    ],
+    "then a gust rolled the Flyer over, and it never flew again;",
+    "their telegram to their father began: Success, four flights."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "59 seconds",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "The fourth flight",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "A telegram from the dunes"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  From the dunes to the Moon",
+   "lines": [
+    [
+     "In 1969, Neil Armstrong carried a piece of the Flyer to the Moon;",
+     "Sixty-six years later, in nineteen sixty-nine, Neil Armstrong carried a piece of the Flyer to the Moon;"
+    ],
+    "the original Flyer still hangs in the Smithsonian;",
+    "and every flight we take today began with those twelve seconds;",
+    [
+     "If everyone said \"never\", would you keep trying?",
+     "if everyone said never, would you keep trying?"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1969",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "A piece of the Flyer on the Moon",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Wright Brothers Memorial today"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If everyone said \"never\",",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "would you keep trying?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 17, we remember the Wright brothers.",
+     "and on December seventeenth, we remember Wilbur and Orville Wright."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Wright",
+    "years": "Wilbur & Orville"
+   }
+  }
+ ]
+}

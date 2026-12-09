@@ -1,0 +1,408 @@
+{
+ "date": "2026-12-18",
+ "mmdd": "12.18",
+ "lang": "de",
+ "person": "Paul Klee",
+ "event": "geboren (1879, Münchenbuchsee bei Bern, Schweiz)",
+ "title": "Paul Klee: Schwer krank schuf er 1200 Werke in einem Jahr | Heute vor 147 Jahren",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    [
+     "Schwer krank schuf er über 1200 Werke in einem Jahr.",
+     "Schwer krank schuf er über zwölfhundert Werke in einem Jahr."
+    ],
+    [
+     "Wer hat heute die Welt verändert? Der 18. Dezember.",
+     "Wer hat heute die Welt verändert? Der achtzehnte Dezember."
+    ],
+    [
+     "Heute vor 147 Jahren kam bei Bern in der Schweiz",
+     "Heute vor hundertsiebenundvierzig Jahren kam bei Bern in der Schweiz"
+    ],
+    "ein Junge zur Welt, der Farbe und Linie zu einer Sprache machte:",
+    "Er hieß Paul Klee."
+   ],
+   "data": {
+    "hook": "Schwer krank schuf er\n1200 Werke im Jahr",
+    "sub": "1879  ──  2026",
+    "sub_at": 2,
+    "name": "Klee",
+    "name_years": "Paul Klee · 1879 – 1940",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.35,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Geige oder Pinsel",
+   "lines": [
+    "Er wuchs in Bern auf, in einem Haus voller Musik;",
+    [
+     "Paul war ein begabter Geiger, zwischen Musik und Malerei;",
+     "Paul war ein begabter Geiger, hin- und hergerissen zwischen Musik und Malerei;"
+    ],
+    [
+     "1898 wählte er den Pinsel und ging nach München,",
+     "achtzehnhundertachtundneunzig entschied er sich für den Pinsel und ging zum Kunststudium nach München,"
+    ],
+    [
+     "und 1906 heiratete er die Pianistin Lily Stumpf.",
+     "und neunzehnhundertsechs heiratete er die Pianistin Lily Stumpf."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1879",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Münchenbuchsee bei Bern",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Ein junger Geiger in Bern"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Das Licht Tunesiens",
+   "lines": [
+    [
+     "Im April 1914 reiste er mit zwei Malerfreunden nach Tunesien;",
+     "Im April neunzehnhundertvierzehn reiste er mit zwei Malerfreunden nach Tunesien;"
+    ],
+    [
+     "in Kairouan veränderte das helle Licht Nordafrikas alles;",
+     "in Kairouan veränderte das helle Licht Nordafrikas alles;"
+    ],
+    [
+     "am 16. April schrieb er in sein Tagebuch:",
+     "am sechzehnten April schrieb er in sein Tagebuch:"
+    ],
+    "Die Farbe und ich sind eins. Ich bin Maler."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1914",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Tunesien",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Vor dem Tor von Kairouan, 1914"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Lehrer am Bauhaus",
+   "lines": [
+    [
+     "1920 holte ihn Walter Gropius an das Bauhaus,",
+     "Neunzehnhundertzwanzig holte ihn Walter Gropius an das Bauhaus,"
+    ],
+    "die neue Schule für Kunst und Gestaltung;",
+    "zehn Jahre lang lehrte Klee dort, erst in Weimar, dann in Dessau;",
+    "in einem Lehrbuch beschrieb er eine Linie, die spazieren geht,",
+    "frei, ohne Ziel."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Bauhaus",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "1921 – 1931",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Ein Klassenzimmer am Bauhaus"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Vertrieben",
+   "lines": [
+    [
+     "1931 wurde er Professor an der Kunstakademie in Düsseldorf,",
+     "Neunzehnhunderteinunddreißig wurde er Professor an der Kunstakademie in Düsseldorf,"
+    ],
+    [
+     "doch 1933 kamen die Nazis an die Macht und entließen ihn;",
+     "doch neunzehnhundertdreiunddreißig kamen die Nazis an die Macht und entließen ihn;"
+    ],
+    "kurz vor Weihnachten zogen er und Lily zurück nach Bern;",
+    [
+     "1937 brandmarkten die Nazis seine Kunst als entartet",
+     "neunzehnhundertsiebenunddreißig brandmarkten die Nazis seine Kunst als entartet"
+    ],
+    "und holten über hundert seiner Werke aus deutschen Museen."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1933",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Von den Nazis entlassen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Leere Museumswände, 1937"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Das letzte große Jahr",
+   "lines": [
+    [
+     "1935 erkrankte er an einer seltenen, unheilbaren Krankheit;",
+     "Neunzehnhundertfünfunddreißig erkrankte er an einer seltenen, unheilbaren Krankheit;"
+    ],
+    "sein Körper wurde schwächer, doch er arbeitete weiter;",
+    [
+     "allein 1939 schuf er mehr als 1200 Werke;",
+     "allein neunzehnhundertneununddreißig schuf er mehr als zwölfhundert Werke;"
+    ],
+    [
+     "er starb am 29. Juni 1940, mit sechzig Jahren,",
+     "er starb am neunundzwanzigsten Juni neunzehnhundertvierzig, mit sechzig Jahren,"
+    ],
+    "noch immer Deutscher, in der Stadt seiner Kindheit;",
+    [
+     "eine Woche später sollte Bern ihn einbürgern.",
+     "nur eine Woche später sollte Bern über seine Einbürgerung entscheiden."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Sein Atelier in Bern, 1939"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1200+",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Werke im Jahr 1939",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1940",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Nie Schweizer geworden",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Eine Sprache der Farbe",
+   "lines": [
+    [
+     "Klee hinterließ fast 10.000 Werke;",
+     "Klee hinterließ fast zehntausend Werke;"
+    ],
+    [
+     "2005 eröffnete Bern das Zentrum Paul Klee,",
+     "zweitausendfünf eröffnete Bern das Zentrum Paul Klee,"
+    ],
+    "ein Museum mit rund viertausend seiner Werke;",
+    "und seine Bauhaus-Lektionen lernen Kunststudenten bis heute;",
+    "was gibt dir das Gefühl: Das bin ich?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "~10.000",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Werke in seinem Leben",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Zentrum Paul Klee",
+        "style": "huge",
+        "size": 70,
+        "color": "red"
+       },
+       {
+        "text": "Bern, 2005",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Unsere Frage",
+        "style": "kicker"
+       },
+       {
+        "text": "Was gibt dir das Gefühl:",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "Das bin ich?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 18. Dezember erinnern wir an Paul Klee.",
+     "und am achtzehnten Dezember erinnern wir an Paul Klee."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Klee",
+    "years": "1879 – 1940"
+   }
+  }
+ ]
+}

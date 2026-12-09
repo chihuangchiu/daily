@@ -59,3 +59,4 @@
 | 2026-12-15 | L. L. Zamenhof | nascimento (1859, Białystok, então Império Russo) |
 | 2026-12-16 | Jane Austen | nascimento (1775, Steventon, Inglaterra) |
 | 2026-12-17 | Wilbur e Orville Wright | primeiro voo motorizado (1903, Kill Devil Hills, Carolina do Norte) |
+| 2026-12-18 | Paul Klee | nascimento (1879, Münchenbuchsee, perto de Berna, Suíça) |

@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-15",
+ "mmdd": "12.15",
+ "lang": "de",
+ "person": "L. L. Zamenhof",
+ "event": "geboren (1859, Białystok, damals Russisches Reich)",
+ "title": "Zamenhof: Der Augenarzt, der Esperanto erfand | Heute vor 167 Jahren",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Er erfand eine neue Sprache, um den Hass zu überwinden.",
+    [
+     "Wer hat heute die Welt verändert? Der 15. Dezember.",
+     "Wer hat heute die Welt verändert? Der fünfzehnte Dezember."
+    ],
+    [
+     "Heute vor 167 Jahren kam in Bialystok ein Junge zur Welt,",
+     "Heute vor hundertsiebenundsechzig Jahren kam in Białystok ein Junge zur Welt,"
+    ],
+    "der der Welt eines Tages eine eigene Sprache schenken sollte;",
+    "sein Name war Ludwik Zamenhof."
+   ],
+   "data": {
+    "hook": "Eine Sprache\ngegen den Hass",
+    "sub": "1859  ──  2026",
+    "sub_at": 2,
+    "name": "Zamenhof",
+    "name_years": "L. L. Zamenhof · 1859 – 1917",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.31,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Eine Stadt, vier Sprachen",
+   "lines": [
+    [
+     "Bialystok gehörte damals zum Russischen Reich,",
+     "Białystok gehörte damals zum Russischen Reich,"
+    ],
+    "und auf den Straßen lebten Juden, Polen, Russen und Deutsche;",
+    "jede Gruppe sprach ihre eigene Sprache,",
+    [
+     "und wer sich nicht verstand, misstraute einander;",
+     "und Nachbarn, die sich nicht verstanden, misstrauten einander;"
+    ],
+    [
+     "er glaubte: Eine neutrale Sprache könnte Menschen verbinden.",
+     "der Junge glaubte, eine neutrale Sprache könnte helfen, dass sie sich als Menschen begegnen."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1859",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Geboren in Bialystok",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Bialystok: vier Sprachen"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Die geheime Sprache",
+   "lines": [
+    "Schon als Schüler begann er, eine ganz neue Sprache zu bauen;",
+    [
+     "1878 war eine erste Fassung fertig,",
+     "achtzehnhundertachtundsiebzig war eine erste Fassung fertig,"
+    ],
+    "und er feierte sie mit seinen Schulfreunden;",
+    "danach studierte er Medizin in Moskau und Warschau,",
+    "und wurde Augenarzt, doch seine Sprache gab er nie auf."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "1878: Eine Sprache entsteht"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Augenarzt",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Moskau und Warschau",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Doktor Hoffnungsvoll",
+   "lines": [
+    [
+     "1887 erschien in Warschau ein kleines Buch auf Russisch;",
+     "Achtzehnhundertsiebenundachtzig erschien in Warschau ein kleines Buch auf Russisch;"
+    ],
+    [
+     "nur sechzehn Grammatikregeln und ein Wörterbuch;",
+     "es enthielt nur sechzehn Grammatikregeln und ein kleines Wörterbuch;"
+    ],
+    [
+     "bezahlt von der Familie seiner Braut Klara Silbernik;",
+     "das Geld kam von der Familie Klara Silberniks, seiner künftigen Frau;"
+    ],
+    "er unterschrieb mit Doktoro Esperanto: einer, der hofft,",
+    "und bald hieß auch die Sprache selbst Esperanto;",
+    "er beanspruchte keine Rechte und schenkte sie der ganzen Welt."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1887",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Ein kleines Buch in Warschau",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "1887: Das kleine Buch"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Esperanto",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Einer, der hofft",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Menschen begegnen Menschen",
+   "lines": [
+    "Bald kamen Briefe aus vielen Ländern;",
+    [
+     "1905 tagte in Boulogne-sur-Mer der erste Weltkongress;",
+     "neunzehnhundertfünf begann in Boulogne-sur-Mer der erste Esperanto-Weltkongress;"
+    ],
+    [
+     "688 Menschen aus 20 Ländern füllten ein Theater,",
+     "sechshundertachtundachtzig Menschen aus zwanzig Ländern füllten ein Theater,"
+    ],
+    "und alle sprachen eine gemeinsame Sprache;",
+    [
+     "Zamenhof: nicht als Franzosen oder Engländer – als Menschen.",
+     "Zamenhof sagte, man treffe sich nicht als Franzosen oder Engländer, sondern als Menschen."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1905",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Der erste Weltkongress",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Boulogne-sur-Mer, 1905"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "688",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Menschen aus 20 Ländern",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Die Hoffnung lebt weiter",
+   "lines": [
+    [
+     "Er starb am 14. April 1917 in Warschau, im Krieg;",
+     "Er starb am vierzehnten April neunzehnhundertsiebzehn in Warschau, mitten im Ersten Weltkrieg;"
+    ],
+    "später verfolgten Hitler und Stalin die Esperanto-Sprecher,",
+    "und alle drei seiner Kinder wurden im Holocaust ermordet;",
+    "doch seine Sprache lebte weiter, die UNESCO ehrte sie später;",
+    "immer wieder wurde er für den Friedensnobelpreis nominiert,",
+    [
+     "heute sprechen bis zu zwei Millionen Esperanto;",
+     "und heute sprechen vielleicht bis zu zwei Millionen Menschen Esperanto;"
+    ],
+    [
+     "Würden wir mit einer Sprache weniger streiten?",
+     "würden wir mit einer gemeinsamen Sprache weniger streiten?"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1917",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Gestorben in Warschau",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Verfolgt",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Von Hitler und von Stalin",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Bis heute gesprochen"
+       }
+      ],
+      "until": 6
+     },
+     {
+      "at": 6,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Würden wir mit einer Sprache",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       },
+       {
+        "text": "weniger streiten?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 15. Dezember erinnern wir an Ludwik Zamenhof.",
+     "und am fünfzehnten Dezember erinnern wir an Ludwik Zamenhof."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Zamenhof",
+    "years": "1859 – 1917"
+   }
+  }
+ ]
+}

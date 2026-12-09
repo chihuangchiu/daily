@@ -1,0 +1,385 @@
+{
+ "date": "2026-12-20",
+ "mmdd": "12.20",
+ "lang": "es",
+ "person": "Carl Sagan",
+ "event": "muerte (1996, Seattle, Washington, EE. UU.)",
+ "title": "Carl Sagan: nos hizo mirar atrás, hacia la Tierra | Hace 30 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Hizo que la humanidad se diera la vuelta para mirar la Tierra.",
+    [
+     "¿Quién cambió el mundo hoy? 20 de diciembre.",
+     "¿Quién cambió el mundo hoy? Veinte de diciembre."
+    ],
+    [
+     "Hace 30 años, en Seattle, murió un astrónomo de 62 años,",
+     "Hace treinta años, en Seattle, murió un astrónomo de sesenta y dos años,"
+    ],
+    "que había llevado el universo entero a nuestras salas de estar,",
+    "se llamaba Carl Sagan."
+   ],
+   "data": {
+    "hook": "Hizo que la humanidad\nmirara la Tierra",
+    "sub": "1996  ──  2026",
+    "sub_at": 2,
+    "name": "Sagan",
+    "name_years": "Carl Sagan · 1934 – 1996",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.4,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Las estrellas son soles",
+   "lines": [
+    [
+     "Nació en Brooklyn, Nueva York, en 1934,",
+     "Nació en Brooklyn, Nueva York, en mil novecientos treinta y cuatro,"
+    ],
+    [
+     "de niño, pidió en la biblioteca un libro de estrellas,",
+     "de niño, le pidió a una bibliotecaria un libro sobre estrellas,"
+    ],
+    "y ella primero le dio uno sobre estrellas de cine,",
+    "el libro correcto le enseñó algo asombroso:",
+    "cada estrella es un sol, solo que muy, muy lejano."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1934",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Brooklyn, Nueva York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Una biblioteca de Brooklyn"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  ¿Vida en Marte?",
+   "lines": [
+    "Como profesor en la Universidad Cornell, estudió los planetas,",
+    [
+     "y fue clave en las misiones Mariner y Viking de la NASA,",
+     "y tuvo un papel clave en las misiones Mariner y Viking de la NASA,"
+    ],
+    [
+     "en 1976, dos módulos Viking se posaron en Marte,",
+     "en mil novecientos setenta y seis, dos módulos Viking se posaron en Marte,"
+    ],
+    "y recogieron suelo rojo para buscar señales de vida."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "NASA",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Mariner · Viking",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Viking en Marte, 1976"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Un disco para las estrellas",
+   "lines": [
+    [
+     "En 1977, la NASA lanzó dos sondas Voyager,",
+     "En mil novecientos setenta y siete, la NASA lanzó dos sondas Voyager,"
+    ],
+    "Sagan presidió el comité que eligió un mensaje para cada una:",
+    [
+     "un disco chapado en oro, con saludos en 55 idiomas,",
+     "un disco chapado en oro, con saludos en cincuenta y cinco idiomas,"
+    ],
+    "más de cien imágenes y unos noventa minutos de música,",
+    "de Bach y Beethoven a Chuck Berry."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "El Disco de Oro, 1977"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "55",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Idiomas de saludo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Cosmos",
+   "lines": [
+    [
+     "En 1978, ganó el Pulitzer por un libro sobre la inteligencia,",
+     "En mil novecientos setenta y ocho, ganó el Pulitzer por un libro sobre la inteligencia humana,"
+    ],
+    [
+     "en 1980, coescribió y presentó Cosmos, una serie de 13 capítulos,",
+     "en mil novecientos ochenta, coescribió y presentó Cosmos, una serie de trece capítulos,"
+    ],
+    [
+     "más de 500 millones de personas en 60 países la vieron.",
+     "más de quinientos millones de personas en sesenta países la vieron."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Pulitzer",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "1978",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Rodando Cosmos, 1980"
+       },
+       {
+        "text": "13 capítulos, 1980",
+        "style": "mid"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  El punto azul pálido",
+   "lines": [
+    [
+     "La Voyager 1 siguió volando, hacia el borde del sistema solar,",
+     "La Voyager Uno siguió volando, hacia el borde del sistema solar,"
+    ],
+    "Sagan insistió en que la NASA girara su cámara una última vez,",
+    [
+     "el 14 de febrero de 1990, a unos 6000 millones de kilómetros,",
+     "el catorce de febrero de mil novecientos noventa, a unos seis mil millones de kilómetros,"
+    ],
+    "tomó una foto de nuestro hogar,",
+    "la Tierra era un punto azul pálido, más pequeño que un píxel,",
+    [
+     "Sagan escribió: Mira de nuevo ese punto. Es nuestro hogar.",
+     "Sagan escribió: mira de nuevo ese punto, eso es aquí, eso es nuestro hogar."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Mirando atrás a la Tierra, 1990"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "< 1 píxel",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "La Tierra a 6000 millones de km",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Todavía en vuelo",
+   "lines": [
+    "Siguió escribiendo hasta el final, pese a una rara enfermedad,",
+    [
+     "murió de neumonía el 20 de diciembre de 1996,",
+     "murió de neumonía el veinte de diciembre de mil novecientos noventa y seis,"
+    ],
+    [
+     "en 1997, la NASA dio su nombre a un módulo en Marte,",
+     "en mil novecientos noventa y siete, la NASA dio su nombre a su módulo en Marte,"
+    ],
+    "y sus discos de oro siguen volando, más allá de los planetas,",
+    "Si pudieras enviar una canción al espacio, ¿cuál sería?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1996",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Seattle",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Marte, 1997",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Estación Memorial Carl Sagan",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si pudieras enviar una canción",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "al espacio, ¿cuál sería?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 20 de diciembre, recordamos a Carl Sagan.",
+     "y este veinte de diciembre, recordamos a Carl Sagan."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Sagan",
+    "years": "1934 – 1996"
+   }
+  }
+ ]
+}

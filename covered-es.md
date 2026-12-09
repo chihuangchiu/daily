@@ -58,3 +58,4 @@
 | 2026-12-14 | Roald Amundsen | primero en llegar al Polo Sur (1911, Antártida) |
 | 2026-12-15 | Ludwik Lejzer Zamenhof | nacimiento (1859, Białystok, entonces Imperio ruso) |
 | 2026-12-16 | Jane Austen | nacimiento (1775, Steventon, Inglaterra) |
+| 2026-12-17 | Wilbur y Orville Wright | primer vuelo propulsado (1903, Kill Devil Hills, Carolina del Norte) |

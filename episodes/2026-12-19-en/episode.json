@@ -1,0 +1,455 @@
+{
+ "date": "2026-12-19",
+ "mmdd": "12.19",
+ "lang": "en",
+ "person": "Édith Piaf",
+ "event": "born (1915, Paris, France)",
+ "title": "Édith Piaf: A Street Kid Who Became the Voice of France | 111 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "A street kid under five feet became the voice of France.",
+    [
+     "Who changed the world today? December 19.",
+     "Who changed the world today? December nineteenth."
+    ],
+    [
+     "111 years ago today, a baby girl was born in Paris,",
+     "One hundred eleven years ago today, a baby girl was born in Paris,"
+    ],
+    [
+     "who would become Édith Piaf, the little sparrow.",
+     "who would become Edith Piaf, the little sparrow."
+    ]
+   ],
+   "data": {
+    "hook": "Under five feet,\nthe voice of France",
+    "sub": "1915  ──  2026",
+    "sub_at": 2,
+    "name": "Piaf",
+    "name_years": "Édith Piaf · 1915 – 1963",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.33,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A childhood in the dark",
+   "lines": [
+    [
+     "Legend says she was born on a sidewalk; in fact, a hospital;",
+     "Legend says she was born on a sidewalk, but in fact it was a hospital;"
+    ],
+    [
+     "her mother, a café singer, soon left her,",
+     "her mother, a cafe singer, soon left her,"
+    ],
+    "and her father was a street acrobat;",
+    "she lived for a while with her grandmother in Normandy,",
+    "who worked in a brothel there;",
+    "as a small child, she was blind for several years,",
+    [
+     "she said a prayer at Lisieux brought her sight back;",
+     "and she said a prayer to Saint Therese of Lisieux brought her sight back;"
+    ],
+    "then she toured with her father, singing on the street for coins."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "A legend",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Really born in a hospital",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A prayer at Lisieux"
+       }
+      ],
+      "until": 7
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "Coins",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Singing on the street",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  The sparrow on the corner",
+   "lines": [
+    [
+     "In Oct. 1935, she sang on a corner by the Arc de Triomphe,",
+     "In October nineteen thirty-five, she was singing on a corner near the Arc de Triomphe,"
+    ],
+    "when a nightclub owner stopped and hired her on the spot;",
+    [
+     "under five feet tall, she became La Môme Piaf: the kid sparrow;",
+     "she was under five feet tall, so he named her La Mome Piaf, the kid sparrow;"
+    ],
+    "then a songwriter coached her and gave her a new name;",
+    [
+     "in 1937, at the ABC music hall in Paris, Édith Piaf became a star.",
+     "in nineteen thirty-seven, at the A B C music hall in Paris, Edith Piaf became a star."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "A Paris street corner, 1935"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Piaf",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Paris slang for sparrow",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1937",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "A star at the ABC",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Songs for the prisoners",
+   "lines": [
+    [
+     "In World War Two, she sang for French prisoners in Germany;",
+     "During World War Two, she sang for French prisoners in camps in Germany;"
+    ],
+    "she posed for photos with the prisoners and took them to Paris;",
+    "their faces were used to make fake identity papers,",
+    "smuggled back into the camps to help men escape."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Singing for prisoners of war"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Fake papers",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Hidden in group photos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  La Vie en rose",
+   "lines": [
+    [
+     "In 1945, she wrote the words of La Vie en rose herself,",
+     "In nineteen forty-five, she wrote the words of La Vie en rose herself,"
+    ],
+    "and the song went around the world;",
+    "the love of her life was the boxing champion Marcel Cerdan;",
+    [
+     "in October 1949, he flew to see her in New York,",
+     "in October nineteen forty-nine, he flew to see her in New York,"
+    ],
+    "but his plane crashed in the Azores;",
+    [
+     "she poured her grief into Hymne à l'amour.",
+     "she poured her grief into her Hymn to Love."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "La Vie en rose, 1945"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1949",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Marcel Cerdan is lost",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Hymne à l'amour",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "A hymn to love",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  No regrets",
+   "lines": [
+    [
+     "By 1960, the Olympia music hall in Paris was close to bankruptcy;",
+     "By nineteen sixty, the Olympia music hall in Paris was close to bankruptcy;"
+    ],
+    "frail as she was, Piaf agreed to sing there;",
+    [
+     "on December 29, she sang a new song: Non, je ne regrette rien,",
+     "on December twenty-ninth, she sang a new song, Non, je ne regrette rien,"
+    ],
+    "no regrets; the audience called her back twenty-two times,",
+    "and the hall was saved;",
+    [
+     "in October 1963, she died at only 47.",
+     "in October nineteen sixty-three, she died at only forty-seven."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "The Olympia, Paris, 1960"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Dec 29, 1960",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Non, je ne regrette rien",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "22",
+        "style": "huge",
+        "size": 160,
+        "color": "red"
+       },
+       {
+        "text": "Curtain calls",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1915 – 1963",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Gone at 47",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  The voice of France",
+   "lines": [
+    "At her funeral, huge crowds filled the streets of Paris;",
+    "a street kid singing for coins had become the voice of France;",
+    [
+     "Looking back on your life, could you say: no regrets?",
+     "looking back on your life, could you say, no regrets?"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Goodbye, Piaf",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Paris, October 1963",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "Looking back on your life,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "could you say: no regrets?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 19, we remember Édith Piaf.",
+     "and on December nineteenth, we remember Edith Piaf."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Piaf",
+    "years": "1915 – 1963"
+   }
+  }
+ ]
+}

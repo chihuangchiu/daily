@@ -61,3 +61,4 @@
 | 2026-12-17 | Wilbur e Orville Wright | primeiro voo motorizado (1903, Kill Devil Hills, Carolina do Norte) |
 | 2026-12-18 | Paul Klee | nascimento (1879, Münchenbuchsee, perto de Berna, Suíça) |
 | 2026-12-19 | Édith Piaf | nascimento (1915, Paris, França) |
+| 2026-12-20 | Carl Sagan | morte (1996, Seattle, EUA) |

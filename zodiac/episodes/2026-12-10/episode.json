@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-10",
+ "weather": {
+  "city": "台北",
+  "summary": "陰短暫陣雨，20至21度，東北季風偏涼，降雨機率七成"
+ },
+ "sky": "月亮走進摩羯座，三分相火星和木星，金星六分相火星",
+ "opening": "大家週四早安，我是卡卡夫人！台北今天陰陰的有陣雨，只有二十一度，出門記得帶傘、多穿一件。今天心情幾分？留言告訴我！今天月亮走進摩羯座，十二星座運勢，從第十二名倒數！",
+ "open_scene": "雙手自然放在桌面上，說到下雨時輕輕攤開一隻手，親切地微笑",
+ "outfit": "酒紅色高領針織毛衣，戴金色小星星項鍊，不戴帽子",
+ "signs": [
+  {"rank": 12, "key": "libra", "love": 1, "work": 1, "money": 2, "color": "薄荷綠", "hex": "#98e6b5", "num": "5",
+   "tip": "心情有點悶，深呼吸再開口。", "say": "深呼吸，再開口。"},
+  {"rank": 11, "key": "cancer", "love": 3, "work": 1, "money": 2, "color": "象牙白", "hex": "#fffff0", "num": "2",
+   "tip": "心裡話別悶著，溫柔說出來。", "say": "心裡話，溫柔說出來。"},
+  {"rank": 10, "key": "gemini", "love": 1, "work": 1, "money": 3, "color": "天空藍", "hex": "#87ceeb", "num": "41",
+   "tip": "訊息看仔細，回覆前再確認。", "say": "看仔細，再回覆。"},
+  {"rank": 9, "key": "aries", "love": 1, "work": 4, "money": 3, "color": "暖橘色", "hex": "#ff8c42", "num": "9",
+   "tip": "工作有進展，感情多點耐心。", "say": "工作順，感情慢慢來。"},
+  {"rank": 8, "key": "aquarius", "love": 1, "work": 4, "money": 2, "color": "寶藍色", "hex": "#1f4fd1", "num": "11",
+   "tip": "點子冒出來，先記在筆記裡。", "say": "好點子，先記下來。"},
+  {"rank": 7, "key": "pisces", "love": 5, "work": 2, "money": 4, "color": "玫瑰粉", "hex": "#e8a0b4", "num": "15",
+   "tip": "桃花悄悄來，多笑一笑吧！", "say": "多笑一笑，桃花來！"},
+  {"rank": 6, "key": "leo", "love": 2, "work": 4, "money": 4, "color": "金黃色", "hex": "#ffc72c", "num": "21",
+   "tip": "財運有起色，記帳更安心。", "say": "記個帳，更安心。"},
+  {"rank": 5, "key": "sagittarius", "love": 4, "work": 5, "money": 5, "color": "橄欖綠", "hex": "#708238", "num": "18",
+   "tip": "主意變多了，挑一個先動手！", "say": "挑一個，先動手！"},
+  {"rank": 4, "key": "taurus", "love": 4, "work": 5, "money": 3, "color": "奶油黃", "hex": "#fff1b5", "num": "26",
+   "tip": "做事很順手，穩穩累積成果。", "say": "穩穩累積，成果多！"},
+  {"rank": 3, "key": "scorpio", "love": 5, "work": 5, "money": 4, "color": "深紫色", "hex": "#5b2a86", "num": "13",
+   "tip": "魅力滿分，把心意說出來！", "say": "魅力滿分，說出心意！"},
+  {"rank": 2, "key": "virgo", "love": 5, "work": 5, "money": 5, "color": "海軍藍", "hex": "#1f3a68", "num": "4",
+   "tip": "效率超高，難題一次搞定！", "say": "效率高，難題搞定！"},
+  {"rank": 1, "key": "capricorn", "love": 5, "work": 5, "money": 5, "color": "墨綠色", "hex": "#1e5945", "num": "28",
+   "tip": "月亮來報到，目標穩穩達成！", "say": "目標，穩穩達成！"}
+ ],
+ "bonus": [
+  {
+   "chip": "今日開運美食",
+   "title": "暖呼呼紅豆湯",
+   "lines": ["月亮進摩羯，踏實又暖心", "天冷有雨，多穿一件外套"],
+   "say": "最後是卡卡夫人的開運推薦！來碗暖呼呼的紅豆湯，踏實又暖心，好運穩穩來！",
+   "img_prompt": "a steaming bowl of sweet red bean soup with a ceramic spoon on a cozy wooden table, a small plate of round mochi beside it, a folded warm knitted scarf, a window in the background with rain drops on the glass and soft warm lamp light. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  },
+  {
+   "chip": "今日開運穿搭",
+   "title": "大地色針織衫",
+   "lines": ["摩羯月亮，大地色添穩定", "有雨偏涼，加件防水外套"],
+   "say": "今天的開運穿搭是大地色針織衫！月亮走進摩羯座，穿得溫暖又踏實，運氣更穩！",
+   "img_prompt": "a cozy earth-tone knitted sweater in camel and olive colors hanging neatly on a wooden hanger on a coat rack, beside it a folded waterproof jacket, a small closed umbrella and a pair of brown ankle boots on the floor, a window with gentle rain outside, warm lamp light. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  }
+ ]
+}

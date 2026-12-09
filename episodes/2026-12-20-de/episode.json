@@ -1,0 +1,400 @@
+{
+ "date": "2026-12-20",
+ "mmdd": "12.20",
+ "lang": "de",
+ "person": "Carl Sagan",
+ "event": "gestorben (1996, Seattle, Washington, USA)",
+ "title": "Carl Sagan: Er ließ uns auf die Erde zurückblicken | Heute vor 30 Jahren",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Er ließ die ganze Menschheit auf die Erde zurückblicken.",
+    [
+     "Wer hat heute die Welt verändert? Der 20. Dezember.",
+     "Wer hat heute die Welt verändert? Der zwanzigste Dezember."
+    ],
+    [
+     "Vor 30 Jahren starb in Seattle ein Astronom, 62 Jahre alt;",
+     "Heute vor dreißig Jahren starb in Seattle ein Astronom, mit zweiundsechzig Jahren;"
+    ],
+    "er hatte das ganze Universum in unsere Wohnzimmer gebracht;",
+    "sein Name war Carl Sagan."
+   ],
+   "data": {
+    "hook": "Er ließ uns auf die\nErde zurückblicken",
+    "sub": "1996  ──  2026",
+    "sub_at": 2,
+    "name": "Sagan",
+    "name_years": "Carl Sagan · 1934 – 1996",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.4,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Sterne sind Sonnen",
+   "lines": [
+    [
+     "Er wurde 1934 in Brooklyn, New York, geboren;",
+     "Er wurde neunzehnhundertvierunddreißig in Brooklyn, New York, geboren;"
+    ],
+    [
+     "als Kind bat er die Bibliothekarin um ein Buch über Sterne,",
+     "als Junge bat er eine Bibliothekarin um ein Buch über Sterne,"
+    ],
+    "und sie gab ihm zuerst eines über Filmstars;",
+    "das richtige Buch verriet ihm etwas Unglaubliches:",
+    "Jeder Stern ist eine Sonne, nur sehr, sehr weit weg."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1934",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Brooklyn, New York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Eine Bibliothek in Brooklyn, 1940er"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Leben auf dem Mars?",
+   "lines": [
+    [
+     "Als Professor in Cornell erforschte er die Planeten;",
+     "Als Professor an der Cornell University erforschte er die Planeten;"
+    ],
+    [
+     "er spielte eine führende Rolle bei Mariner und Viking der NASA;",
+     "er spielte eine führende Rolle bei Mariner und Viking der NASA;"
+    ],
+    [
+     "1976 landeten zwei Viking-Sonden auf dem Mars,",
+     "neunzehnhundertsechsundsiebzig landeten zwei Viking-Sonden auf dem Mars,"
+    ],
+    "und suchten im roten Boden nach Spuren von Leben."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "NASA",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Mariner · Viking",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Viking auf dem Mars, 1976"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Eine Platte für die Sterne",
+   "lines": [
+    [
+     "1977 schickte die NASA zwei Voyager-Sonden los;",
+     "neunzehnhundertsiebenundsiebzig schickte die NASA zwei Voyager-Sonden los;"
+    ],
+    "Sagan leitete das Komitee, das für jede eine Botschaft auswählte:",
+    [
+     "eine vergoldete Schallplatte, mit Grüßen in 55 Sprachen,",
+     "eine vergoldete Schallplatte, mit Grüßen in fünfundfünfzig Sprachen,"
+    ],
+    "mehr als hundert Bildern und etwa neunzig Minuten Musik,",
+    "von Bach und Beethoven bis Chuck Berry."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Voyagers Goldene Schallplatte, 1977"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "55",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Sprachen für die Grüße",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Unser Kosmos",
+   "lines": [
+    [
+     "1978 gewann er den Pulitzerpreis, für ein Buch über die Intelligenz;",
+     "neunzehnhundertachtundsiebzig gewann er den Pulitzerpreis, für ein Buch über die Intelligenz;"
+    ],
+    [
+     "1980 kam seine 13-teilige Serie Unser Kosmos;",
+     "neunzehnhundertachtzig schrieb und moderierte er die dreizehnteilige Fernsehserie Unser Kosmos;"
+    ],
+    [
+     "über 500 Millionen Menschen in 60 Ländern sahen sie.",
+     "mehr als fünfhundert Millionen Menschen in sechzig Ländern sahen sie."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Pulitzer",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "1978",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Dreharbeiten zu Unser Kosmos, 1980"
+       },
+       {
+        "text": "13 Folgen, 1980",
+        "style": "mid"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Der blassblaue Punkt",
+   "lines": [
+    [
+     "Voyager 1 flog weiter, zum Rand des Sonnensystems;",
+     "Voyager Eins flog weiter, zum Rand des Sonnensystems;"
+    ],
+    [
+     "Sagan bat die NASA, die Kamera noch einmal umzudrehen;",
+     "Sagan drängte die NASA, die Kamera ein letztes Mal umzudrehen;"
+    ],
+    [
+     "am 14. Februar 1990, rund sechs Milliarden Kilometer entfernt,",
+     "am vierzehnten Februar neunzehnhundertneunzig, rund sechs Milliarden Kilometer entfernt,"
+    ],
+    "machte sie ein Foto von zu Hause;",
+    [
+     "die Erde: ein blassblauer Punkt, kleiner als ein Pixel;",
+     "die Erde war ein blassblauer Punkt, kleiner als ein einziges Pixel;"
+    ],
+    [
+     "Sagan: Schau dir den Punkt an. Das ist unser Zuhause.",
+     "Sagan schrieb: Schau dir diesen Punkt noch einmal an. Das ist unser Zuhause."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Blick zurück zur Erde, 1990"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "< 1 Pixel",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Die Erde aus 6 Mrd. km",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Noch immer unterwegs",
+   "lines": [
+    [
+     "Trotz einer seltenen Krankheit schrieb er bis zuletzt;",
+     "Trotz einer seltenen Krankheit schrieb er bis zuletzt;"
+    ],
+    [
+     "er starb am 20. Dezember 1996 an einer Lungenentzündung;",
+     "er starb am zwanzigsten Dezember neunzehnhundertsechsundneunzig an einer Lungenentzündung;"
+    ],
+    [
+     "1997 benannte die NASA einen Mars-Lander nach ihm;",
+     "neunzehnhundertsiebenundneunzig benannte die NASA einen Mars-Lander nach ihm;"
+    ],
+    [
+     "und seine goldenen Platten fliegen noch immer weiter.",
+     "und seine goldenen Platten fliegen noch immer, weit hinter den Planeten."
+    ],
+    "Ein Lied darfst du ins All schicken: Welches wäre es?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1996",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Seattle",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Mars, 1997",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Carl Sagan Memorial Station",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Ein Lied darfst du ins All",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "schicken: Welches wäre es?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 20. Dezember erinnern wir an Carl Sagan.",
+     "und am zwanzigsten Dezember erinnern wir an Carl Sagan."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Sagan",
+    "years": "1934 – 1996"
+   }
+  }
+ ]
+}

@@ -60,3 +60,4 @@
 | 2026-12-16 | Jane Austen | nacimiento (1775, Steventon, Inglaterra) |
 | 2026-12-17 | Wilbur y Orville Wright | primer vuelo propulsado (1903, Kill Devil Hills, Carolina del Norte) |
 | 2026-12-18 | Paul Klee | nacimiento (1879, Münchenbuchsee, cerca de Berna, Suiza) |
+| 2026-12-19 | Édith Piaf | nacimiento (1915, París, Francia) |

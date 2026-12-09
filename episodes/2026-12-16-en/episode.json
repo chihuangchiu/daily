@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-16",
+ "mmdd": "12.16",
+ "lang": "en",
+ "person": "Jane Austen",
+ "event": "born (1775, Steventon, England)",
+ "title": "Jane Austen: Her Grave Never Mentions Her Books | 251 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Her gravestone never mentions she wrote a single book.",
+    [
+     "Who changed the world today? December 16.",
+     "Who changed the world today? December sixteenth."
+    ],
+    [
+     "251 years ago today, in a village rectory in England,",
+     "Two hundred fifty-one years ago today, in a village rectory in England,"
+    ],
+    "a girl was born who would change the novel forever;",
+    "her name was Jane Austen."
+   ],
+   "data": {
+    "hook": "Her grave never\nmentions her books",
+    "sub": "1775  ──  2026",
+    "sub_at": 2,
+    "name": "Austen",
+    "name_years": "Jane Austen · 1775 – 1817",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.33,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  The rector's daughter",
+   "lines": [
+    [
+     "The 7th of 8 children of Reverend George Austen,",
+     "Jane was the seventh of eight children of the Reverend George Austen,"
+    ],
+    "and she learned mostly at home, in her father's large library;",
+    "her closest friend was her older sister, Cassandra;",
+    "as a teenager, Jane wrote wild comic stories,",
+    "and read them aloud to make her family laugh."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1775",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Steventon, Hampshire",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Her father's library, Steventon"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  Returned unread",
+   "lines": [
+    "At about twenty-one, she finished a novel called First Impressions;",
+    [
+     "in 1797, her father offered it to a London publisher,",
+     "in seventeen ninety-seven, her father offered it to a London publisher,"
+    ],
+    "and it came back by return of post, declined,",
+    "apparently unread;",
+    "years later, she rewrote it as Pride and Prejudice."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "First Impressions",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "Her first full novel",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Returned unread, 1797"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  A choice in Bath",
+   "lines": [
+    "Then the family moved to the busy city of Bath;",
+    [
+     "in 1802, at 27, she accepted a wealthy man's proposal,",
+     "in eighteen oh-two, at twenty-seven, she accepted a wealthy man's proposal,"
+    ],
+    "but the very next morning, she took her answer back;",
+    "she chose her own path over a safe marriage."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Bath in the early 1800s"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1802",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Yes, then no",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  The creaking door",
+   "lines": [
+    [
+     "In 1809, her brother Edward gave her a cottage in Chawton,",
+     "In eighteen oh-nine, her brother Edward gave her a cottage in Chawton,"
+    ],
+    [
+     "writing in the sitting room on small sheets of paper,",
+     "where she wrote in the family sitting room, on small sheets of paper,"
+    ],
+    "and a creaking door warned her when someone was coming,",
+    "and she would not let anyone fix it;",
+    [
+     "in 1811, Sense and Sensibility appeared, signed only, By a Lady,",
+     "in eighteen eleven, Sense and Sensibility appeared, signed only, By a Lady,"
+    ],
+    [
+     "and in 1813, Pride and Prejudice, her own darling child.",
+     "and in eighteen thirteen came Pride and Prejudice, which she called her own darling child."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "The cottage at Chawton"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 5,
+      "items": [
+       {
+        "text": "By a Lady",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Sense and Sensibility, 1811",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1813",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Pride and Prejudice",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  A writer without a name",
+   "lines": [
+    [
+     "Mansfield Park, Emma… even the Prince Regent read her,",
+     "Mansfield Park and Emma followed, and even the Prince Regent read her,"
+    ],
+    "yet not one of her books carried her name;",
+    [
+     "she fell ill, and died in Winchester in 1817, aged forty-one;",
+     "she fell ill, and died in Winchester in eighteen seventeen, at the age of forty-one;"
+    ],
+    "her gravestone praised her kind heart and her mind,",
+    "but said nothing about her novels;",
+    "only then did her brother Henry tell the world who she was."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Anonymous",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Every novel, no name",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Winchester Cathedral"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Read for two centuries",
+   "lines": [
+    [
+     "In 2017, two hundred years after her death,",
+     "In twenty seventeen, two hundred years after her death,"
+    ],
+    "her face appeared on Britain's ten-pound note;",
+    "readers still leave letters at her grave,",
+    [
+     "her witty eye for daily life shaped the modern novel;",
+     "and her sharp, funny eye for everyday life shaped the modern novel;"
+    ],
+    "would you keep writing if no one knew your name?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "£10",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Bank of England, 2017",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "200 years",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Still read worldwide",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "Would you keep writing",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "if no one knew your name?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 16, we remember Jane Austen.",
+     "and on December sixteenth, we remember Jane Austen."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Austen",
+    "years": "1775 – 1817"
+   }
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "date": "2026-12-16",
+ "mmdd": "12.16",
+ "lang": "de",
+ "person": "Jane Austen",
+ "event": "geboren (1775, Steventon, England)",
+ "title": "Jane Austen: Ihr Grabstein verschweigt ihre Bücher | Heute vor 251 Jahren",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ihr Grabstein verschweigt, dass sie je ein Buch schrieb.",
+    [
+     "Wer hat heute die Welt verändert? Der 16. Dezember.",
+     "Wer hat heute die Welt verändert? Der sechzehnte Dezember."
+    ],
+    [
+     "Heute vor 251 Jahren wurde in einem Pfarrhaus in England",
+     "Heute vor zweihunderteinundfünfzig Jahren wurde in einem Pfarrhaus in England"
+    ],
+    [
+     "ein Mädchen geboren, das den Roman verändern sollte;",
+     "ein Mädchen geboren, das den Roman für immer verändern sollte;"
+    ],
+    "ihr Name war Jane Austen."
+   ],
+   "data": {
+    "hook": "Ihr Grab schweigt\nüber ihre Bücher",
+    "sub": "1775  ──  2026",
+    "sub_at": 2,
+    "name": "Austen",
+    "name_years": "Jane Austen · 1775 – 1817",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.33,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Die Tochter des Pfarrers",
+   "lines": [
+    [
+     "Jane war das 7. von 8 Kindern des Pfarrers George Austen,",
+     "Jane war das siebte von acht Kindern des Pfarrers George Austen,"
+    ],
+    "sie lernte meist zu Hause, in der Bibliothek ihres Vaters;",
+    "ihre engste Freundin war ihre ältere Schwester Cassandra;",
+    "als Jugendliche schrieb Jane wilde, komische Geschichten",
+    "und las sie der lachenden Familie laut vor."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1775",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Steventon, Hampshire",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Die Bibliothek des Vaters"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Ungelesen zurück",
+   "lines": [
+    "Mit etwa einundzwanzig schrieb sie den Roman First Impressions;",
+    [
+     "1797 bot ihr Vater ihn einem Londoner Verleger an,",
+     "siebzehnhundertsiebenundneunzig bot ihr Vater ihn einem Londoner Verleger an,"
+    ],
+    "doch er kam postwendend abgelehnt zurück,",
+    "offenbar ungelesen;",
+    "Jahre später schrieb sie ihn um, zu Stolz und Vorurteil."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "First Impressions",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "Ihr erster Roman",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Ungelesen zurück, 1797"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Eine Wahl in Bath",
+   "lines": [
+    "Dann zog die Familie nach Bath;",
+    [
+     "1802, mit 27, nahm sie den Antrag eines reichen Mannes an,",
+     "achtzehnhundertzwei, mit siebenundzwanzig, nahm sie den Antrag eines reichen Mannes an,"
+    ],
+    "doch schon am nächsten Morgen zog sie ihr Ja zurück;",
+    "sie wählte ihren eigenen Weg statt einer sicheren Ehe."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Bath um 1800"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1802",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Erst Ja, dann Nein",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Die knarrende Tür",
+   "lines": [
+    [
+     "1809 schenkte ihr Bruder Edward ihr ein Cottage in Chawton,",
+     "achtzehnhundertneun schenkte ihr Bruder Edward ihr ein Cottage in Chawton,"
+    ],
+    "dort schrieb sie im Wohnzimmer auf kleinen Blättern,",
+    "eine knarrende Tür warnte sie, wenn jemand kam,",
+    "und niemand durfte sie reparieren;",
+    [
+     "1811: Verstand und Gefühl, nur: Von einer Dame,",
+     "achtzehnhundertelf erschien Verstand und Gefühl, nur gezeichnet: Von einer Dame,"
+    ],
+    [
+     "1813 dann Stolz und Vorurteil, ihr eigenes geliebtes Kind.",
+     "achtzehnhundertdreizehn dann Stolz und Vorurteil, ihr eigenes geliebtes Kind."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Das Cottage in Chawton"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 5,
+      "items": [
+       {
+        "text": "Von einer Dame",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Verstand und Gefühl, 1811",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1813",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Stolz und Vorurteil",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Eine Autorin ohne Namen",
+   "lines": [
+    [
+     "Mansfield Park, Emma… sogar der Prinzregent las sie,",
+     "Es folgten Mansfield Park und Emma, sogar der Prinzregent las sie,"
+    ],
+    "doch keines ihrer Bücher trug ihren Namen;",
+    [
+     "sie erkrankte und starb 1817 in Winchester, mit 41,",
+     "sie erkrankte und starb achtzehnhundertsiebzehn in Winchester, mit einundvierzig;"
+    ],
+    "ihr Grabstein lobte ihr gütiges Herz und ihren Verstand,",
+    "doch über ihre Romane sagte er nichts;",
+    "erst dann verriet ihr Bruder Henry der Welt, wer sie war."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Anonym",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Jeder Roman ohne Namen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Die Kathedrale von Winchester"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Zwei Jahrhunderte gelesen",
+   "lines": [
+    [
+     "2017, zweihundert Jahre nach ihrem Tod,",
+     "Zweitausendsiebzehn, zweihundert Jahre nach ihrem Tod,"
+    ],
+    "kam ihr Gesicht auf die britische Zehn-Pfund-Note;",
+    "noch heute legen Leser Briefe an ihr Grab,",
+    "ihr witziger Blick auf den Alltag prägte den modernen Roman;",
+    "würdest du weiterschreiben, wenn niemand deinen Namen kennt?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "£10",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Bank of England, 2017",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "200 Jahre",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Weltweit noch gelesen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Würdest du weiterschreiben,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "wenn niemand deinen Namen kennt?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 16. Dezember erinnern wir an Jane Austen.",
+     "und am sechzehnten Dezember erinnern wir an Jane Austen."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Austen",
+    "years": "1775 – 1817"
+   }
+  }
+ ]
+}

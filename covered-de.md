@@ -57,3 +57,4 @@
 | 2026-12-13 | Heinrich Heine | Geburtstag (1797, Düsseldorf, Deutschland) |
 | 2026-12-14 | Roald Amundsen | als Erster am Südpol (1911, Antarktis) |
 | 2026-12-15 | Ludwik Lejzer Zamenhof | Geburtstag (1859, Białystok) |
+| 2026-12-16 | Jane Austen | geboren (1775, Steventon, England) |

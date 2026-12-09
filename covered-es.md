@@ -57,3 +57,4 @@
 | 2026-12-13 | Heinrich Heine | nacimiento (1797, Düsseldorf, Alemania) |
 | 2026-12-14 | Roald Amundsen | primero en llegar al Polo Sur (1911, Antártida) |
 | 2026-12-15 | Ludwik Lejzer Zamenhof | nacimiento (1859, Białystok, entonces Imperio ruso) |
+| 2026-12-16 | Jane Austen | nacimiento (1775, Steventon, Inglaterra) |

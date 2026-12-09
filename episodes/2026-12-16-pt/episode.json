@@ -1,0 +1,395 @@
+{
+ "date": "2026-12-16",
+ "mmdd": "12.16",
+ "lang": "pt",
+ "person": "Jane Austen",
+ "event": "nascimento (1775, Steventon, Inglaterra)",
+ "title": "Jane Austen: sua lápide não cita seus livros | Há 251 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "A lápide dela não diz que ela escreveu um único livro.",
+    [
+     "Quem mudou o mundo hoje? 16 de dezembro.",
+     "Quem mudou o mundo hoje? Dezesseis de dezembro."
+    ],
+    [
+     "Há 251 anos, numa casa paroquial inglesa,",
+     "Há duzentos e cinquenta e um anos, numa casa paroquial inglesa,"
+    ],
+    "nasceu uma menina que mudaria o romance para sempre:",
+    "o nome dela era Jane Austen."
+   ],
+   "data": {
+    "hook": "Sua lápide não cita\nseus livros",
+    "sub": "1775  ──  2026",
+    "sub_at": 2,
+    "name": "Austen",
+    "name_years": "Jane Austen · 1775 – 1817",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.33,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  A filha do reverendo",
+   "lines": [
+    [
+     "Jane, sétima de oito filhos do reverendo George Austen,",
+     "Jane, sétima de oito filhos do reverendo George Austen,"
+    ],
+    "estudou quase só em casa, na grande biblioteca do pai;",
+    "sua melhor amiga era a irmã mais velha, Cassandra;",
+    "na adolescência, escrevia histórias cômicas e malucas",
+    "e as lia em voz alta para a família rir."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1775",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Steventon, Hampshire",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A biblioteca do pai, Steventon"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Devolvido sem ler",
+   "lines": [
+    [
+     "Aos 21 anos, terminou o romance Primeiras Impressões;",
+     "Por volta dos vinte e um anos, terminou Primeiras Impressões;"
+    ],
+    [
+     "em 1797, o pai o ofereceu a um editor de Londres,",
+     "em mil setecentos e noventa e sete, o pai o ofereceu a um editor de Londres,"
+    ],
+    "e ele voltou pelo correio seguinte, recusado,",
+    "ao que parece, sem ter sido lido;",
+    "anos depois, ela o reescreveu como Orgulho e Preconceito."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Primeiras Impressões",
+        "style": "huge",
+        "size": 66,
+        "color": "red"
+       },
+       {
+        "text": "Seu primeiro romance completo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Devolvido sem ler, 1797"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Uma escolha em Bath",
+   "lines": [
+    "Depois, a família se mudou para a movimentada cidade de Bath;",
+    [
+     "em 1802, aos 27 anos, aceitou o pedido de um homem rico,",
+     "em mil oitocentos e dois, aos vinte e sete anos, aceitou o pedido de um homem rico,"
+    ],
+    "mas, já na manhã seguinte, voltou atrás;",
+    "ela escolheu o próprio caminho em vez de um casamento seguro."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Bath no início do século 19"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1802",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Sim, depois não",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  A porta que rangia",
+   "lines": [
+    [
+     "Em 1809, o irmão Edward lhe deu um chalé em Chawton,",
+     "Em mil oitocentos e nove, o irmão Edward lhe deu um chalé em Chawton,"
+    ],
+    [
+     "ela escrevia na sala, em folhas pequenas de papel,",
+     "onde escrevia na sala, em pequenas folhas de papel,"
+    ],
+    "e uma porta que rangia avisava quando alguém chegava,",
+    "e ela não deixava ninguém consertá-la;",
+    [
+     "em 1811, Razão e Sensibilidade, assinado: Por uma Dama,",
+     "em mil oitocentos e onze saiu Razão e Sensibilidade, assinado: Por uma Dama,"
+    ],
+    [
+     "e em 1813, Orgulho e Preconceito, seu querido filho.",
+     "e em mil oitocentos e treze, Orgulho e Preconceito, seu querido filho."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "O chalé de Chawton"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 5,
+      "items": [
+       {
+        "text": "Por uma Dama",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Razão e Sensibilidade, 1811",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1813",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Orgulho e Preconceito",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Uma escritora sem nome",
+   "lines": [
+    [
+     "Mansfield Park, Emma… até o Príncipe Regente a lia,",
+     "Vieram Mansfield Park e Emma, e até o Príncipe Regente a lia,"
+    ],
+    "mas nenhum de seus livros levava o nome dela;",
+    [
+     "adoeceu e morreu em Winchester, em 1817, aos 41 anos;",
+     "adoeceu e morreu em Winchester, em mil oitocentos e dezessete, aos quarenta e um anos;"
+    ],
+    "sua lápide elogiava seu coração e sua inteligência,",
+    "mas não dizia nada sobre os seus romances;",
+    "só então o irmão Henry revelou quem ela era."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Anônima",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Todo romance, sem nome",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Catedral de Winchester"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Lida há dois séculos",
+   "lines": [
+    [
+     "Em 2017, duzentos anos depois de sua morte,",
+     "Em dois mil e dezessete, duzentos anos depois de sua morte,"
+    ],
+    "seu rosto apareceu na nota britânica de dez libras;",
+    "leitores ainda deixam cartas em seu túmulo,",
+    [
+     "seu olhar divertido sobre o dia a dia moldou o romance moderno;",
+     "e seu olhar divertido sobre o dia a dia moldou o romance moderno;"
+    ],
+    "você continuaria escrevendo se ninguém soubesse o seu nome?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "£10",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Banco da Inglaterra, 2017",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "200 anos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Ainda lida no mundo todo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Você continuaria escrevendo",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "se ninguém soubesse o seu nome?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 16 de dezembro, lembramos de Jane Austen.",
+     "e neste dezesseis de dezembro, lembramos de Jane Austen."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Austen",
+    "years": "1775 – 1817"
+   }
+  }
+ ]
+}

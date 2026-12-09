@@ -1,0 +1,469 @@
+{
+ "date": "2026-12-19",
+ "mmdd": "12.19",
+ "lang": "de",
+ "person": "Édith Piaf",
+ "event": "Geburtstag (1915, Paris, Frankreich)",
+ "title": "Édith Piaf: Vom Straßenkind zur Stimme Frankreichs | Heute vor 111 Jahren",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    [
+     "Ein Straßenkind, keine eins fünfzig groß, wurde zur Stimme Frankreichs.",
+     "Ein Straßenkind, keine eins fünfzig groß, wurde zur Stimme Frankreichs."
+    ],
+    [
+     "Wer hat heute die Welt verändert? Der 19. Dezember.",
+     "Wer hat heute die Welt verändert? Der neunzehnte Dezember."
+    ],
+    [
+     "Heute vor 111 Jahren kam in Paris ein Mädchen zur Welt:",
+     "Heute vor hundertelf Jahren kam in Paris ein Mädchen zur Welt:"
+    ],
+    [
+     "Édith Piaf, der kleine Spatz.",
+     "Edith Piaf, der kleine Spatz."
+    ]
+   ],
+   "data": {
+    "hook": "Keine 1,50 m groß –\ndie Stimme Frankreichs",
+    "sub": "1915  ──  2026",
+    "sub_at": 2,
+    "name": "Piaf",
+    "name_years": "Édith Piaf · 1915 – 1963",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.33,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Eine Kindheit im Dunkeln",
+   "lines": [
+    [
+     "Legende: Geburt auf dem Gehweg; real: im Krankenhaus;",
+     "Die Legende sagt, sie kam auf dem Gehweg zur Welt; in Wahrheit im Krankenhaus;"
+    ],
+    [
+     "ihre Mutter, eine Café-Sängerin, verließ sie bald,",
+     "ihre Mutter, eine Barsängerin, verließ sie bald,"
+    ],
+    "und ihr Vater war Straßenakrobat;",
+    "dann lebte sie bei der Großmutter in der Normandie;",
+    "als kleines Kind war sie jahrelang blind;",
+    [
+     "nach einem Gebet in Lisieux, sagte sie, sah sie wieder;",
+     "nach einem Gebet in Lisieux, sagte sie, konnte sie wieder sehen;"
+    ],
+    "dann sang sie mit dem Vater auf der Straße für Münzen."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Eine Legende",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Geboren im Krankenhaus",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Ein Gebet in Lisieux"
+       }
+      ],
+      "until": 6
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "Münzen",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Gesang auf der Straße",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Der Spatz an der Ecke",
+   "lines": [
+    [
+     "Im Oktober 1935 sang sie an einer Ecke nahe dem Triumphbogen,",
+     "Im Oktober neunzehnhundertfünfunddreißig sang sie an einer Ecke nahe dem Triumphbogen,"
+    ],
+    "als ein Clubbesitzer sie hörte und sofort engagierte;",
+    [
+     "so klein, wie sie war, nannte er sie La Môme Piaf: kleiner Spatz;",
+     "so klein, wie sie war, nannte er sie La Mome Piaf, kleiner Spatz;"
+    ],
+    "ein Liedermacher schulte sie und gab ihr einen neuen Namen;",
+    [
+     "1937, im Pariser Varieté ABC, wurde Édith Piaf ein Star.",
+     "neunzehnhundertsiebenunddreißig, im Pariser Varieté A B C, wurde Edith Piaf ein Star."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Eine Pariser Straßenecke, 1935"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Piaf",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Pariser Slang für Spatz",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1937",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Ein Star im ABC",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Lieder für die Gefangenen",
+   "lines": [
+    [
+     "Im Krieg sang sie für französische Gefangene in Deutschland;",
+     "Im Zweiten Weltkrieg sang sie für französische Gefangene in Deutschland;"
+    ],
+    [
+     "Fotos mit ihnen brachte sie nach Paris;",
+     "sie ließ sich mit ihnen fotografieren und brachte die Bilder nach Paris;"
+    ],
+    "aus ihren Gesichtern wurden falsche Ausweise gemacht,",
+    "die zurück in die Lager kamen und Männern zur Flucht verhalfen."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Gesang für Kriegsgefangene"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Falsche Papiere",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Versteckt in Gruppenfotos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  La Vie en rose",
+   "lines": [
+    [
+     "1945 schrieb sie den Text von La Vie en rose selbst,",
+     "Neunzehnhundertfünfundvierzig schrieb sie den Text von La Vie en rose selbst,"
+    ],
+    "und das Lied ging um die Welt;",
+    "ihre große Liebe war der Boxweltmeister Marcel Cerdan;",
+    [
+     "im Oktober 1949 flog er zu ihr nach New York,",
+     "im Oktober neunzehnhundertneunundvierzig flog er zu ihr nach New York,"
+    ],
+    "doch sein Flugzeug stürzte auf den Azoren ab;",
+    [
+     "ihre Trauer legte sie in Hymne à l'amour.",
+     "ihre Trauer legte sie in ihre Hymne an die Liebe."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "La Vie en rose, 1945"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1949",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Marcel Cerdan stirbt",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Hymne à l'amour",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "Eine Hymne an die Liebe",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Nichts bereuen",
+   "lines": [
+    [
+     "1960 stand das Pariser Olympia kurz vor der Pleite;",
+     "Neunzehnhundertsechzig stand das Pariser Olympia kurz vor der Pleite;"
+    ],
+    "geschwächt sagte Piaf zu, dort zu singen;",
+    [
+     "am 29. Dezember sang sie Non, je ne regrette rien,",
+     "am neunundzwanzigsten Dezember sang sie Non, je ne regrette rien,"
+    ],
+    [
+     "nichts bereuen; das Publikum holte sie 22-mal zurück,",
+     "nichts bereuen; das Publikum holte sie zweiundzwanzigmal zurück,"
+    ],
+    "und das Haus war gerettet;",
+    [
+     "im Oktober 1963 starb sie mit nur 47.",
+     "im Oktober neunzehnhundertdreiundsechzig starb sie mit nur siebenundvierzig."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Das Olympia, Paris, 1960"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "29.12.1960",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Non, je ne regrette rien",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "22",
+        "style": "huge",
+        "size": 160,
+        "color": "red"
+       },
+       {
+        "text": "Zugaben",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1915 – 1963",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Gestorben mit 47",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Die Stimme Frankreichs",
+   "lines": [
+    [
+     "Bei der Beerdigung füllten Massen die Straßen von Paris;",
+     "Bei ihrer Beerdigung füllten Menschenmassen die Straßen von Paris;"
+    ],
+    [
+     "ein Straßenkind wurde zur Stimme Frankreichs;",
+     "ein Straßenkind, das für Münzen sang, war zur Stimme Frankreichs geworden;"
+    ],
+    [
+     "Wenn du auf dein Leben zurückblickst: Bereust du nichts?",
+     "wenn du auf dein Leben zurückblickst, bereust du nichts?"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Adieu, Piaf",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Paris, Oktober 1963",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Wenn du auf dein Leben zurückblickst:",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "Bereust du nichts?",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 19. Dezember erinnern wir an Édith Piaf.",
+     "und am neunzehnten Dezember erinnern wir an Edith Piaf."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Piaf",
+    "years": "1915 – 1963"
+   }
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "date": "2026-12-14",
+ "mmdd": "12.14",
+ "lang": "en",
+ "person": "Roald Amundsen",
+ "event": "first to reach the South Pole (1911, Antarctica)",
+ "title": "Amundsen: First to the South Pole, with 52 Dogs | 115 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "He won the South Pole race with fifty-two dogs.",
+    [
+     "Who changed the world today? December 14.",
+     "Who changed the world today? December fourteenth."
+    ],
+    [
+     "115 years ago today, five Norwegians on skis",
+     "One hundred fifteen years ago today, five Norwegians on skis"
+    ],
+    "became the first people ever to stand at the South Pole;",
+    "their leader was the explorer Roald Amundsen."
+   ],
+   "data": {
+    "hook": "He won the South Pole\nwith 52 dogs",
+    "sub": "1911  ──  2026",
+    "sub_at": 2,
+    "name": "Amundsen",
+    "name_years": "Roald Amundsen · 1872 – 1928",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.33,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  The boy who quit medicine",
+   "lines": [
+    [
+     "Born in 1872 near Oslo, he studied medicine for his mother,",
+     "Born in eighteen seventy-two near Oslo, he studied medicine for his mother,"
+    ],
+    "but he dreamed of the ice, and went to sea;",
+    [
+     "in 1897, he joined the Belgian ship Belgica,",
+     "in eighteen ninety-seven, he joined the Belgian ship Belgica,"
+    ],
+    "which was trapped in the Antarctic pack ice,",
+    "and its crew became the first ever to winter in Antarctica."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1872",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Born near Oslo, Norway",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "The Belgica, trapped in the ice"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  Lessons from the Inuit",
+   "lines": [
+    [
+     "In 1903, his small ship Gjøa sailed into the Arctic,",
+     "In nineteen oh-three, his small ship Yoa sailed into the Arctic,"
+    ],
+    "and became the first to sail through the Northwest Passage;",
+    "there he lived near the Netsilik Inuit,",
+    "and learned their fur clothing and their dog sledges."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1903–1906",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "The Northwest Passage",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Learning dog-driving from the Inuit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  The secret turn",
+   "lines": [
+    "He had planned to reach the North Pole first,",
+    [
+     "but in 1909, Cook and Peary both claimed it,",
+     "but in nineteen oh-nine, Cook and Peary both claimed it,"
+    ],
+    "so he secretly turned south;",
+    "only at Madeira did his crew learn the new goal: the South Pole,",
+    "and he sent his rival, Robert Falcon Scott, a message:",
+    "Beg leave to inform you, Fram proceeding Antarctic."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1909",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Cook and Peary claim the North",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Madeira: a new goal, the South Pole"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "To Scott",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "“Fram proceeding Antarctic”",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Fifty-two dogs",
+   "lines": [
+    [
+     "In October 1911, five men set out on skis,",
+     "In October nineteen eleven, five men set out on skis,"
+    ],
+    "with four sledges and fifty-two dogs;",
+    "they climbed a huge glacier onto the polar plateau,",
+    "and the weaker dogs were sacrificed to feed the others;",
+    [
+     "on December 14, at about three in the afternoon,",
+     "on December fourteenth, at about three in the afternoon,"
+    ],
+    "they reached the South Pole and raised the Norwegian flag."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "5 men · 52 dogs",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "Four sledges, on skis",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Dog sledges climbing the glacier"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Dec 14, 1911",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "The South Pole",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  A letter for his rival",
+   "lines": [
+    "They left a tent at the Pole, with a letter for the King of Norway,",
+    "and a note asking Scott to deliver it;",
+    "about a month later, Scott arrived and found the tent,",
+    "but he and his four companions died on the way back;",
+    [
+     "Amundsen's men came back after 99 days, losing no one.",
+     "Amundsen's men returned after ninety-nine days, without losing a man."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "A letter",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "For the King, through Scott",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Scott's team finds the tent"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "99 days",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "No man lost",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Both ends of the Earth",
+   "lines": [
+    [
+     "In 1926, he flew over the North Pole in the airship Norge;",
+     "In nineteen twenty-six, he flew over the North Pole in the airship Norge;"
+    ],
+    [
+     "in 1928, he flew out to rescue his former partner Umberto Nobile,",
+     "in nineteen twenty-eight, he flew out to rescue his former partner Umberto Nobile,"
+    ],
+    "and his flying boat was lost over the Barents Sea;",
+    [
+     "he won by preparing, and learning from those who knew ice;",
+     "he won by preparing, and by learning from people who knew the ice;"
+    ],
+    "before a race, would you warn your rival?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "1926: over the North Pole by airship"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "1928",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Lost on a rescue flight",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "Prepare",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Learn from those who know",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "Before a race,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "would you warn your rival?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 14, we remember Roald Amundsen.",
+     "and on December fourteenth, we remember Roald Amundsen."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Amundsen",
+    "years": "1872 – 1928"
+   }
+  }
+ ]
+}

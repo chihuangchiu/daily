@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-18",
+ "mmdd": "12.18",
+ "lang": "en",
+ "person": "Paul Klee",
+ "event": "born (1879, Münchenbuchsee near Bern, Switzerland)",
+ "title": "Paul Klee: Gravely Ill, He Made 1,200 Works in a Year | 147 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    [
+     "Gravely ill, he made over 1,200 works in one year.",
+     "Gravely ill, he made over twelve hundred works in one year."
+    ],
+    [
+     "Who changed the world today? December 18.",
+     "Who changed the world today? December eighteenth."
+    ],
+    [
+     "147 years ago today, near Bern in Switzerland,",
+     "One hundred forty-seven years ago today, near Bern in Switzerland,"
+    ],
+    "a boy was born who would turn color and line into a language;",
+    [
+     "his name was Paul Klee.",
+     "his name was Paul Klay."
+    ]
+   ],
+   "data": {
+    "hook": "Gravely ill, he made\n1,200 works in a year",
+    "sub": "1879  ──  2026",
+    "sub_at": 2,
+    "name": "Klee",
+    "name_years": "Paul Klee · 1879 – 1940",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.35,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  Violin or brush",
+   "lines": [
+    "He grew up in Bern, in a house full of music;",
+    "Paul was a gifted violinist, torn between music and painting;",
+    [
+     "in 1898, he chose the brush and went to Munich to study art,",
+     "in eighteen ninety-eight, he chose the brush and went to Munich to study art,"
+    ],
+    [
+     "and in 1906, he married a pianist, Lily Stumpf.",
+     "and in nineteen oh-six, he married a pianist, Lily Stumpf."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1879",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Münchenbuchsee, near Bern",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A young violinist in Bern"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  The light of Tunisia",
+   "lines": [
+    [
+     "In April 1914, he travelled to Tunisia with two painter friends;",
+     "In April nineteen fourteen, he travelled to Tunisia with two painter friends;"
+    ],
+    [
+     "in old Kairouan, the North African light changed everything;",
+     "in the old city of Kairouan, the bright North African light changed everything;"
+    ],
+    [
+     "on April 16, he wrote in his diary,",
+     "on April sixteenth, he wrote in his diary,"
+    ],
+    "Color and I are one. I am a painter."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1914",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Tunisia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Outside Kairouan's gate, 1914"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  The Bauhaus teacher",
+   "lines": [
+    [
+     "In 1920, Walter Gropius invited him to the Bauhaus,",
+     "In nineteen twenty, the architect Walter Gropius invited him to the Bauhaus,"
+    ],
+    "the bold new German school of art and design;",
+    [
+     "for ten years, Klee taught there, first in Weimar, then in Dessau;",
+     "for ten years, Klay taught there, first in Weimar, then in Dessau;"
+    ],
+    [
+     "in a 1925 book, he described a line going for a walk,",
+     "in a teaching book from nineteen twenty-five, he described a line going for a walk,"
+    ],
+    "moving freely, without a goal."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Bauhaus",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "1921 – 1931",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "A Bauhaus classroom"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Driven out",
+   "lines": [
+    [
+     "In 1931, he became a professor at the art academy in Düsseldorf,",
+     "In nineteen thirty-one, he became a professor at the art academy in Düsseldorf,"
+    ],
+    [
+     "but in 1933, the Nazis took power and dismissed him;",
+     "but in nineteen thirty-three, the Nazis took power and dismissed him;"
+    ],
+    "just before Christmas that year, he and Lily left Germany for Bern;",
+    [
+     "in 1937, the Nazis branded his art degenerate,",
+     "in nineteen thirty-seven, the Nazis branded his art degenerate,"
+    ],
+    "and took more than a hundred of his works from German museums."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1933",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Dismissed by the Nazis",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Emptied museum walls, 1937"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  The last great year",
+   "lines": [
+    [
+     "In 1935, he fell ill with a rare, incurable disease;",
+     "In nineteen thirty-five, he fell ill with scleroderma, a rare disease with no cure;"
+    ],
+    "his body grew weaker, but he kept on working;",
+    [
+     "in 1939 alone, he made more than 1,200 works;",
+     "in nineteen thirty-nine alone, he made more than twelve hundred works;"
+    ],
+    [
+     "he died on June 29, 1940, at the age of sixty,",
+     "he died on June twenty-ninth, nineteen forty, at the age of sixty,"
+    ],
+    "still a German citizen in the city he called home;",
+    "Bern was due to decide on making him Swiss just a week later."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "His studio in Bern, 1939"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1,200+",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Works in 1939",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1940",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Never made Swiss",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  A language of color",
+   "lines": [
+    [
+     "Klee left behind nearly ten thousand works;",
+     "Klay left behind nearly ten thousand works;"
+    ],
+    [
+     "in 2005, Bern opened the Zentrum Paul Klee,",
+     "in two thousand five, Bern opened the Zentrum Paul Klay,"
+    ],
+    "a museum with about four thousand of his works;",
+    "and his Bauhaus lessons are still taught to art and design students;",
+    "what makes you feel: this is who I am?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "~10,000",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Works in his lifetime",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Zentrum Paul Klee",
+        "style": "huge",
+        "size": 70,
+        "color": "red"
+       },
+       {
+        "text": "Bern, 2005",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "What makes you feel:",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "this is who I am?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 18, we remember Paul Klee.",
+     "and on December eighteenth, we remember Paul Klay."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Klee",
+    "years": "1879 – 1940"
+   }
+  }
+ ]
+}

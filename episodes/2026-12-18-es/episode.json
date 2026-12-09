@@ -1,0 +1,420 @@
+{
+ "date": "2026-12-18",
+ "mmdd": "12.18",
+ "lang": "es",
+ "person": "Paul Klee",
+ "event": "nacimiento (1879, Münchenbuchsee, cerca de Berna, Suiza)",
+ "title": "Paul Klee: gravemente enfermo, creó 1.200 obras en un año | Hace 147 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    [
+     "Gravemente enfermo, creó más de 1.200 obras en un solo año.",
+     "Gravemente enfermo, creó más de mil doscientas obras en un solo año."
+    ],
+    [
+     "¿Quién cambió el mundo hoy? 18 de diciembre.",
+     "¿Quién cambió el mundo hoy? Dieciocho de diciembre."
+    ],
+    [
+     "Hace 147 años, cerca de Berna, en Suiza,",
+     "Un día como hoy, hace ciento cuarenta y siete años, cerca de Berna, en Suiza,"
+    ],
+    "nació un niño que convertiría el color y la línea en un idioma;",
+    [
+     "se llamaba Paul Klee.",
+     "se llamaba Paul Klee."
+    ]
+   ],
+   "data": {
+    "hook": "Muy enfermo, creó\n1.200 obras en un año",
+    "sub": "1879  ──  2026",
+    "sub_at": 2,
+    "name": "Klee",
+    "name_years": "Paul Klee · 1879 – 1940",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.35,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  ¿Violín o pincel?",
+   "lines": [
+    "Creció en Berna, en una casa llena de música;",
+    [
+     "Paul era violinista, dudaba entre música y pintura;",
+     "Paul era un violinista talentoso, dividido entre la música y la pintura;"
+    ],
+    [
+     "en 1898 eligió el pincel y se fue a Múnich a estudiar arte,",
+     "en mil ochocientos noventa y ocho eligió el pincel y se fue a Múnich a estudiar arte,"
+    ],
+    [
+     "y en 1906 se casó con una pianista, Lily Stumpf.",
+     "y en mil novecientos seis se casó con una pianista, Lily Stumpf."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1879",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Münchenbuchsee, cerca de Berna",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Un joven violinista en Berna"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  La luz de Túnez",
+   "lines": [
+    [
+     "En abril de 1914 viajó a Túnez con dos amigos pintores;",
+     "En abril de mil novecientos catorce viajó a Túnez con dos amigos pintores;"
+    ],
+    [
+     "en la vieja Kairuán, la luz del norte de África lo cambió todo;",
+     "en la vieja ciudad de Kairuán, la luz del norte de África lo cambió todo;"
+    ],
+    [
+     "el 16 de abril escribió en su diario:",
+     "el dieciséis de abril escribió en su diario:"
+    ],
+    "El color y yo somos uno. Soy pintor."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1914",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Túnez",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Ante la puerta de Kairuán, 1914"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Maestro de la Bauhaus",
+   "lines": [
+    [
+     "En 1920, Walter Gropius lo invitó a la Bauhaus,",
+     "En mil novecientos veinte, Walter Gropius lo invitó a la Bauhaus,"
+    ],
+    "la audaz nueva escuela alemana de arte y diseño;",
+    [
+     "diez años enseñó allí, en Weimar y luego en Dessau;",
+     "durante diez años, Klee enseñó allí, primero en Weimar y luego en Dessau;"
+    ],
+    [
+     "en un libro de 1925 describió una línea que sale de paseo,",
+     "en un libro de mil novecientos veinticinco describió una línea que sale de paseo,"
+    ],
+    "que se mueve libremente, sin ninguna meta."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Bauhaus",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "1921 – 1931",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Un aula de la Bauhaus"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Expulsado",
+   "lines": [
+    [
+     "En 1931 fue profesor en la academia de arte de Düsseldorf,",
+     "En mil novecientos treinta y uno fue profesor en la academia de arte de Düsseldorf,"
+    ],
+    [
+     "pero en 1933 los nazis llegaron al poder y lo despidieron;",
+     "pero en mil novecientos treinta y tres los nazis llegaron al poder y lo despidieron;"
+    ],
+    [
+     "antes de Navidad, él y Lily se fueron a Berna;",
+     "justo antes de Navidad de ese año, él y Lily dejaron Alemania por Berna;"
+    ],
+    [
+     "en 1937, los nazis tacharon su arte de degenerado,",
+     "en mil novecientos treinta y siete, los nazis tacharon su arte de degenerado,"
+    ],
+    "y retiraron más de cien de sus obras de los museos alemanes."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1933",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Despedido por los nazis",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Muros vaciados, 1937"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  El último gran año",
+   "lines": [
+    [
+     "En 1935 enfermó de un mal raro e incurable;",
+     "En mil novecientos treinta y cinco enfermó de esclerodermia, una enfermedad rara y sin cura;"
+    ],
+    "su cuerpo se debilitaba, pero él siguió trabajando;",
+    [
+     "solo en 1939 creó más de 1.200 obras;",
+     "solo en mil novecientos treinta y nueve creó más de mil doscientas obras;"
+    ],
+    [
+     "murió el 29 de junio de 1940, a los sesenta años,",
+     "murió el veintinueve de junio de mil novecientos cuarenta, a los sesenta años,"
+    ],
+    "aún ciudadano alemán en la ciudad que llamaba su hogar;",
+    "Berna iba a decidir si lo hacía suizo apenas una semana después."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Su estudio en Berna, 1939"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "+1.200",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Obras en 1939",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1940",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Nunca fue suizo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Un idioma de color",
+   "lines": [
+    [
+     "Klee dejó casi diez mil obras;",
+     "Klee dejó casi diez mil obras;"
+    ],
+    [
+     "en 2005, Berna inauguró el Zentrum Paul Klee,",
+     "en dos mil cinco, Berna inauguró el Centro Paul Klee,"
+    ],
+    "un museo con unas cuatro mil de sus obras;",
+    [
+     "y sus clases de la Bauhaus aún se enseñan hoy;",
+     "y sus lecciones de la Bauhaus aún se enseñan a estudiantes de arte y diseño;"
+    ],
+    "¿qué te hace sentir: este soy yo?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "~10.000",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Obras en toda su vida",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Zentrum Paul Klee",
+        "style": "huge",
+        "size": 70,
+        "color": "red"
+       },
+       {
+        "text": "Berna, 2005",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "?",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "¿Qué te hace sentir:",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "este soy yo?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 18 de diciembre, recordamos a Paul Klee.",
+     "y este dieciocho de diciembre, recordamos a Paul Klee."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Klee",
+    "years": "1879 – 1940"
+   }
+  }
+ ]
+}

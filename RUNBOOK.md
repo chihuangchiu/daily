@@ -301,6 +301,16 @@ same time as the Japanese YouTube post (Tokyo 07:00; slots.py lists it as "ja YT
   `git sparse-checkout set --no-cone /README.md`, **`git read-tree HEAD`** (without it the commit deletes other projects' files —
   happened once for ~5 min, restored), `git ls-files -d | xargs -r git update-index --skip-worktree`, `git add --sparse -f <mp4>`.
   raw.githubusercontent may 404 for ~1 min after the push: the commit-SHA raw URL works at once.
+- **2026-12-09 weekly run, 12/14–12/20 at 165 s (Amundsen, 鍾理和 zh + Zamenhof world, Austen, Wright brothers, Klee, Piaf, Sagan;
+  42 videos, ALL Gemini).** Orchestration that worked: first 8 parallel asset forks (research → notes.md + opening/start/clip/img1–5;
+  all 8 MiniMax clips clean on the first try with aspect_ratio 9:16, NT$120), then video forks 4 at a time (~15–22 min per round),
+  each Gemini call single-file; "concurrency limit" waves of 4–15 min always cleared. Upload/commit serialised with
+  `mkdir /tmp/claude-0/media.lockdir` / `git.lockdir` locks; helper scripts /tmp/claude-0/s/post.py, media_upload.sh, media_remove.sh.
+  Measured (scene-joined chunks, short styles): zh 697–756 spoken chars → 160.1–168.7 s; en 2104–2230 → 161.6–169.6 s;
+  es 2205–2270 → 160.2–168.6 s; pt 2100–2219 → 161.6–169.9 s; ja 976–1077 (incl. punct.) → 160.6–168.8 s; de 2174–2240 → 162.8–170.9 s.
+  Accent respellings in spoken text ("Klé", "Klê") were read aloud as "con acento agudo" / "acento circunflexo": write names plainly.
+  The CJK/Latin fonts lack "ł": show "Bialystok" on screen. ja date 「十二月二十日」 was heard as 12月8日; 「十二月はつか」 fixed it.
+  Reusing an already-checked subscribe-line chunk from an earlier episode of the same language saved a call every time.
 - A subtitle-only fix (spoken text unchanged) can be patched in both episode.json and timeline.json without
   re-running narrate.py.
 

@@ -1,0 +1,389 @@
+{
+ "date": "2026-12-15",
+ "mmdd": "12.15",
+ "lang": "es",
+ "person": "L. L. Zamenhof",
+ "event": "nacimiento (1859, Białystok, entonces Imperio ruso)",
+ "title": "Zamenhof: el oculista que inventó el esperanto | Hace 167 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Inventó una lengua nueva para ayudar a acabar con el odio.",
+    [
+     "¿Quién cambió el mundo hoy? 15 de diciembre.",
+     "¿Quién cambió el mundo hoy? Quince de diciembre."
+    ],
+    [
+     "Un día como hoy, hace 167 años, en Bialystok, nació un niño",
+     "Un día como hoy, hace ciento sesenta y siete años, en la ciudad de Białystok, nació un niño"
+    ],
+    "que un día le daría al mundo entero una lengua propia;",
+    "se llamaba Ludwik Zamenhof."
+   ],
+   "data": {
+    "hook": "Inventó una lengua\ncontra el odio",
+    "sub": "1859  ──  2026",
+    "sub_at": 2,
+    "name": "Zamenhof",
+    "name_years": "L. L. Zamenhof · 1859 – 1917",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.31,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Una ciudad de cuatro lenguas",
+   "lines": [
+    [
+     "Bialystok era entonces parte del Imperio ruso,",
+     "Białystok era entonces parte del Imperio ruso,"
+    ],
+    "y en sus calles convivían judíos, polacos, rusos y alemanes;",
+    "y cada grupo hablaba su propia lengua,",
+    [
+     "y los vecinos que no se entendían desconfiaban entre sí;",
+     "y los vecinos que no podían entenderse desconfiaban unos de otros;"
+    ],
+    [
+     "el niño creyó que una lengua neutral podría unirlos.",
+     "el niño creía que una lengua común y neutral podría ayudarlos a encontrarse como personas."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1859",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Nació en Bialystok",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Bialystok: cuatro lenguas"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  La lengua secreta",
+   "lines": [
+    [
+     "Siendo escolar, empezó a crear una lengua totalmente nueva;",
+     "Siendo todavía un escolar, empezó a construir una lengua completamente nueva;"
+    ],
+    [
+     "en 1878 terminó una primera versión,",
+     "en mil ochocientos setenta y ocho terminó una primera versión,"
+    ],
+    "y la celebró con sus compañeros de escuela;",
+    "luego estudió medicina en Moscú y en Varsovia,",
+    "y se hizo médico oculista, pero jamás abandonó su lengua."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "1878: nace una lengua"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Oculista",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Moscú y Varsovia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  El doctor Esperanzado",
+   "lines": [
+    [
+     "En 1887 publicó en Varsovia un librito en ruso;",
+     "En mil ochocientos ochenta y siete publicó en Varsovia un librito en ruso;"
+    ],
+    [
+     "tenía solo 16 reglas gramaticales y un pequeño diccionario;",
+     "tenía solo dieciséis reglas gramaticales y un pequeño diccionario;"
+    ],
+    [
+     "lo pagó la familia de Klara Silbernik, su futura esposa;",
+     "la impresión la pagó la familia de Klara Silbernik, su futura esposa;"
+    ],
+    "lo firmó Doktoro Esperanto, es decir, Doctor Esperanzado,",
+    "y enseguida, la propia lengua pasó a llamarse esperanto;",
+    "no reclamó derechos sobre ella y la regaló al mundo entero."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1887",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Un librito, en Varsovia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "1887: el librito"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Esperanto",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "«Doctor Esperanzado»",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Personas con personas",
+   "lines": [
+    [
+     "Pronto le llegaron cartas de lectores de muchos países;",
+     "Muy pronto empezaron a llegarle cartas de lectores de muchos países;"
+    ],
+    [
+     "en 1905, el primer congreso mundial, en Boulogne-sur-Mer;",
+     "en mil novecientos cinco, el primer Congreso Mundial de Esperanto se inauguró en Boulogne-sur-Mer, Francia;"
+    ],
+    [
+     "688 personas de 20 países llenaron un teatro,",
+     "seiscientas ochenta y ocho personas de veinte países llenaron un gran teatro,"
+    ],
+    "y todas hablaban una misma lengua común;",
+    [
+     "Zamenhof: no como franceses o ingleses, sino como personas.",
+     "Zamenhof dijo que se reunían no como franceses o ingleses, sino como personas con personas."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1905",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "El primer congreso mundial",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Boulogne-sur-Mer, 1905"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "688",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Personas de 20 países",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  La esperanza que sobrevivió",
+   "lines": [
+    [
+     "Murió en Varsovia el 14 de abril de 1917, en plena guerra;",
+     "Murió en Varsovia el catorce de abril de mil novecientos diecisiete, en plena Primera Guerra Mundial;"
+    ],
+    "después, Hitler y Stalin persiguieron a los esperantistas,",
+    "y sus tres hijos fueron asesinados en el Holocausto;",
+    "pero su lengua sobrevivió, y la UNESCO la honró después;",
+    "fue nominado una y otra vez al Premio Nobel de la Paz,",
+    [
+     "y hoy quizá hasta dos millones de personas hablan esperanto;",
+     "y hoy, quizá hasta dos millones de personas en todo el mundo hablan esperanto;"
+    ],
+    "con una lengua común, ¿pelearíamos menos?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1917",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Murió en Varsovia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Perseguidos",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Por Hitler y por Stalin",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Aún se habla hoy"
+       }
+      ],
+      "until": 6
+     },
+     {
+      "at": 6,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Con una lengua común,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       },
+       {
+        "text": "¿pelearíamos menos?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 15 de diciembre, recordamos a Ludwik Zamenhof.",
+     "y este quince de diciembre, recordamos a Ludwik Zamenhof."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Zamenhof",
+    "years": "1859 – 1917"
+   }
+  }
+ ]
+}

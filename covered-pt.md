@@ -56,3 +56,4 @@
 | 2026-12-12 | Guglielmo Marconi | primeiro sinal sem fio transatlântico (1901, Signal Hill, Terra Nova) |
 | 2026-12-13 | Heinrich Heine | nascimento (1797, Düsseldorf, Alemanha) |
 | 2026-12-14 | Roald Amundsen | primeiro a chegar ao Polo Sul (1911, Antártida) |
+| 2026-12-15 | L. L. Zamenhof | nascimento (1859, Białystok, então Império Russo) |

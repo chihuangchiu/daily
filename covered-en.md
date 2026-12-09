@@ -61,3 +61,4 @@
 | 2026-12-17 | Wilbur and Orville Wright | first powered flight (1903, Kill Devil Hills, North Carolina) | yes |
 | 2026-12-18 | Paul Klee | born (1879, Münchenbuchsee near Bern, Switzerland) | yes |
 | 2026-12-19 | Édith Piaf | born (1915, Paris, France) | yes |
+| 2026-12-20 | Carl Sagan | died (1996, Seattle, Washington, USA) | yes |

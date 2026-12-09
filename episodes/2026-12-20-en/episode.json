@@ -1,0 +1,382 @@
+{
+ "date": "2026-12-20",
+ "mmdd": "12.20",
+ "lang": "en",
+ "person": "Carl Sagan",
+ "event": "died (1996, Seattle, Washington, USA)",
+ "title": "Carl Sagan: He Made Us Look Back at Earth | 30 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "He made humanity turn around and look back at Earth.",
+    [
+     "Who changed the world today? December 20.",
+     "Who changed the world today? December twentieth."
+    ],
+    [
+     "30 years ago today, in Seattle, an astronomer died at 62;",
+     "Thirty years ago today, in Seattle, an astronomer died at sixty-two;"
+    ],
+    "he had brought the whole universe into our living rooms;",
+    "his name was Carl Sagan."
+   ],
+   "data": {
+    "hook": "He made humanity\nlook back at Earth",
+    "sub": "1996  ──  2026",
+    "sub_at": 2,
+    "name": "Sagan",
+    "name_years": "Carl Sagan · 1934 – 1996",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.4,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  Stars are suns",
+   "lines": [
+    [
+     "He was born in Brooklyn, New York, in 1934;",
+     "He was born in Brooklyn, New York, in nineteen thirty-four;"
+    ],
+    "as a boy, he asked a librarian for a book about stars,",
+    "and she first handed him one about movie stars;",
+    "the right book told him something amazing:",
+    "every star is a sun, just very, very far away."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1934",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Brooklyn, New York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A Brooklyn library, 1940s"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  Life on Mars?",
+   "lines": [
+    "As a professor at Cornell University, he studied the planets;",
+    "he played a leading role in NASA's Mariner and Viking missions;",
+    [
+     "in 1976, two Viking landers touched down on Mars,",
+     "in nineteen seventy-six, two Viking landers touched down on Mars,"
+    ],
+    "and scooped up the red soil to search for signs of life."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "NASA",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Mariner · Viking",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Viking on Mars, 1976"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  A record for the stars",
+   "lines": [
+    [
+     "In 1977, NASA launched two Voyager probes;",
+     "In nineteen seventy-seven, NASA launched two Voyager probes toward the outer planets;"
+    ],
+    "Sagan chaired the committee that chose a message for each one:",
+    [
+     "a gold-plated record, with greetings in 55 languages,",
+     "a gold-plated record, with greetings in fifty-five languages,"
+    ],
+    "more than a hundred pictures, and about ninety minutes of music,",
+    "from Bach and Beethoven to Chuck Berry."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Voyager's Golden Record, 1977"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "55",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Languages of greeting",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Cosmos",
+   "lines": [
+    [
+     "In 1978, he won a Pulitzer Prize for a book on human intelligence;",
+     "In nineteen seventy-eight, he won a Pulitzer Prize for a book about human intelligence;"
+    ],
+    [
+     "in 1980, he co-wrote and hosted Cosmos, a 13-part TV series;",
+     "in nineteen eighty, he co-wrote and hosted Cosmos, a thirteen-part television series;"
+    ],
+    [
+     "500 million+ people in 60 countries watched it.",
+     "more than five hundred million people in sixty countries watched it."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Pulitzer",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "1978",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Filming Cosmos, 1980"
+       },
+       {
+        "text": "13 episodes, 1980",
+        "style": "mid"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  The pale blue dot",
+   "lines": [
+    [
+     "Voyager 1 flew on, toward the edge of the solar system;",
+     "Voyager One flew on, toward the edge of the solar system;"
+    ],
+    "Sagan urged NASA to turn its camera around, one last time;",
+    [
+     "on February 14, 1990, about six billion kilometres away,",
+     "on February fourteenth, nineteen ninety, about six billion kilometres away,"
+    ],
+    "it took a picture of home;",
+    "Earth was a pale blue dot, smaller than a single pixel;",
+    [
+     "Sagan wrote: Look again at that dot. That's home.",
+     "Sagan wrote: Look again at that dot. That's here. That's home. That's us."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Looking back at Earth, 1990"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "< 1 pixel",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Earth from 6 billion km",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Still flying",
+   "lines": [
+    [
+     "He kept writing to the end, despite a rare disease;",
+     "He kept writing to the end, while fighting a rare bone-marrow disease;"
+    ],
+    [
+     "he died of pneumonia on December 20, 1996;",
+     "he died of pneumonia on December twentieth, nineteen ninety-six;"
+    ],
+    [
+     "in 1997, NASA renamed a Mars lander in his honor;",
+     "in nineteen ninety-seven, NASA renamed its Mars Pathfinder lander the Carl Sagan Memorial Station;"
+    ],
+    "and his golden records are still flying, far beyond the planets.",
+    "If you could send one song to space, which would it be?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1996",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Seattle",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Mars, 1997",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Carl Sagan Memorial Station",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If you could send one song",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "to space, which would it be?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 20, we remember Carl Sagan.",
+     "and on December twentieth, we remember Carl Sagan."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Sagan",
+    "years": "1934 – 1996"
+   }
+  }
+ ]
+}

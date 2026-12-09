@@ -58,3 +58,4 @@
 | 2026-12-14 | Roald Amundsen | als Erster am Südpol (1911, Antarktis) |
 | 2026-12-15 | Ludwik Lejzer Zamenhof | Geburtstag (1859, Białystok) |
 | 2026-12-16 | Jane Austen | geboren (1775, Steventon, England) |
+| 2026-12-17 | Wilbur und Orville Wright | erster Motorflug (1903, Kill Devil Hills, North Carolina) |

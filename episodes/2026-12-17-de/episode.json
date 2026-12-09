@@ -1,0 +1,458 @@
+{
+ "date": "2026-12-17",
+ "mmdd": "12.17",
+ "lang": "de",
+ "person": "Wilbur und Orville Wright",
+ "event": "erster Motorflug (1903, Kill Devil Hills, North Carolina)",
+ "title": "Die Brüder Wright: 12 Sekunden, die uns das Fliegen lehrten | Heute vor 123 Jahren",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    [
+     "Zwölf Sekunden lehrten die Menschheit das Fliegen.",
+     "Zwölf Sekunden, die der Menschheit das Fliegen beibrachten."
+    ],
+    [
+     "Wer hat heute die Welt verändert? Der 17. Dezember.",
+     "Wer hat heute die Welt verändert? Der siebzehnte Dezember."
+    ],
+    [
+     "Heute vor 123 Jahren, auf windigen Dünen in North Carolina,",
+     "Heute vor hundertdreiundzwanzig Jahren, auf den windigen Dünen von North Carolina,"
+    ],
+    [
+     "gelang Wilbur und Orville Wright der erste Motorflug.",
+     "gelang Wilbur und Orville Wright der erste Motorflug."
+    ]
+   ],
+   "data": {
+    "hook": "12 Sekunden, die uns\ndas Fliegen lehrten",
+    "sub": "1903  ──  2026",
+    "sub_at": 2,
+    "name": "Wright",
+    "name_years": "Wilbur & Orville Wright · 1903",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.22,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Ein Spielzeug an der Decke",
+   "lines": [
+    [
+     "1878 brachte ihr Vater einen Gummiband-Hubschrauber mit,",
+     "Achtzehnhundertachtundsiebzig brachte ihr Vater einen Spielzeug-Hubschrauber mit Gummiband mit,"
+    ],
+    "und er flog bis an die Zimmerdecke;",
+    "später eröffneten die Jungen aus Dayton, Ohio, einen Fahrradladen,",
+    [
+     "dort lernten sie: Balance und Kontrolle halten oben;",
+     "und lernten dort, dass Balance und Kontrolle einen Fahrer oben halten;"
+    ],
+    [
+     "1896 starb Flugpionier Otto Lilienthal bei einem Absturz,",
+     "achtzehnhundertsechsundneunzig starb der deutsche Flugpionier Otto Lilienthal bei einem Absturz,"
+    ],
+    [
+     "und die Brüder wollten lernen, wie man ein Fluggerät steuert.",
+     "und die Brüder wollten lernen, wie man ein Fluggerät steuert."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1878",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Ein Gummiband-Spielzeug",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Ein Fahrradladen in Dayton"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1896",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Lilienthal stürzt ab",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Dem Wind hinterher",
+   "lines": [
+    [
+     "Von den Vögeln lernte Wilbur: Flügel verwinden;",
+     "Beim Beobachten von Vögeln kam Wilbur auf die Idee, die Flügel zu verwinden;"
+    ],
+    [
+     "für Wind und weichen Sand wählten sie Kitty Hawk;",
+     "wegen stetigem Wind und weichem Sand wählten sie Kitty Hawk, North Carolina;"
+    ],
+    [
+     "doch ihre Gleiter enttäuschten, und 1901 sagte Wilbur:",
+     "doch ihre Gleiter enttäuschten, und neunzehnhunderteins sagte Wilbur:"
+    ],
+    "in tausend Jahren werde der Mensch nicht fliegen."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Flügel verwinden",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Eine Idee der Vögel",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Gleiter über Kitty Hawk"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1.000 Jahre",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Wilbur, 1901",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Ein Windkanal in einer Kiste",
+   "lines": [
+    "Dann merkten sie, dass die alten Luftdruck-Tabellen falsch waren,",
+    [
+     "also bauten sie einen Windkanal: über 100 Flügelformen;",
+     "also bauten sie einen Windkanal und testeten über hundert Flügelformen;"
+    ],
+    [
+     "1902 machte ihr neuer Gleiter rund tausend Gleitflüge,",
+     "neunzehnhundertzwei machte ihr neuer Gleiter rund tausend Gleitflüge,"
+    ],
+    "und endlich konnten sie eine Maschine in der Luft steuern."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Falsche Daten",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Also maßen sie selbst",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Ihr selbstgebauter Windkanal"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "≈ 1.000",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Gleitflüge 1902",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Zwölf Sekunden",
+   "lines": [
+    [
+     "Kein Motor war leicht genug, also baute ihr Mechaniker einen: 12 PS;",
+     "Kein Motor war leicht genug, also baute ihr Mechaniker einen mit zwölf PS;"
+    ],
+    [
+     "am 14. Dezember gewann Wilbur den Münzwurf – Fehlstart;",
+     "am vierzehnten Dezember gewann Wilbur den Münzwurf, doch der Flyer kippte ab;"
+    ],
+    [
+     "drei Tage später, um 10:35 Uhr, bei kaltem, starkem Wind,",
+     "drei Tage später, um zehn Uhr fünfunddreißig, bei kaltem, starkem Wind,"
+    ],
+    [
+     "lag Orville auf dem Flügel, und der Flyer hob ab;",
+     "lag Orville flach auf dem Flügel, und der Flyer hob von der Schiene ab;"
+    ],
+    [
+     "12 Sekunden, rund 37 Meter, vor fünf Männern aus dem Ort.",
+     "er flog zwölf Sekunden, etwa siebenunddreißig Meter weit, vor fünf Männern aus dem Ort."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "12 PS",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Ein selbstgebauter Motor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "14. Dez.",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Münzwurf, dann Fehlstart",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Der erste Flug, 17.12.1903"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Zu Weihnachten daheim",
+   "lines": [
+    [
+     "Sie flogen viermal; der letzte Flug, mit Wilbur, dauerte 59 Sekunden;",
+     "Sie flogen an jenem Tag viermal; der letzte Flug, mit Wilbur, dauerte neunundfünfzig Sekunden;"
+    ],
+    "dann warf eine Böe den Flyer um, und er flog nie wieder;",
+    "ihr Telegramm an den Vater begann mit: Erfolg, vier Flüge."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "59 Sekunden",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Der vierte Flug",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Ein Telegramm von den Dünen"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Von den Dünen zum Mond",
+   "lines": [
+    [
+     "1969 nahm Neil Armstrong ein Stück des Flyers mit zum Mond;",
+     "Neunzehnhundertneunundsechzig nahm Neil Armstrong ein Stück des Flyers mit zum Mond;"
+    ],
+    "der originale Flyer hängt bis heute im Smithsonian;",
+    [
+     "jeder Flug heute begann mit diesen 12 Sekunden;",
+     "und jeder Flug, den wir heute machen, begann mit diesen zwölf Sekunden;"
+    ],
+    [
+     "Wenn alle niemals sagen, würdest du weitermachen?",
+     "wenn alle niemals sagen, würdest du weitermachen?"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1969",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Ein Stück Flyer auf dem Mond",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Wright-Denkmal heute"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Unsere Frage",
+        "style": "kicker"
+       },
+       {
+        "text": "Wenn alle niemals sagen,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "würdest du weitermachen?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 17. Dezember erinnern wir an die Brüder Wright.",
+     "und am siebzehnten Dezember erinnern wir an die Brüder Wright."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Wright",
+    "years": "Wilbur & Orville"
+   }
+  }
+ ]
+}

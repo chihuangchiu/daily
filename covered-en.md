@@ -56,4 +56,5 @@
 | 2026-12-12 | Guglielmo Marconi | first transatlantic wireless signal (1901, Signal Hill, Newfoundland) | yes |
 | 2026-12-13 | Heinrich Heine | born (1797, Düsseldorf, Germany) | yes |
 | 2026-12-14 | Roald Amundsen | first to reach the South Pole (1911, Antarctica) | yes |
+| 2026-12-15 | L. L. Zamenhof | born (1859, Białystok, then Russian Empire) — creator of Esperanto | no (zh: 鍾理和) |
 | 2026-12-16 | Jane Austen | born (1775, Steventon, Hampshire, England) | yes |

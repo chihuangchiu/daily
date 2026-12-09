@@ -1,0 +1,374 @@
+{
+ "date": "2026-12-15",
+ "mmdd": "12.15",
+ "lang": "en",
+ "person": "L. L. Zamenhof",
+ "event": "born (1859, Białystok, then Russian Empire)",
+ "title": "Zamenhof: The Eye Doctor Who Invented Esperanto | 167 Years Ago Today",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "He invented a new language to help end hatred.",
+    [
+     "Who changed the world today? December 15.",
+     "Who changed the world today? December fifteenth."
+    ],
+    [
+     "167 years ago today, in Bialystok, a boy was born",
+     "One hundred sixty-seven years ago today, in Białystok, a boy was born"
+    ],
+    "who would one day give the world a language of its own;",
+    "his name was Ludwik Zamenhof."
+   ],
+   "data": {
+    "hook": "He invented a language\nto help end hatred",
+    "sub": "1859  ──  2026",
+    "sub_at": 2,
+    "name": "Zamenhof",
+    "name_years": "L. L. Zamenhof · 1859 – 1917",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.31,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A town of four languages",
+   "lines": [
+    [
+     "Bialystok was then part of the Russian Empire,",
+     "Białystok was then part of the Russian Empire,"
+    ],
+    "and its streets were full of Jews, Poles, Russians and Germans;",
+    "each group spoke its own language,",
+    [
+     "and neighbours who couldn't talk distrusted each other;",
+     "and neighbours who could not understand each other distrusted one another;"
+    ],
+    [
+     "the boy thought one neutral language could help them meet.",
+     "the boy believed a shared, neutral language could help them meet as people."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1859",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Born in Bialystok",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Bialystok: four languages"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  The secret language",
+   "lines": [
+    "As a schoolboy, he started building a brand-new language of his own;",
+    [
+     "in 1878, he finished a first version,",
+     "in eighteen seventy-eight, he finished a first version,"
+    ],
+    "and celebrated it with his school friends;",
+    "then he studied medicine in Moscow and in Warsaw,",
+    "and became an eye doctor, but he never gave up his language."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "1878: a language is born"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Eye doctor",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Moscow and Warsaw",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Doctor Hopeful",
+   "lines": [
+    [
+     "In 1887, he published a small book in Russian, in Warsaw;",
+     "In eighteen eighty-seven, he published a small book in Russian, in Warsaw;"
+    ],
+    "it held just sixteen grammar rules and a small dictionary;",
+    "the money came from the family of Klara Silbernik, his future wife;",
+    "he signed it Doktoro Esperanto, which means one who hopes,",
+    "and soon the language itself was called Esperanto;",
+    "he claimed no rights to it, and gave it to the whole world."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1887",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "A small book, in Warsaw",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "1887: the little book"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Esperanto",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "“One who hopes”",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  People meeting people",
+   "lines": [
+    "Soon letters reached him from readers in many countries;",
+    [
+     "in 1905, the first world congress met in Boulogne-sur-Mer, France;",
+     "in nineteen oh-five, the first World Esperanto Congress opened in Boulogne-sur-Mer, France;"
+    ],
+    [
+     "688 people from 20 countries filled a theatre,",
+     "six hundred eighty-eight people from twenty countries filled a theatre,"
+    ],
+    "and they all spoke one common language;",
+    [
+     "Zamenhof said: not as French or English, but as people with people.",
+     "Zamenhof said they met not as French or English, but as people with people."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1905",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "The first world congress",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Boulogne-sur-Mer, 1905"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "688",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "People from 20 countries",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  The hope that survived",
+   "lines": [
+    [
+     "He died in Warsaw on April 14, 1917, during World War One;",
+     "He died in Warsaw on April fourteenth, nineteen seventeen, during World War One;"
+    ],
+    "later, both Hitler and Stalin persecuted Esperanto speakers,",
+    "and all three of his children were murdered in the Holocaust;",
+    "yet his language lived on, and UNESCO later honoured it;",
+    "he was nominated for the Nobel Peace Prize again and again,",
+    "and today, perhaps up to two million people speak Esperanto;",
+    "with one shared language, would we fight less?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1917",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Died in Warsaw",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Persecuted",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "By Hitler and by Stalin",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Still spoken today"
+       }
+      ],
+      "until": 6
+     },
+     {
+      "at": 6,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "With one shared language,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       },
+       {
+        "text": "would we fight less?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 6
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 15, we remember Ludwik Zamenhof.",
+     "and on December fifteenth, we remember Ludwik Zamenhof."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Zamenhof",
+    "years": "1859 – 1917"
+   }
+  }
+ ]
+}

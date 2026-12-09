@@ -1,0 +1,437 @@
+{
+ "date": "2026-12-14",
+ "mmdd": "12.14",
+ "lang": "es",
+ "person": "Roald Amundsen",
+ "event": "primero en llegar al Polo Sur (1911, Antártida)",
+ "title": "Amundsen: el primero en el Polo Sur, con 52 perros | Hace 115 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ganó la carrera al Polo Sur con cincuenta y dos perros.",
+    [
+     "¿Quién cambió el mundo hoy? 14 de diciembre.",
+     "¿Quién cambió el mundo hoy? Catorce de diciembre."
+    ],
+    [
+     "Un día como hoy, hace 115 años, cinco noruegos en esquís",
+     "Un día como hoy, hace ciento quince años, cinco noruegos en esquís"
+    ],
+    "fueron los primeros en pisar el Polo Sur;",
+    "su líder era el explorador Roald Amundsen."
+   ],
+   "data": {
+    "hook": "Ganó el Polo Sur\ncon 52 perros",
+    "sub": "1911  ──  2026",
+    "sub_at": 2,
+    "name": "Amundsen",
+    "name_years": "Roald Amundsen · 1872 – 1928",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.33,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  El chico que dejó la medicina",
+   "lines": [
+    [
+     "Nació en 1872 cerca de Oslo y estudió medicina por su madre,",
+     "Nació en mil ochocientos setenta y dos cerca de Oslo, y estudió medicina por su madre,"
+    ],
+    "pero soñaba con el hielo, y se hizo a la mar;",
+    [
+     "en 1897 se unió al barco belga Belgica,",
+     "en mil ochocientos noventa y siete se unió al barco belga Bélgica,"
+    ],
+    "que quedó atrapado en el hielo antártico,",
+    "y su tripulación fue la primera en pasar un invierno en la Antártida."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1872",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Nació cerca de Oslo, Noruega",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "El Belgica, atrapado en el hielo"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Lecciones de los inuit",
+   "lines": [
+    [
+     "En 1903, su pequeño barco Gjøa zarpó hacia el Ártico,",
+     "En mil novecientos tres, su pequeño barco Yoa zarpó hacia el Ártico,"
+    ],
+    "y fue el primero en cruzar el Paso del Noroeste;",
+    "allí vivió cerca de los inuit netsilik,",
+    "y aprendió su ropa de pieles y sus trineos de perros."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1903–1906",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "El Paso del Noroeste",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Aprendiendo de los inuit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  El giro secreto",
+   "lines": [
+    "Había planeado llegar primero al Polo Norte,",
+    [
+     "pero en 1909, Cook y Peary dijeron haberlo alcanzado,",
+     "pero en mil novecientos nueve, Cook y Peary dijeron haberlo alcanzado,"
+    ],
+    "así que en secreto puso rumbo al sur;",
+    "solo en Madeira supo la tripulación la nueva meta: el Polo Sur,",
+    "y a su rival, Robert Falcon Scott, le envió un mensaje:",
+    "Le informo de que el Fram se dirige a la Antártida."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1909",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Cook y Peary reclaman el Norte",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Madeira: nueva meta, el Polo Sur"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "A Scott",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "«El Fram va a la Antártida»",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Cincuenta y dos perros",
+   "lines": [
+    [
+     "En octubre de 1911, cinco hombres partieron en esquís,",
+     "En octubre de mil novecientos once, cinco hombres partieron en esquís,"
+    ],
+    "con cuatro trineos y cincuenta y dos perros;",
+    "subieron un enorme glaciar hasta la meseta polar,",
+    [
+     "y los más débiles servían de alimento a los demás;",
+     "y los perros más débiles fueron sacrificados para alimentar a los demás;"
+    ],
+    [
+     "el 14 de diciembre, hacia las tres de la tarde,",
+     "el catorce de diciembre, hacia las tres de la tarde,"
+    ],
+    "llegaron al Polo Sur e izaron la bandera noruega."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "5 hombres · 52 perros",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "Cuatro trineos, en esquís",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Trineos subiendo el glaciar"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "14 dic. 1911",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "El Polo Sur",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Una carta para su rival",
+   "lines": [
+    "Dejaron una tienda en el Polo, con una carta para el rey de Noruega,",
+    "y una nota pidiendo a Scott que la entregara;",
+    "un mes después, más o menos, Scott llegó y encontró la tienda,",
+    "pero él y sus cuatro compañeros murieron en el regreso;",
+    [
+     "Amundsen y los suyos volvieron en 99 días, sin bajas.",
+     "los hombres de Amundsen volvieron tras noventa y nueve días, sin perder a nadie."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Una carta",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Para el rey, a través de Scott",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Scott encuentra la tienda"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "99 días",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Sin perder a nadie",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Los dos extremos de la Tierra",
+   "lines": [
+    [
+     "En 1926, sobrevoló el Polo Norte en el dirigible Norge;",
+     "En mil novecientos veintiséis, sobrevoló el Polo Norte en el dirigible Norge;"
+    ],
+    [
+     "en 1928, voló para rescatar a su antiguo socio Umberto Nobile,",
+     "en mil novecientos veintiocho, voló para rescatar a su antiguo socio Umberto Nobile,"
+    ],
+    "y su hidroavión desapareció sobre el mar de Barents;",
+    [
+     "ganó preparándose y escuchando a quien conocía el hielo;",
+     "ganó preparándose, y aprendiendo de quienes conocían bien el hielo;"
+    ],
+    "antes de una carrera, ¿avisarías a tu rival?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "1926: en dirigible sobre el Polo Norte"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "1928",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Perdido en un vuelo de rescate",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "Prepararse",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Aprender de quien sabe",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "?",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Antes de una carrera,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "¿avisarías a tu rival?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 14 de diciembre, recordamos a Roald Amundsen.",
+     "y este catorce de diciembre, recordamos a Roald Amundsen."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Amundsen",
+    "years": "1872 – 1928"
+   }
+  }
+ ]
+}

@@ -55,3 +55,4 @@
 | 2026-12-11 | Robert Koch | nacimiento (1843, Clausthal, Alemania) |
 | 2026-12-12 | Guglielmo Marconi | primera señal inalámbrica transatlántica (1901, Signal Hill, Terranova) |
 | 2026-12-13 | Heinrich Heine | nacimiento (1797, Düsseldorf, Alemania) |
+| 2026-12-14 | Roald Amundsen | primero en llegar al Polo Sur (1911, Antártida) |

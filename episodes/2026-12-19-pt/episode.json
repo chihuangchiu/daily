@@ -1,0 +1,458 @@
+{
+ "date": "2026-12-19",
+ "mmdd": "12.19",
+ "lang": "pt",
+ "person": "Édith Piaf",
+ "event": "nascimento (1915, Paris, França)",
+ "title": "Édith Piaf: a menina das ruas que virou a voz da França | Há 111 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    [
+     "Uma menina das ruas, com menos de um metro e meio, virou a voz da França.",
+     "Uma menina das ruas, com menos de um metro e meio, virou a voz da França."
+    ],
+    [
+     "Quem mudou o mundo hoje? 19 de dezembro.",
+     "Quem mudou o mundo hoje? Dezenove de dezembro."
+    ],
+    [
+     "Há 111 anos, nascia em Paris uma menina",
+     "Há cento e onze anos, nascia em Paris uma menina"
+    ],
+    [
+     "que seria Édith Piaf, o pequeno pardal.",
+     "que seria Edith Piaf, o pequeno pardal."
+    ]
+   ],
+   "data": {
+    "hook": "Menos de 1,50 m,\na voz da França",
+    "sub": "1915  ──  2026",
+    "sub_at": 2,
+    "name": "Piaf",
+    "name_years": "Édith Piaf · 1915 – 1963",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.33,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Uma infância no escuro",
+   "lines": [
+    "Diz a lenda que ela nasceu numa calçada, mas foi num hospital;",
+    [
+     "a mãe, cantora de café, logo a abandonou,",
+     "a mãe, cantora de café, logo a abandonou,"
+    ],
+    "e o pai era acrobata de rua;",
+    "viveu um tempo com a avó na Normandia,",
+    "que trabalhava num bordel por lá;",
+    "ainda pequena, ficou cega por alguns anos;",
+    [
+     "contava que uma prece em Lisieux lhe devolveu a visão;",
+     "contava que uma prece a Santa Teresa de Lisieux lhe devolveu a visão;"
+    ],
+    "depois, viajou com o pai, cantando na rua por moedas."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Uma lenda",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Nasceu num hospital",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Uma prece em Lisieux"
+       }
+      ],
+      "until": 7
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "Moedas",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Cantando na rua",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  O pardal da esquina",
+   "lines": [
+    [
+     "Em outubro de 1935, numa esquina perto do Arco do Triunfo,",
+     "Em outubro de mil novecentos e trinta e cinco, ela cantava numa esquina perto do Arco do Triunfo,"
+    ],
+    "quando o dono de uma boate parou e a contratou na hora;",
+    [
+     "pequenina, virou La Môme Piaf: a menina pardal;",
+     "pequenina, virou La Mome Piaf, a menina pardal;"
+    ],
+    "um compositor a treinou e lhe deu um novo nome;",
+    [
+     "em 1937, no teatro ABC de Paris, Édith Piaf virou estrela.",
+     "em mil novecentos e trinta e sete, no teatro A B C de Paris, Edith Piaf virou estrela."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Uma esquina de Paris, 1935"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Piaf",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Pardal na gíria de Paris",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1937",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Estrela no ABC",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Canções para os prisioneiros",
+   "lines": [
+    [
+     "Na guerra, cantou para presos franceses na Alemanha;",
+     "Na Segunda Guerra Mundial, ela cantou para prisioneiros franceses em campos na Alemanha;"
+    ],
+    "posou para fotos com os prisioneiros e as levou para Paris;",
+    "os rostos foram usados para fazer documentos falsos,",
+    "levados de volta aos campos para ajudar homens a fugir."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Cantando para prisioneiros"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Papéis falsos",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Escondidos em fotos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  La Vie en rose",
+   "lines": [
+    [
+     "Em 1945, ela mesma escreveu a letra de La Vie en rose,",
+     "Em mil novecentos e quarenta e cinco, ela mesma escreveu a letra de La Vie en rose,"
+    ],
+    "e a canção correu o mundo;",
+    "o amor da sua vida foi o campeão de boxe Marcel Cerdan;",
+    [
+     "em outubro de 1949, ele voou para vê-la em Nova York,",
+     "em outubro de mil novecentos e quarenta e nove, ele voou para vê-la em Nova York,"
+    ],
+    "mas o avião caiu nos Açores;",
+    [
+     "ela transformou a dor em Hymne à l'amour.",
+     "ela transformou a dor no seu Hino ao Amor."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "La Vie en rose, 1945"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1949",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Marcel Cerdan se vai",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Hymne à l'amour",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "Um hino ao amor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Sem arrependimentos",
+   "lines": [
+    [
+     "Em 1960, o Olympia de Paris estava à beira da falência;",
+     "Em mil novecentos e sessenta, o Olympia de Paris estava à beira da falência;"
+    ],
+    "mesmo frágil, Piaf aceitou cantar lá;",
+    [
+     "em 29 de dezembro, cantou Non, je ne regrette rien,",
+     "em vinte e nove de dezembro, cantou uma canção nova, Non, je ne regrette rien,"
+    ],
+    [
+     "sem arrependimentos; o público a chamou de volta 22 vezes,",
+     "sem arrependimentos; o público a chamou de volta vinte e duas vezes,"
+    ],
+    "e o teatro foi salvo;",
+    [
+     "em outubro de 1963, morreu com apenas 47 anos.",
+     "em outubro de mil novecentos e sessenta e três, morreu com apenas quarenta e sete anos."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "O Olympia, Paris, 1960"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "29/12/1960",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Non, je ne regrette rien",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "22",
+        "style": "huge",
+        "size": 160,
+        "color": "red"
+       },
+       {
+        "text": "Voltas ao palco",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1915 – 1963",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Morreu aos 47",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  A voz da França",
+   "lines": [
+    "No funeral, multidões enormes tomaram as ruas de Paris;",
+    "a menina que cantava por moedas virou a voz da França;",
+    [
+     "Olhando para a sua vida, você diria: sem arrependimentos?",
+     "olhando para a sua vida, você diria, sem arrependimentos?"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Adeus, Piaf",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Paris, outubro de 1963",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Olhando para a sua vida,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "você diria: sem arrependimentos?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 19 de dezembro, lembramos de Édith Piaf.",
+     "e neste dezenove de dezembro, lembramos de Edith Piaf."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Piaf",
+    "years": "1915 – 1963"
+   }
+  }
+ ]
+}

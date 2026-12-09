@@ -1,0 +1,443 @@
+{
+ "date": "2026-12-14",
+ "mmdd": "12.14",
+ "lang": "de",
+ "person": "Roald Amundsen",
+ "event": "als Erster am Südpol (1911, Antarktis)",
+ "title": "Amundsen: Mit 52 Hunden zum Südpol | Heute vor 115 Jahren",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Mit zweiundfünfzig Hunden gewann er das Rennen zum Südpol.",
+    [
+     "Wer hat heute die Welt verändert? Der 14. Dezember.",
+     "Wer hat heute die Welt verändert? Der vierzehnte Dezember."
+    ],
+    [
+     "Heute vor 115 Jahren standen fünf Norweger auf Skiern",
+     "Heute vor hundertfünfzehn Jahren standen fünf Norweger auf Skiern"
+    ],
+    "als erste Menschen am Südpol;",
+    "ihr Anführer war der Polarforscher Roald Amundsen."
+   ],
+   "data": {
+    "hook": "Mit 52 Hunden\nzum Südpol",
+    "sub": "1911  ──  2026",
+    "sub_at": 2,
+    "name": "Amundsen",
+    "name_years": "Roald Amundsen · 1872 – 1928",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.33,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Der Junge, der Medizin aufgab",
+   "lines": [
+    [
+     "1872 bei Oslo geboren, studierte er zunächst Medizin,",
+     "Achtzehnhundertzweiundsiebzig bei Oslo geboren, studierte er zunächst Medizin,"
+    ],
+    "doch er träumte vom Eis und ging zur See;",
+    [
+     "1897 ging er an Bord der belgischen Belgica,",
+     "Achtzehnhundertsiebenundneunzig ging er an Bord der belgischen Belgica,"
+    ],
+    "die im antarktischen Packeis festfror,",
+    "und die Mannschaft überwinterte als erste in der Antarktis."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1872",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Geboren bei Oslo, Norwegen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Die Belgica, im Eis gefangen"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Was die Inuit ihn lehrten",
+   "lines": [
+    [
+     "1903 fuhr sein kleines Schiff Gjøa in die Arktis",
+     "Neunzehnhundertdrei fuhr sein kleines Schiff Jöa in die Arktis"
+    ],
+    "und durchquerte als erstes die Nordwestpassage;",
+    "dort lebte er in der Nähe der Netsilik-Inuit",
+    "und lernte ihre Pelzkleidung und Hundeschlitten kennen."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1903–1906",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Die Nordwestpassage",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Hundeschlitten lernen bei den Inuit"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Die geheime Wende",
+   "lines": [
+    "Er wollte als Erster zum Nordpol,",
+    [
+     "doch 1909 beanspruchten ihn Cook und Peary,",
+     "doch neunzehnhundertneun beanspruchten ihn Cook und Peary,"
+    ],
+    "also wandte er sich heimlich nach Süden;",
+    [
+     "erst auf Madeira erfuhr die Crew das neue Ziel: Südpol;",
+     "erst auf Madeira erfuhr die Mannschaft das neue Ziel, den Südpol;"
+    ],
+    [
+     "dann schrieb er seinem Rivalen Robert Falcon Scott:",
+     "dann schickte er seinem Rivalen Robert Falcon Scott eine Nachricht:"
+    ],
+    [
+     "»Beg leave to inform you, Fram proceeding Antarctic.«",
+     "Beg leave to inform you, Fram proceeding Antarctic."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1909",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Cook und Peary: der Nordpol",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Madeira: neues Ziel Südpol"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "An Scott",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "“Fram proceeding Antarctic”",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Zweiundfünfzig Hunde",
+   "lines": [
+    [
+     "Im Oktober 1911 brachen fünf Männer auf Skiern auf,",
+     "Im Oktober neunzehnhundertelf brachen fünf Männer auf Skiern auf,"
+    ],
+    "mit vier Schlitten und zweiundfünfzig Hunden;",
+    "sie stiegen über einen riesigen Gletscher aufs Polarplateau,",
+    "und die schwächeren Hunde dienten den anderen als Futter;",
+    [
+     "am 14. Dezember, gegen drei Uhr nachmittags,",
+     "am vierzehnten Dezember, gegen drei Uhr nachmittags,"
+    ],
+    "erreichten sie den Südpol und hissten die norwegische Flagge."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "5 Männer · 52 Hunde",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "Vier Schlitten, auf Skiern",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Hundeschlitten am Gletscher"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "14.12.1911",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Der Südpol",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Ein Brief für den Rivalen",
+   "lines": [
+    [
+     "Am Pol blieb ein Zelt mit Brief an Norwegens König",
+     "Am Pol ließen sie ein Zelt mit einem Brief an Norwegens König zurück"
+    ],
+    "und baten Scott, ihn zu überbringen;",
+    "etwa einen Monat später kam Scott und fand das Zelt,",
+    "doch er und seine vier Begleiter starben auf dem Rückweg;",
+    [
+     "Amundsens Männer kehrten nach 99 Tagen zurück, alle lebend.",
+     "Amundsens Männer kehrten nach neunundneunzig Tagen zurück, alle lebend."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Ein Brief",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Für den König, über Scott",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Scotts Team findet das Zelt"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "99 Tage",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Kein Mann verloren",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Beide Enden der Erde",
+   "lines": [
+    [
+     "1926 überflog er im Luftschiff Norge den Nordpol;",
+     "Neunzehnhundertsechsundzwanzig überflog er im Luftschiff Norge den Nordpol;"
+    ],
+    [
+     "1928 flog er los, um seinen früheren Partner Nobile zu retten,",
+     "Neunzehnhundertachtundzwanzig flog er los, um seinen früheren Partner Nobile zu retten,"
+    ],
+    "und sein Flugboot verschwand über der Barentssee;",
+    "er siegte durch Vorbereitung und das Wissen der Eiskenner;",
+    "würdest du vor einem Rennen deinen Rivalen warnen?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "1926: per Luftschiff über den Nordpol"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "1928",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Verschollen beim Rettungsflug",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "Vorbereitung",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Von Kennern lernen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Würdest du vor einem Rennen",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "deinen Rivalen warnen?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 14. Dezember erinnern wir an Roald Amundsen.",
+     "und am vierzehnten Dezember erinnern wir an Roald Amundsen."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Amundsen",
+    "years": "1872 – 1928"
+   }
+  }
+ ]
+}

@@ -55,3 +55,4 @@
 | 2026-12-11 | Robert Koch | Geburtstag (1843, Clausthal, Deutschland) |
 | 2026-12-12 | Guglielmo Marconi | erstes transatlantisches Funksignal (1901, Signal Hill, Neufundland) |
 | 2026-12-13 | Heinrich Heine | Geburtstag (1797, Düsseldorf, Deutschland) |
+| 2026-12-14 | Roald Amundsen | als Erster am Südpol (1911, Antarktis) |

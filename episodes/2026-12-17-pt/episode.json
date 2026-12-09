@@ -1,0 +1,449 @@
+{
+ "date": "2026-12-17",
+ "mmdd": "12.17",
+ "lang": "pt",
+ "person": "Wilbur e Orville Wright",
+ "event": "primeiro voo motorizado de um avião (1903, Kill Devil Hills, Carolina do Norte)",
+ "title": "Irmãos Wright: 12 segundos que nos ensinaram a voar | Há 123 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Doze segundos que ensinaram a humanidade a voar.",
+    [
+     "Quem mudou o mundo hoje? 17 de dezembro.",
+     "Quem mudou o mundo hoje? Dezessete de dezembro."
+    ],
+    [
+     "Há 123 anos, nas dunas ventosas da Carolina do Norte,",
+     "Há cento e vinte e três anos, nas dunas ventosas da Carolina do Norte,"
+    ],
+    "Wilbur e Orville Wright fizeram o primeiro voo motorizado."
+   ],
+   "data": {
+    "hook": "12 segundos que nos\nensinaram a voar",
+    "sub": "1903  ──  2026",
+    "sub_at": 2,
+    "name": "Wright",
+    "name_years": "Wilbur e Orville Wright · 1903",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.22,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Um brinquedo até o teto",
+   "lines": [
+    [
+     "Em 1878, o pai trouxe para casa um helicóptero de elástico,",
+     "Em mil oitocentos e setenta e oito, o pai trouxe para casa um helicóptero de brinquedo movido a elástico,"
+    ],
+    "e ele voou até o teto;",
+    [
+     "depois, em Dayton, Ohio, abriram uma loja de bicicletas,",
+     "mais tarde, os meninos de Dayton, Ohio, abriram uma loja de bicicletas,"
+    ],
+    [
+     "onde aprenderam que equilíbrio e controle seguram o ciclista;",
+     "onde aprenderam que equilíbrio e controle mantêm o ciclista de pé;"
+    ],
+    [
+     "em 1896, o alemão Otto Lilienthal morreu planando,",
+     "em mil oitocentos e noventa e seis, o pioneiro alemão do planador, Otto Lilienthal, morreu num acidente,"
+    ],
+    [
+     "e os irmãos quiseram aprender a pilotar uma máquina voadora.",
+     "e os irmãos decidiram descobrir como pilotar uma máquina voadora."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1878",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Um brinquedo de elástico",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Uma loja de bicicletas em Dayton"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1896",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Lilienthal morre planando",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Atrás do vento",
+   "lines": [
+    [
+     "Vendo os pássaros, Wilbur pensou em torcer as asas para virar;",
+     "Observando os pássaros, Wilbur teve a ideia de torcer as asas para virar;"
+    ],
+    [
+     "por vento constante e areia macia, escolheram Kitty Hawk;",
+     "em busca de vento constante e areia macia, escolheram Kitty Hawk;"
+    ],
+    [
+     "mas os planadores falharam, e em 1901 Wilbur disse:",
+     "mas os planadores falharam, e em mil novecentos e um, Wilbur disse:"
+    ],
+    "nem em mil anos o homem conseguiria voar."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Torcer as asas",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Uma ideia dos pássaros",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Planadores sobre Kitty Hawk"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1.000 anos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Wilbur, 1901",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Um túnel de vento numa caixa",
+   "lines": [
+    [
+     "Então viram que as velhas tabelas de pressão do ar erravam,",
+     "Então descobriram que as velhas tabelas de pressão do ar estavam erradas,"
+    ],
+    [
+     "e num túnel de vento testaram mais de 100 formatos de asa;",
+     "e construíram um túnel de vento para testar mais de cem formatos de asa;"
+    ],
+    [
+     "em 1902, o novo planador fez cerca de mil voos,",
+     "em mil novecentos e dois, o novo planador fez cerca de mil voos,"
+    ],
+    "e enfim eles conseguiam controlar uma máquina no ar."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Dados errados",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Então eles mesmos mediram",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "O túnel de vento caseiro"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "≈ 1.000",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Voos de planador em 1902",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Doze segundos",
+   "lines": [
+    [
+     "Sem motor leve o bastante, o mecânico fez um: 12 cavalos;",
+     "Nenhum motor era leve o bastante, e o mecânico deles fez um: doze cavalos;"
+    ],
+    [
+     "em 14/12, Wilbur ganhou no cara ou coroa, mas o Flyer caiu;",
+     "em catorze de dezembro, Wilbur ganhou no cara ou coroa, mas o Flyer perdeu sustentação;"
+    ],
+    [
+     "três dias depois, às 10h35, num vento frio e forte,",
+     "três dias depois, às dez e trinta e cinco, num vento frio e forte,"
+    ],
+    "Orville se deitou na asa, e o Flyer subiu do trilho;",
+    [
+     "voou 12 segundos, uns 37 metros, diante de cinco moradores.",
+     "voou doze segundos, uns trinta e sete metros, diante de cinco moradores do lugar."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "12 cv",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Um motor caseiro",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "14 dez.",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Cara ou coroa, e uma queda",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "O primeiro voo, 17/12/1903"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Em casa no Natal",
+   "lines": [
+    [
+     "Voaram quatro vezes; o último voo, de Wilbur, durou 59 s;",
+     "Voaram quatro vezes naquele dia; o último voo, com Wilbur, durou cinquenta e nove segundos;"
+    ],
+    "depois, uma rajada virou o Flyer, e ele nunca mais voou;",
+    "o telegrama ao pai começava assim: sucesso, quatro voos."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "59 segundos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "O quarto voo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Um telegrama das dunas"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Das dunas até a Lua",
+   "lines": [
+    [
+     "Em 1969, Neil Armstrong levou um pedaço do Flyer até a Lua;",
+     "Sessenta e seis anos depois, em mil novecentos e sessenta e nove, Neil Armstrong levou um pedaço do Flyer até a Lua;"
+    ],
+    "o Flyer original ainda está exposto no Smithsonian;",
+    "e cada voo que fazemos hoje começou naqueles doze segundos;",
+    "se todos dissessem nunca, você continuaria tentando?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1969",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Um pedaço do Flyer na Lua",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "O memorial dos Wright hoje"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se todos dissessem nunca,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "você continuaria tentando?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 17 de dezembro, lembramos dos irmãos Wright.",
+     "e neste dezessete de dezembro, lembramos de Wilbur e Orville Wright."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Wright",
+    "years": "Wilbur e Orville"
+   }
+  }
+ ]
+}

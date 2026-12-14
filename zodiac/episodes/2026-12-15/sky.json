@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-15",
+ "moon_sign": "水瓶座",
+ "moon_degree": 29.7,
+ "moon_morning": "水瓶座",
+ "moon_night": "雙魚座",
+ "moon_phase": "眉月",
+ "moon_illumination": 30,
+ "sun_sign": "射手座",
+ "planets": {
+  "太陽": "射手座 23°",
+  "月亮": "水瓶座 30°",
+  "水星": "射手座 13°",
+  "金星": "天蠍座 8°",
+  "火星": "處女座 7°",
+  "木星": "獅子座 27°",
+  "土星": "牡羊座 8°"
+ },
+ "retrograde": [
+  "木星"
+ ],
+ "aspects": [
+  "月亮對分相木星（差 2.7°）",
+  "金星六分相火星（差 1.5°）"
+ ],
+ "ranking_12_to_1": [
+  {
+   "sign": "金牛座",
+   "key": "taurus",
+   "score": -4.05,
+   "why": "月亮四分相",
+   "rank": 12,
+   "love": 1,
+   "work": 2,
+   "money": 1
+  },
+  {
+   "sign": "天蠍座",
+   "key": "scorpio",
+   "score": -1.6,
+   "why": "月亮四分相、金星助愛情",
+   "rank": 11,
+   "love": 2,
+   "work": 2,
+   "money": 1
+  },
+  {
+   "sign": "處女座",
+   "key": "virgo",
+   "score": 0.22,
+   "why": "平穩",
+   "rank": 10,
+   "love": 3,
+   "work": 1,
+   "money": 3
+  },
+  {
+   "sign": "巨蟹座",
+   "key": "cancer",
+   "score": 0.68,
+   "why": "金星助愛情",
+   "rank": 9,
+   "love": 3,
+   "work": 2,
+   "money": 3
+  },
+  {
+   "sign": "獅子座",
+   "key": "leo",
+   "score": 0.75,
+   "why": "月亮對沖、木星助財運",
+   "rank": 8,
+   "love": 1,
+   "work": 4,
+   "money": 3
+  },
+  {
+   "sign": "雙魚座",
+   "key": "pisces",
+   "score": 1.2,
+   "why": "金星助愛情",
+   "rank": 7,
+   "love": 5,
+   "work": 2,
+   "money": 4
+  },
+  {
+   "sign": "摩羯座",
+   "key": "capricorn",
+   "score": 2.16,
+   "why": "平穩",
+   "rank": 6,
+   "love": 4,
+   "work": 3,
+   "money": 4
+  },
+  {
+   "sign": "雙子座",
+   "key": "gemini",
+   "score": 3.74,
+   "why": "月亮三分相",
+   "rank": 5,
+   "love": 4,
+   "work": 3,
+   "money": 4
+  },
+  {
+   "sign": "牡羊座",
+   "key": "aries",
+   "score": 5.27,
+   "why": "月亮六分相、木星助財運",
+   "rank": 4,
+   "love": 4,
+   "work": 5,
+   "money": 5
+  },
+  {
+   "sign": "水瓶座",
+   "key": "aquarius",
+   "score": 6.42,
+   "why": "月亮在本座",
+   "rank": 3,
+   "love": 4,
+   "work": 5,
+   "money": 3
+  },
+  {
+   "sign": "射手座",
+   "key": "sagittarius",
+   "score": 6.61,
+   "why": "月亮六分相、太陽在本座、木星助財運",
+   "rank": 2,
+   "love": 5,
+   "work": 5,
+   "money": 5
+  },
+  {
+   "sign": "天秤座",
+   "key": "libra",
+   "score": 7.51,
+   "why": "月亮三分相",
+   "rank": 1,
+   "love": 5,
+   "work": 5,
+   "money": 5
+  }
+ ],
+ "today": {
+  "holidays": [],
+  "solar_term": null,
+  "sun_ingress": null
+ },
+ "tomorrow": {
+  "holidays": [],
+  "solar_term": null,
+  "sun_ingress": null
+ }
+}

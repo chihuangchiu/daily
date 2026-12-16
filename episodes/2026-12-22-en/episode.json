@@ -1,0 +1,427 @@
+{
+ "date": "2026-12-22",
+ "mmdd": "12.22",
+ "lang": "en",
+ "person": "Srinivasa Ramanujan",
+ "event": "born (1887, Erode, India)",
+ "title": "Ramanujan: A Port Clerk Who Changed Mathematics | 139 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "A port clerk mailed one letter and changed mathematics.",
+    [
+     "Who changed the world today? December 22.",
+     "Who changed the world today? December twenty-second."
+    ],
+    [
+     "139 years ago today, a boy was born in Erode, India;",
+     "One hundred thirty-nine years ago today, a boy was born in Erode, India;"
+    ],
+    "with no degree, he became one of history's greatest mathematicians:",
+    "Srinivasa Ramanujan."
+   ],
+   "data": {
+    "hook": "One letter from a clerk\nchanged mathematics",
+    "sub": "1887  ──  2026",
+    "sub_at": 2,
+    "name": "Ramanujan",
+    "name_years": "Srinivasa Ramanujan · 1887 – 1920",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.33,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  An old book of formulas",
+   "lines": [
+    "He grew up poor, in the temple town of Kumbakonam;",
+    [
+     "at 16, he found an old book of thousands of formulas;",
+     "at about sixteen, he found an old book that listed thousands of formulas;"
+    ],
+    "alone, he worked through them all, and then went far beyond;",
+    "he studied nothing else, so he lost his college scholarship,",
+    "and never earned a degree."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Kumbakonam",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "South India",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Kumbakonam, 1903"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "No degree",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Only mathematics",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  A clerk at the port",
+   "lines": [
+    "For years, he carried his notebooks around,",
+    "looking for anyone who might understand them;",
+    [
+     "in March 1912, he finally found a job: a clerk at the Madras port;",
+     "in March nineteen twelve, he finally found a job: a clerk at the Madras port;"
+    ],
+    "by day he added up the accounts,",
+    "and in every spare moment, he wrote new formulas."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Notebooks",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "full of formulas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Madras Port Trust, 1912"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  A letter to Cambridge",
+   "lines": [
+    [
+     "In January 1913, he wrote to G. H. Hardy, a Cambridge professor,",
+     "In January nineteen thirteen, he wrote to G. H. Hardy, a Cambridge professor,"
+    ],
+    "and sent about nine pages of his own formulas;",
+    [
+     "some must be true, Hardy wrote: no one could invent them;",
+     "some must be true, Hardy wrote, since no one could have the imagination to invent them;"
+    ],
+    "Hardy invited the young clerk to come to England."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "9 pages",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "January 1913",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "A letter to Cambridge, 1913"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Cambridge",
+   "lines": [
+    [
+     "April 1914: he moved into Trinity College, Cambridge;",
+     "In April nineteen fourteen, he arrived in England, and moved into Trinity College;"
+    ],
+    "with Hardy, he published paper after paper;",
+    [
+     "in 1917, he fell gravely ill;",
+     "in nineteen seventeen, he fell gravely ill;"
+    ],
+    [
+     "yet in May 1918, he was elected a Fellow of the Royal Society,",
+     "yet in May nineteen eighteen, he was elected a Fellow of the Royal Society,"
+    ],
+    "and that October, the first Indian Fellow of Trinity College."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Trinity College, Cambridge"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1917",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Gravely ill",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "FRS",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Royal Society, 1918",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Taxicab 1729",
+   "lines": [
+    "Hardy once visited him in hospital, and said his taxi number was dull:",
+    [
+     "1729.",
+     "seventeen twenty-nine."
+    ],
+    "No, Ramanujan answered, it is a very interesting number:",
+    [
+     "the smallest sum of two cubes in two different ways;",
+     "the smallest number you can write as the sum of two cubes in two different ways;"
+    ],
+    [
+     "he sailed home to India in 1919, and died a year later, aged just 32.",
+     "he sailed home to India in nineteen nineteen, and died a year later, aged just thirty-two."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Taxicab No. 1729"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1729",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "1³+12³ = 9³+10³",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1920",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Aged 32",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Still being proved",
+   "lines": [
+    [
+     "He left nearly 3,900 results in his notebooks;",
+     "He left nearly three thousand nine hundred results in his notebooks;"
+    ],
+    [
+     "in 1976, his lost notebook turned up in Cambridge,",
+     "in nineteen seventy-six, his lost notebook turned up in Cambridge,"
+    ],
+    "and mathematicians are still proving his formulas today;",
+    "India now celebrates his birthday as National Mathematics Day.",
+    "If no one noticed your talent, how would you make the world see it?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "3,900",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "results",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "12.22",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "National Mathematics Day",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If no one noticed your talent,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "how would you make the world see it?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 22, we remember Srinivasa Ramanujan.",
+     "and on December twenty-second, we remember Srinivasa Ramanujan."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Ramanujan",
+    "years": "1887 – 1920"
+   }
+  }
+ ]
+}

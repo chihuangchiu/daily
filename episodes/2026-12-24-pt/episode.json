@@ -1,0 +1,444 @@
+{
+ "date": "2026-12-24",
+ "mmdd": "12.24",
+ "lang": "pt",
+ "person": "Franz Xaver Gruber e Joseph Mohr",
+ "event": "primeira apresentação de Noite Feliz (1818, Oberndorf, perto de Salzburgo, Áustria)",
+ "title": "Noite Feliz: a canção feita em uma tarde | Há 208 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Uma canção feita numa tarde, cantada há dois séculos.",
+    [
+     "Quem mudou o mundo hoje? 24 de dezembro.",
+     "Quem mudou o mundo hoje? Vinte e quatro de dezembro."
+    ],
+    [
+     "Há 208 anos, em Oberndorf, perto de Salzburgo, na Áustria,",
+     "Há duzentos e oito anos, em Oberndorf, perto de Salzburgo, na Áustria,"
+    ],
+    "um professor de aldeia e um jovem padre cantaram uma canção nova:",
+    "Noite Feliz, de Franz Xaver Gruber e Joseph Mohr."
+   ],
+   "data": {
+    "hook": "Feita numa tarde,\ncantada há 2 séculos",
+    "sub": "1818  ──  2026",
+    "sub_at": 2,
+    "name": "Gruber",
+    "name_years": "Franz Xaver Gruber · 1787 – 1863",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.32,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Um poema guardado",
+   "lines": [
+    [
+     "Em 1816, Joseph Mohr era padre auxiliar em Mariapfarr;",
+     "Em mil oitocentos e dezesseis, Joseph Mohr era um jovem padre auxiliar em Mariapfarr;"
+    ],
+    [
+     "lá, escreveu um poema de seis estrofes: Stille Nacht;",
+     "lá, escreveu um poema de seis estrofes: Stille Nacht, Noite silenciosa;"
+    ],
+    "e guardou os versos por dois anos."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Mariapfarr, 1816"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "6",
+        "style": "huge",
+        "size": 160,
+        "color": "red"
+       },
+       {
+        "text": "seis estrofes",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  O professor da aldeia",
+   "lines": [
+    [
+     "Franz Xaver Gruber, filho de um tecelão, nasceu em 1787;",
+     "Franz Xaver Gruber, filho de um tecelão, nasceu em mil setecentos e oitenta e sete;"
+    ],
+    "virou professor e organista na aldeia de Arnsdorf;",
+    "e tocava também o órgão da igreja de São Nicolau, em Oberndorf.",
+    [
+     "Na véspera do Natal de 1818, Mohr levou o poema a Gruber,",
+     "Na véspera do Natal de mil oitocentos e dezoito, Mohr levou o poema a Gruber,"
+    ],
+    "e pediu uma melodia para duas vozes e violão;",
+    "Gruber escreveu a música numa só tarde, na escola de Arnsdorf."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Tecelão",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "filho de tecelão",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Arnsdorf",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "professor e organista",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "A escola de Arnsdorf"
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1 tarde",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "para criar a melodia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  A primeira vez",
+   "lines": [
+    "Naquela mesma noite, na missa de Natal da igreja de São Nicolau,",
+    "Mohr cantou como tenor e tocou o violão;",
+    "Gruber cantou como baixo, e o coro repetia os últimos versos;",
+    [
+     "o órgão quebrado? Quase certamente uma lenda.",
+     "dizem que o órgão estava quebrado, mas isso é quase certamente lenda."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "São Nicolau, véspera de Natal de 1818"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Lenda",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "o órgão quebrado",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Pelo mundo",
+   "lines": [
+    [
+     "O organeiro Karl Mauracher a levou ao Tirol;",
+     "Um construtor de órgãos, Karl Mauracher, levou a canção ao Tirol;"
+    ],
+    "famílias de cantores tiroleses a levaram por toda a Europa;",
+    [
+     "e, em 1839, a família Rainer a cantou em Nova York.",
+     "e, em mil oitocentos e trinta e nove, a família Rainer a cantou em Nova York."
+    ],
+    [
+     "Os autores foram esquecidos: diziam que era de Haydn;",
+     "Mas os autores foram esquecidos: muitos achavam que era de Haydn;"
+    ],
+    [
+     "em 1854, Gruber escreveu a verdadeira história da canção.",
+     "em mil oitocentos e cinquenta e quatro, Gruber escreveu a verdadeira história da canção."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Cantores tiroleses em turnê"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1839",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Nova York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Haydn?",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "os autores esquecidos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1854",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Gruber conta a história",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  A trégua de Natal",
+   "lines": [
+    [
+     "Na véspera do Natal de 1914, na Primeira Guerra Mundial,",
+     "Na véspera do Natal de mil novecentos e quatorze, na Primeira Guerra Mundial,"
+    ],
+    "soldados alemães cantaram Stille Nacht nas trincheiras;",
+    "os britânicos conheciam a melodia e responderam em inglês;",
+    "e soldados inimigos se encontraram na terra de ninguém."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Frente Ocidental, Natal de 1914"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1914",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "uma noite de trégua",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Em 300 línguas",
+   "lines": [
+    [
+     "Mohr morreu em 1848, antes de saberem quem a escreveu;",
+     "Mohr morreu em mil oitocentos e quarenta e oito, antes de o mundo saber quem tinha escrito a canção;"
+    ],
+    [
+     "Gruber morreu em 1863, em Hallein;",
+     "Gruber morreu em mil oitocentos e sessenta e três, em Hallein;"
+    ],
+    [
+     "hoje, Noite Feliz é cantada em cerca de 300 línguas e dialetos.",
+     "hoje, Noite Feliz é cantada em cerca de trezentas línguas e dialetos."
+    ],
+    "Se pudesse dar ao mundo uma canção, o que ela diria?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1848 · 1863",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Mohr e Gruber",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "300",
+        "style": "huge",
+        "size": 160,
+        "color": "red"
+       },
+       {
+        "text": "línguas e dialetos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se pudesse dar ao mundo uma canção,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "o que ela diria?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 24 de dezembro, lembramos de Gruber e Mohr.",
+     "e neste vinte e quatro de dezembro, lembramos de Franz Gruber e Joseph Mohr."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Gruber e Mohr",
+    "years": "Noite Feliz · 1818"
+   }
+  }
+ ]
+}

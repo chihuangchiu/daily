@@ -62,3 +62,4 @@
 | 2026-12-18 | Paul Klee | born (1879, Münchenbuchsee near Bern, Switzerland) | yes |
 | 2026-12-19 | Édith Piaf | born (1915, Paris, France) | yes |
 | 2026-12-20 | Carl Sagan | died (1996, Seattle, Washington, USA) | yes |
+| 2026-12-21 | Frank Borman (Apollo 8) | Apollo 8 launch, first humans to leave Earth orbit (1968, Cape Kennedy) | no (zh: 黃土水) |

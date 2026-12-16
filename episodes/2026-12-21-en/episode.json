@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-21",
+ "mmdd": "12.21",
+ "lang": "en",
+ "person": "Frank Borman",
+ "event": "Apollo 8 launch, first humans to leave Earth orbit (1968, Cape Kennedy)",
+ "title": "Frank Borman: First Humans to Leave Earth | Apollo 8, 58 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "He led the first humans ever to leave Earth.",
+    [
+     "Who changed the world today? December 21.",
+     "Who changed the world today? December twenty-first."
+    ],
+    [
+     "58 years ago today, three men sat on the biggest rocket yet;",
+     "Fifty-eight years ago today, three men sat on top of the biggest rocket ever built;"
+    ],
+    "their commander was Frank Borman."
+   ],
+   "data": {
+    "hook": "He led the first humans\never to leave Earth",
+    "sub": "1968  ──  2026",
+    "sub_at": 2,
+    "name": "Borman",
+    "name_years": "Frank Borman · 1928 – 2023",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.34,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A boy who loved flying",
+   "lines": [
+    [
+     "He was born in Indiana in 1928, and grew up in Arizona;",
+     "He was born in Indiana in nineteen twenty-eight, and grew up in Arizona;"
+    ],
+    "as a small boy, his father took him up in an old biplane;",
+    [
+     "he graduated from West Point in 1950 and became a test pilot;",
+     "he graduated from West Point in nineteen fifty and became a test pilot;"
+    ],
+    [
+     "in 1962, NASA chose him as an astronaut.",
+     "in nineteen sixty-two, NASA chose him as an astronaut."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1928",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Indiana · Arizona",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A first flight with his father"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "NASA",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Astronaut, 1962",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  Two weeks in a tiny capsule",
+   "lines": [
+    [
+     "In December 1965, he and Jim Lovell flew Gemini 7,",
+     "In December nineteen sixty-five, he and Jim Lovell flew Gemini Seven,"
+    ],
+    "and spent almost two weeks in orbit;",
+    [
+     "Gemini 6 flew up to meet them, just a few feet away:",
+     "Gemini Six flew up to meet them, just a few feet away:"
+    ],
+    "the first meeting of two spacecraft in space;",
+    [
+     "in 1967, a fire killed three astronauts on the launch pad;",
+     "in nineteen sixty-seven, a fire killed three astronauts on the launch pad;"
+    ],
+    [
+     "Borman helped investigate it and rebuild the Apollo capsule.",
+     "Borman helped investigate it, and rebuild the Apollo capsule."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "14 days",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Gemini 7, 1965",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Gemini 6 and 7 meet in orbit, 1965"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Apollo 1",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "January 1967",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Go for the Moon",
+   "lines": [
+    "Apollo 8 was planned as a test in Earth orbit;",
+    [
+     "in August 1968, NASA made a daring change: go to the Moon;",
+     "but in August nineteen sixty-eight, NASA made a daring change: go around the Moon;"
+    ],
+    [
+     "on December 21, Borman, Lovell and Bill Anders lifted off,",
+     "on December twenty-first, Borman, Lovell and Bill Anders lifted off from Florida,"
+    ],
+    [
+     "the first people ever to ride a Saturn V rocket;",
+     "the first people ever to ride a Saturn Five rocket;"
+    ],
+    "hours later, they left Earth orbit behind,",
+    "the first humans ever to head for another world."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Earth → Moon",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "August 1968",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Saturn V lifts off, Dec 21, 1968"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Around the Moon",
+   "lines": [
+    "Three days later, on Christmas Eve, they reached the Moon,",
+    "the first humans to see its far side with their own eyes;",
+    [
+     "Bill Anders photographed the Earth rising: Earthrise;",
+     "then Bill Anders photographed the Earth rising over the Moon: Earthrise;"
+    ],
+    [
+     "Borman said Earth was the only thing out there with colour,",
+     "Borman said the Earth was the only thing out there with any colour,"
+    ],
+    "so small, you could hide it behind your thumb."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Apollo 8 circles the Moon"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Earthrise",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "December 24, 1968",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  A message from the Moon",
+   "lines": [
+    "That night, they spoke on live TV from lunar orbit;",
+    "the crew read the first verses of the Book of Genesis;",
+    "and Borman closed: Good night, good luck, a Merry Christmas,",
+    "and God bless all of you, all of you on the good Earth;",
+    "about a billion people were watching or listening;",
+    [
+     "on December 27, they splashed down safely in the Pacific.",
+     "on December twenty-seventh, they splashed down safely in the Pacific."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Christmas Eve 1968: the Moon on TV"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1 billion",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "people tuned in",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  The good Earth",
+   "lines": [
+    [
+     "Seven months later, Apollo 11 landed on the Moon;",
+     "Seven months later, Apollo Eleven landed on the Moon;"
+    ],
+    [
+     "Frank Borman died in 2023, at the age of ninety-five.",
+     "Frank Borman died in twenty twenty-three, at the age of ninety-five."
+    ],
+    "If you saw Earth from the Moon, what would you say first?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "July 1969",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Apollo 11 lands",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If you saw Earth from the Moon,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "what would you say first?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 21, we remember Frank Borman.",
+     "and on December twenty-first, we remember Frank Borman."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Borman",
+    "years": "1928 – 2023"
+   }
+  }
+ ]
+}

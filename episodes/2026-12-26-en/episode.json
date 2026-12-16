@@ -1,0 +1,474 @@
+{
+ "date": "2026-12-26",
+ "mmdd": "12.26",
+ "lang": "en",
+ "person": "Charles Babbage",
+ "event": "born (1791, London, England)",
+ "title": "Charles Babbage: A Computer in the Age of Steam | 235 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "He designed a computer in the age of steam.",
+    [
+     "Who changed the world today? December 26.",
+     "Who changed the world today? December twenty-sixth."
+    ],
+    [
+     "235 years ago today, on December 26, 1791,",
+     "Two hundred and thirty-five years ago today, on December twenty-sixth, seventeen ninety-one,"
+    ],
+    "a boy was born in London who dreamed of thinking with gears,",
+    "and who is now called the father of the computer:",
+    "Charles Babbage."
+   ],
+   "data": {
+    "hook": "A computer in\nthe age of steam",
+    "sub": "1791  ──  2026",
+    "sub_at": 2,
+    "name": "Babbage",
+    "name_years": "Charles Babbage · 1791 – 1871",
+    "name_at": 5,
+    "image": "opening.png",
+    "image_shift": 0.38,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  Tables full of errors",
+   "lines": [
+    [
+     "Ships and astronomers relied on tables worked out by hand;",
+     "In his day, ships and astronomers relied on tables of numbers worked out by hand;"
+    ],
+    [
+     "In 1821, checking such tables with his friend John Herschel,",
+     "In eighteen twenty-one, checking such tables with his friend John Herschel,"
+    ],
+    "Babbage found one mistake after another,",
+    "and wished the sums had been done by steam;",
+    "Herschel answered that it was quite possible."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "By hand",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Every number in the tables",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Checking tables by hand, 1821"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Steam!",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "A machine to do the sums",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  The Difference Engine",
+   "lines": [
+    [
+     "By 1822 he had a small working model,",
+     "By eighteen twenty-two he had a small working model,"
+    ],
+    "and the government agreed to pay for a full engine;",
+    "Its engineer, Joseph Clement, made the brass parts by hand;",
+    [
+     "in 1832, one seventh was built, and it worked perfectly;",
+     "in eighteen thirty-two, one seventh of it was assembled, and it worked perfectly;"
+    ],
+    [
+     "But in 1833 the work stopped,",
+     "But in eighteen thirty-three the work stopped,"
+    ],
+    [
+     "after the government had spent over £17,000.",
+     "after the government had spent more than seventeen thousand pounds."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1822",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "A working model",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Joseph Clement's workshop"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1833",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Work stops",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  The Analytical Engine",
+   "lines": [
+    [
+     "In 1834 he dreamed bigger: an engine for any calculation,",
+     "In eighteen thirty-four he dreamed bigger: an Analytical Engine for any calculation,"
+    ],
+    [
+     "programmed with punched cards from the Jacquard loom;",
+     "programmed with punched cards borrowed from the Jacquard loom;"
+    ],
+    "Its Store held the numbers, and its Mill worked on them;",
+    "today we call them memory and processor, a century early."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1834",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "The Analytical Engine",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Punched cards of a Jacquard loom"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "cards",
+        "cards": [
+         {
+          "head": "Store",
+          "sub": "memory"
+         },
+         {
+          "head": "Mill",
+          "sub": "processor"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Ada's notes",
+   "lines": [
+    [
+     "Young mathematician Ada Lovelace understood it as well;",
+     "The young mathematician Ada Lovelace understood it as well as he did;"
+    ],
+    [
+     "In 1843 she published long notes on the engine,",
+     "In eighteen forty-three she published long notes on the engine,"
+    ],
+    "showing step by step how it could compute a series of numbers;",
+    "it is often called the first computer program;",
+    [
+     "She even imagined such a machine composing music.",
+     "She even imagined that such a machine might one day compose music."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Ada",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Ada Lovelace",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Ada Lovelace's notes, 1843"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "Program #1",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Note G, 1843",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Music?",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "A machine that creates",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  A century late",
+   "lines": [
+    [
+     "His later Difference Engine No. 2 had 8,000 parts,",
+     "His later design, Difference Engine Number Two, had eight thousand parts,"
+    ],
+    [
+     "but he died in 1871, at 79, with no great machine finished.",
+     "but he died in eighteen seventy-one, at seventy-nine, with no great machine finished;"
+    ],
+    [
+     "In 1991, for his two hundredth birthday,",
+     "In nineteen ninety-one, for his two hundredth birthday,"
+    ],
+    "London's Science Museum built it from his drawings:",
+    "five tons of gears, and it worked."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "8,000",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "parts on paper",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "1871",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Never finished",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Difference Engine No. 2, 1991"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  His legacy",
+   "lines": [
+    [
+     "Every phone still has his Store and Mill, in silicon, not brass.",
+     "Every phone and laptop still has his Store and his Mill, in silicon instead of brass."
+    ],
+    [
+     "Would you keep going if the world needed 100 years to catch up?",
+     "Would you keep going if the world needed a hundred years to catch up?"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Store + Mill",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Inside every computer",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "Would you keep going if the world",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 1
+       },
+       {
+        "text": "needed 100 years to catch up?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 1
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 26, we remember Charles Babbage.",
+     "and on December twenty-sixth, we remember Charles Babbage."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Babbage",
+    "years": "1791 – 1871"
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+Title: Charles Babbage: A Computer in the Age of Steam | 235 Years Ago
+
+Charles Babbage was born in London on December 26, 1791. Two centuries before smartphones, he dreamed of a machine that could think in numbers, and today he is often called the father of the computer.
+
+In his day, ships and astronomers depended on printed tables of numbers, and every number was worked out by hand by people called "computers". In 1821, while checking such tables with his friend John Herschel, Babbage found one error after another. He wished the calculations had been done by steam, and Herschel answered that it was quite possible.
+
+By 1822 Babbage had a small working model of a calculating machine, the Difference Engine, and the British government agreed to fund a full-size version. The engineer Joseph Clement made its brass parts by hand; the finished engine would have needed about 25,000 of them. In 1832 a piece about one seventh of the machine was assembled, and it worked perfectly. But in 1833 the work stopped after a dispute with Clement, when the government had already spent more than 17,000 pounds.
+
+In 1834 Babbage dreamed even bigger: the Analytical Engine, a machine that could carry out any calculation it was given. It would be programmed with punched cards borrowed from the Jacquard loom. Its "Store" held the numbers and its "Mill" worked on them, the same plan as the memory and processor of a modern computer, about a century early. It was never built.
+
+The young mathematician Ada Lovelace understood the idea as well as he did. In 1843 she published a translation of an article about the engine, with notes of her own that were much longer than the article. One of them showed, step by step, how the engine could compute a series of numbers (the Bernoulli numbers), and it is often called the first computer program. She even imagined that such a machine might one day compose music.
+
+From 1847 Babbage drew a simpler design, Difference Engine No. 2, with about 8,000 parts. He died in London on October 18, 1871, at 79, without seeing any of his great machines finished. In 1991, for the 200th anniversary of his birth, the Science Museum in London built Difference Engine No. 2 from his drawings: five tons of gears, and it worked.
+
+Today every phone and laptop has a memory and a processor and runs a program: Babbage's Store and Mill, made of silicon instead of brass.
+
+Our question for you: Would you keep going if the world needed 100 years to catch up?
+
+Tell us your answer in the comments.
+
+The narration is an AI voice, and this video was made with the help of AI. If you spot a mistake, please let us know in the comments.
+
+#OnThisDay #WhoChangedTheWorldToday #CharlesBabbage #AdaLovelace #ComputerHistory #Mathematics

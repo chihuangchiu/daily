@@ -1,0 +1,514 @@
+{
+ "date": "2026-12-27",
+ "mmdd": "12.27",
+ "lang": "de",
+ "person": "Johannes Kepler",
+ "event": "Geburtstag (1571, Weil der Stadt)",
+ "title": "Johannes Kepler: Die Planeten laufen nicht im Kreis",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Er bewies: Die Planeten laufen nicht im Kreis.",
+    [
+     "Wer hat heute die Welt verändert? Der 27. Dezember.",
+     "Wer hat heute die Welt verändert? Der siebenundzwanzigste Dezember."
+    ],
+    [
+     "Heute vor 455 Jahren kam in Weil der Stadt ein Junge zur Welt:",
+     "Heute vor vierhundertfünfundfünfzig Jahren kam in Weil der Stadt ein Junge zur Welt:"
+    ],
+    [
+     "Johannes Kepler, arm und mit schwachen Augen.",
+     "Johannes Kepler, aus armer Familie, mit schwachen Augen."
+    ]
+   ],
+   "data": {
+    "hook": "Die Planeten laufen\nnicht im Kreis",
+    "sub": "1571  ──  2026",
+    "sub_at": 2,
+    "name": "Kepler",
+    "name_years": "Johannes Kepler · 1571 – 1630",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.4,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Der große Komet",
+   "lines": [
+    [
+     "Mit sechs Jahren stieg er mit der Mutter auf einen Hügel",
+     "Als er sechs war, stieg seine Mutter mit ihm auf einen Hügel"
+    ],
+    [
+     "und sah den großen Kometen von 1577.",
+     "und zeigte ihm den großen Kometen von fünfzehnhundertsiebenundsiebzig;"
+    ],
+    [
+     "Die Pocken schwächten früh seine Augen.",
+     "Die Pocken hatten seine Augen geschwächt;"
+    ],
+    [
+     "In Tübingen lernte er von Michael Maestlin,",
+     "In Tübingen lernte er bei Michael Maestlin,"
+    ],
+    "dass die Erde um die Sonne kreist, wie Kopernikus lehrte."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Der große Komet von 1577"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Tübingen",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "Kopernikus: Sonne im Zentrum",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Das Weltgeheimnis",
+   "lines": [
+    [
+     "1594 wurde er Mathematiklehrer in Graz.",
+     "Fünfzehnhundertvierundneunzig wurde er Mathematiklehrer in Graz;"
+    ],
+    [
+     "Er glaubte, die Welt folge einem geometrischen Plan,",
+     "Er glaubte, die Welt folge einem geometrischen Plan,"
+    ],
+    [
+     "und schachtelte die fünf regelmäßigen Körper ineinander.",
+     "und schachtelte die fünf regelmäßigen Körper ineinander;"
+    ],
+    [
+     "1596 erschien sein Buch: Das Weltgeheimnis,",
+     "Fünfzehnhundertsechsundneunzig erschien sein Buch: Das Weltgeheimnis,"
+    ],
+    "die erste gedruckte Verteidigung des Kopernikus."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Graz",
+        "style": "huge",
+        "color": "red",
+        "size": 130
+       },
+       {
+        "text": "Mathematiklehrer",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Ein Modell des Himmels, Graz"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1596",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "für Kopernikus",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Tycho Brahes Schatz",
+   "lines": [
+    [
+     "1600 musste er Graz verlassen, weil er Protestant war.",
+     "Sechzehnhundert musste er Graz verlassen, weil er Protestant war;"
+    ],
+    [
+     "Er ging nach Prag, zu Tycho Brahe.",
+     "Er ging nach Prag, zu Tycho Brahe;"
+    ],
+    [
+     "Tycho hatte die Planeten genauer vermessen als jeder vor ihm.",
+     "Tycho hatte die Planeten genauer vermessen als jeder vor ihm;"
+    ],
+    [
+     "Als Tycho 1601 starb, erbte Kepler seine Daten",
+     "Als Tycho sechzehnhunderteins starb, erbte Kepler seine Beobachtungen"
+    ],
+    "und wurde kaiserlicher Mathematiker."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1600",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "vertrieben",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Bei Tycho Brahe, Prag 1600"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Kaiserlicher",
+        "style": "huge",
+        "color": "red",
+        "size": 90
+       },
+       {
+        "text": "Mathematiker",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Kein Kreis, eine Ellipse",
+   "lines": [
+    [
+     "Am schwersten war der Mars: Er passte in keinen Kreis.",
+     "Am schwierigsten war der Mars: Seine Bahn passte in keinen Kreis;"
+    ],
+    [
+     "Jahrelang rechnete Kepler, alles von Hand.",
+     "Jahrelang rechnete Kepler, alles von Hand;"
+    ],
+    [
+     "Die Lösung: Die Bahn ist eine Ellipse.",
+     "Die Lösung: Die Bahn ist eine Ellipse, mit der Sonne in einem Brennpunkt;"
+    ],
+    [
+     "Nahe der Sonne läuft ein Planet schneller.",
+     "Und nahe der Sonne läuft ein Planet schneller;"
+    ],
+    [
+     "1609 erschien das in Astronomia Nova,",
+     "Sechzehnhundertneun erschien das in Astronomia Nova,"
+    ],
+    [
+     "1619 folgte sein drittes Gesetz.",
+     "sechzehnhundertneunzehn folgte sein drittes Gesetz."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Mars",
+        "style": "huge",
+        "color": "red",
+        "size": 130
+       },
+       {
+        "text": "kein Kreis passt",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Die Bahnen sind Ellipsen"
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "3",
+        "style": "huge",
+        "color": "red",
+        "size": 160
+       },
+       {
+        "text": "Gesetze der Planeten",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Er rettete seine Mutter",
+   "lines": [
+    [
+     "Dann wurde seine Mutter als Hexe angeklagt.",
+     "Doch dann wurde seine Mutter Katharina als Hexe angeklagt;"
+    ],
+    [
+     "1620 kam sie ins Gefängnis, rund 14 Monate in Ketten.",
+     "Sechzehnhundertzwanzig kam sie ins Gefängnis, vierzehn Monate in Ketten;"
+    ],
+    [
+     "Kepler übernahm selbst ihre Verteidigung",
+     "Kepler übernahm selbst ihre Verteidigung"
+    ],
+    [
+     "und schrieb eine Schrift von 128 Seiten.",
+     "und schrieb eine Schrift von hundertachtundzwanzig Seiten;"
+    ],
+    [
+     "Man drohte mit Folter; sie gestand nichts.",
+     "Man zeigte ihr die Folterwerkzeuge, doch sie gestand nichts;"
+    ],
+    [
+     "Im Oktober 1621 kam sie frei.",
+     "Im Oktober sechzehnhunderteinundzwanzig kam sie frei."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Hexe?",
+        "style": "huge",
+        "color": "red",
+        "size": 130
+       },
+       {
+        "text": "Katharina Kepler",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "128",
+        "style": "huge",
+        "color": "red",
+        "size": 150
+       },
+       {
+        "text": "Seiten Verteidigung",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "frei",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Oktober 1621",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Sein Vermächtnis",
+   "lines": [
+    [
+     "1630 starb Kepler auf einer Reise in Regensburg.",
+     "Sechzehnhundertdreißig starb Kepler auf einer Reise in Regensburg;"
+    ],
+    [
+     "Später erklärte Newton seine Gesetze mit der Schwerkraft.",
+     "Später erklärte Isaac Newton seine Gesetze mit der Schwerkraft;"
+    ],
+    [
+     "Das NASA-Teleskop Kepler fand über 2.600 ferne Planeten.",
+     "Das NASA-Teleskop Kepler fand über zweitausendsechshundert ferne Planeten;"
+    ],
+    "Würdest du widersprechen, wenn alle etwas anderes glauben?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1630",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Regensburg",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Newton",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "Schwerkraft",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Das Kepler-Teleskop der NASA"
+       },
+       {
+        "text": "über 2.600 Planeten",
+        "style": "mid"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Würdest du widersprechen,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "wenn alle etwas anderes glauben?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 27. Dezember erinnern wir an Johannes Kepler.",
+     "und am siebenundzwanzigsten Dezember erinnern wir an Johannes Kepler."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Kepler",
+    "years": "1571 – 1630"
+   }
+  }
+ ]
+}

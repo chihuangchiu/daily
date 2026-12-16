@@ -64,3 +64,4 @@
 | 2026-12-20 | Carl Sagan | muerte (1996, Seattle, Washington, EE. UU.) |
 | 2026-12-21 | Frank Borman | lanzamiento del Apolo 8, primeros humanos en salir de la órbita terrestre (1968, Cabo Kennedy, Florida) |
 | 2026-12-22 | Srinivasa Ramanujan | nacimiento (1887, Erode, India) |
+| 2026-12-23 | John Bardeen | primer transistor demostrado en los Laboratorios Bell (1947, Murray Hill, Nueva Jersey) |

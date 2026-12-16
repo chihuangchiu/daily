@@ -1,0 +1,388 @@
+{
+ "date": "2026-12-24",
+ "mmdd": "12.24",
+ "lang": "es",
+ "person": "Franz Xaver Gruber y Joseph Mohr",
+ "event": "estreno de Noche de paz (1818, Oberndorf, Austria)",
+ "title": "Noche de paz: la canción de una sola tarde | Hace 208 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Una canción escrita en una tarde, cantada durante dos siglos.",
+    [
+     "¿Quién cambió el mundo hoy? 24 de diciembre.",
+     "¿Quién cambió el mundo hoy? Veinticuatro de diciembre."
+    ],
+    [
+     "Hace 208 años, en Oberndorf, cerca de Salzburgo,",
+     "Hace doscientos ocho años, en Oberndorf, cerca de Salzburgo,"
+    ],
+    "un maestro de pueblo y un joven sacerdote estrenaron una canción,",
+    "se llamaba Noche de paz, y su música era de Franz Xaver Gruber."
+   ],
+   "data": {
+    "hook": "Escrita en una tarde,\ncantada dos siglos",
+    "sub": "1818  ──  2026",
+    "sub_at": 2,
+    "name": "Gruber",
+    "name_years": "Franz Xaver Gruber · 1787 – 1863",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.32,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Un poema guardado",
+   "lines": [
+    [
+     "En 1816, un joven sacerdote llamado Joseph Mohr,",
+     "En mil ochocientos dieciséis, un joven sacerdote llamado Joseph Mohr,"
+    ],
+    "era vicario en Mariapfarr, un pueblo nevado de los Alpes,",
+    [
+     "allí escribió un poema de seis estrofas: Stille Nacht,",
+     "allí escribió un poema de seis estrofas: Stille Nacht, Noche de paz,"
+    ],
+    "y lo dejó guardado durante dos años."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1816",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Joseph Mohr, el poeta",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Mariapfarr, 1816"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  El maestro del pueblo",
+   "lines": [
+    [
+     "Gruber nació en 1787, hijo de un tejedor de lino,",
+     "Gruber nació en mil setecientos ochenta y siete, hijo de un tejedor de lino,"
+    ],
+    "luego fue maestro y organista en Arnsdorf,",
+    "y también tocaba el órgano en San Nicolás de Oberndorf.",
+    [
+     "En la Nochebuena de 1818, Mohr le llevó su poema,",
+     "En la Nochebuena de mil ochocientos dieciocho, Mohr le llevó su poema,"
+    ],
+    "y le pidió una melodía para dos voces y guitarra,",
+    "Gruber la compuso en una sola tarde."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1787",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Hijo de un tejedor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Arnsdorf",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Maestro y organista",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "La escuela de Arnsdorf"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  La primera vez",
+   "lines": [
+    "Esa noche, en la misa de Nochebuena,",
+    "Mohr cantó de tenor con la guitarra, y Gruber cantó de bajo,",
+    "y el coro repetía los últimos versos de cada estrofa.",
+    "Más tarde nació la leyenda de un órgano roto,",
+    "pero los historiadores dicen que es inventada."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "San Nicolás, Nochebuena de 1818"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "¿Órgano roto?",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Una leyenda posterior",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Fuera del valle",
+   "lines": [
+    "El organero Karl Mauracher llevó la canción al Tirol,",
+    "y familias de cantantes tiroleses, como los Strasser y los Rainer,",
+    "la llevaron de pueblo en pueblo,",
+    [
+     "en 1839, los Rainer la cantaron en Nueva York.",
+     "en mil ochocientos treinta y nueve, los Rainer la cantaron en Nueva York."
+    ],
+    "Con el tiempo, muchos la creían obra de Haydn,",
+    [
+     "en 1854, Gruber escribió la verdadera historia de la canción.",
+     "en mil ochocientos cincuenta y cuatro, Gruber escribió la verdadera historia de la canción."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Cantantes tiroleses de gira"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "1839",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Nueva York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1854",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "La historia verdadera",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Una noche sin guerra",
+   "lines": [
+    [
+     "En la Nochebuena de 1914, en plena Primera Guerra Mundial,",
+     "En la Nochebuena de mil novecientos catorce, en plena Primera Guerra Mundial,"
+    ],
+    "los soldados alemanes cantaron Stille Nacht en las trincheras,",
+    "los británicos conocían la melodía y respondieron en inglés,",
+    "y hombres de los dos bandos se encontraron en tierra de nadie."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Frente occidental, 1914"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Una canción para todos",
+   "lines": [
+    [
+     "Hoy, Noche de paz se canta en unos 300 idiomas y dialectos,",
+     "Hoy, Noche de paz se canta en unos trescientos idiomas y dialectos,"
+    ],
+    [
+     "en 2011, entró en la lista austriaca de patrimonio inmaterial,",
+     "en dos mil once, entró en la lista austriaca de patrimonio inmaterial de la UNESCO,"
+    ],
+    [
+     "Mohr murió en 1848 y Gruber en 1863,",
+     "Mohr murió en mil ochocientos cuarenta y ocho, y Gruber en mil ochocientos sesenta y tres,"
+    ],
+    "sin saber hasta dónde llegaría su canción.",
+    "Si pudieras regalarle al mundo una canción, ¿qué diría?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "300",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Idiomas y dialectos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "1863",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Hallein, Austria",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si pudieras regalarle al mundo",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "una canción, ¿qué diría?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 24 de diciembre, recordamos a Gruber y a Mohr.",
+     "y este veinticuatro de diciembre, recordamos a Franz Xaver Gruber y a Joseph Mohr."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Gruber",
+    "years": "1787 – 1863"
+   }
+  }
+ ]
+}

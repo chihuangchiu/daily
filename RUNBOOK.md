@@ -311,6 +311,19 @@ same time as the Japanese YouTube post (Tokyo 07:00; slots.py lists it as "ja YT
   Accent respellings in spoken text ("Klé", "Klê") were read aloud as "con acento agudo" / "acento circunflexo": write names plainly.
   The CJK/Latin fonts lack "ł": show "Bialystok" on screen. ja date 「十二月二十日」 was heard as 12月8日; 「十二月はつか」 fixed it.
   Reusing an already-checked subscribe-line chunk from an earlier episode of the same language saved a call every time.
+- **2026-12-16 weekly run, 12/21–12/27 (黃土水 zh + Apollo 8/Borman world, Ramanujan, Bardeen/transistor, Silent Night (Gruber & Mohr),
+  Clara Barton, Babbage, Kepler; 42 videos, ALL Gemini, 8 MiniMax clips all first try, NT$120).** Orchestration: 8 parallel asset forks
+  (~20 min), then video forks — 4 per round at first, then one whole day (6 forks) per round (~25–35 min per day). One shared build slot
+  (2-CPU / 7 GB container; /tmp/claude-0/s/build_slot.sh, single lockdir, stale after 15 min) kept builds from starving each other.
+  Helpers recreated this run in /tmp/claude-0/s: post.py, media_upload.sh / media_remove.sh (blob-less sparse clone of media, commit-SHA
+  raw URL), lock.sh (media/git lockdirs), asr1.py. Gemini "concurrency limit" with 4–6 forks: waves of 4–15 min, always cleared.
+  Measured (scene-joined chunks, short styles; zh fast body style): zh 745–785 spoken chars → 161.0–169.9 s (≈0.216 s/char, aim ~760);
+  en 2133–2191 → 162.6–170.6 s (aim ~2150); es 2217–2280 → 163.5–170.1 s (aim ~2220); pt 2095–2188 → 162.8–169.5 s
+  (2178–2200 → 172–175 s: aim ~2110); ja 993–1057 → 160.4–170.0 s (1052 → 177.5 s once: spread is large, aim ~1020);
+  de 2099–2287 → 163.1–169.2 s (2258 → 178.7 s once, 2141 → 158.3 s once: aim ~2170, re-measure after synthesis).
+  pt short date/question chunks were said twice twice (caught by halves.sh; "Narradora calma e calorosa." fixed them); pt hook/date came
+  out slow once (5–6 s) and a "ritmo rápido" style fixed it; ja chunk endings cut off twice (「落ち着いた温かいナレーター。はっきり、最後まで読む。」 fixed).
+  Commons served no Clara Barton file to Image MCP (4 names, non-200); the Library of Congress copy of the 1904 Purdy photo worked.
 - A subtitle-only fix (spoken text unchanged) can be patched in both episode.json and timeline.json without
   re-running narrate.py.
 

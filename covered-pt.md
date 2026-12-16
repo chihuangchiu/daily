@@ -64,3 +64,4 @@
 | 2026-12-20 | Carl Sagan | morte (1996, Seattle, EUA) |
 | 2026-12-21 | Frank Borman | lançamento da Apollo 8 (1968, Cabo Kennedy, Flórida, EUA) |
 | 2026-12-22 | Srinivasa Ramanujan | nascimento (1887, Erode, Índia) |
+| 2026-12-23 | John Bardeen | primeira demonstração do transistor (1947, Laboratórios Bell, Nova Jersey, EUA) |

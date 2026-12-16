@@ -1,0 +1,466 @@
+{
+ "date": "2026-12-23",
+ "mmdd": "12.23",
+ "lang": "pt",
+ "person": "John Bardeen",
+ "event": "primeira demonstração do transistor (1947, Laboratórios Bell, Nova Jersey, EUA)",
+ "title": "John Bardeen: o transistor que mudou tudo | Há 79 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Tudo no seu celular começou neste dia.",
+    [
+     "Quem mudou o mundo hoje? 23 de dezembro.",
+     "Quem mudou o mundo hoje? Vinte e três de dezembro."
+    ],
+    [
+     "Há 79 anos, nos Laboratórios Bell, em Nova Jersey,",
+     "Há setenta e nove anos, nos Laboratórios Bell, em Nova Jersey,"
+    ],
+    [
+     "um físico mostrou aos chefes um aparelho minúsculo:",
+     "um físico tranquilo mostrou aos chefes um aparelho minúsculo:"
+    ],
+    "o primeiro transistor, de John Bardeen e Walter Brattain."
+   ],
+   "data": {
+    "hook": "Tudo no seu celular\ncomeçou neste dia",
+    "sub": "1947  ──  2026",
+    "sub_at": 2,
+    "name": "Bardeen",
+    "name_years": "John Bardeen · 1908 – 1991",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.35,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Universitário aos 15",
+   "lines": [
+    [
+     "Nasceu em Madison, nos Estados Unidos, em 1908;",
+     "Ele nasceu em Madison, nos Estados Unidos, em mil novecentos e oito;"
+    ],
+    [
+     "aos 15 anos, já entrava na Universidade de Wisconsin;",
+     "aos quinze anos, já entrava na Universidade de Wisconsin;"
+    ],
+    "estudou engenharia elétrica e trabalhou procurando petróleo;",
+    [
+     "doutorado em Princeton; em 1945, os Laboratórios Bell.",
+     "fez doutorado em Princeton, e em mil novecentos e quarenta e cinco entrou nos Laboratórios Bell."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Universidade de Wisconsin, anos 1920"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "15 anos",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "na universidade",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Bell Labs",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "1945",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  O problema das válvulas",
+   "lines": [
+    [
+     "Telefones, rádios e computadores usavam válvulas;",
+     "Telefones, rádios e os primeiros computadores usavam válvulas;"
+    ],
+    "grandes, quentes, frágeis, e demoravam para aquecer;",
+    "a Bell queria uma peça sólida que amplificasse o sinal;",
+    "Bardeen era o teórico; Brattain, o mestre dos experimentos."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Salas cheias de válvulas, anos 1940"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Sólido",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "pequeno e sem aquecer",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "cards",
+        "cards": [
+         {
+          "head": "Bardeen",
+          "sub": "Teoria"
+         },
+         {
+          "head": "Brattain",
+          "sub": "Experimentos",
+          "color": "red"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Ouro e germânio",
+   "lines": [
+    "Brattain envolveu uma cunha de plástico numa fita de ouro;",
+    [
+     "cortou o ouro na ponta: dois contatos quase colados;",
+     "cortou o ouro na ponta com uma lâmina: dois contatos quase colados;"
+    ],
+    "e apertou a cunha contra um cristal de germânio;",
+    [
+     "em 16/12/1947, o sinal saiu mais forte do que entrou.",
+     "em dezesseis de dezembro de mil novecentos e quarenta e sete, o sinal saiu mais forte do que entrou."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Ouro, cunha de plástico e germânio"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Germânio",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "um cristal puro",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "16.12.1947",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "o sinal cresceu",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Antes do Natal",
+   "lines": [
+    [
+     "Uma semana depois, em 23 de dezembro, chamaram os chefes;",
+     "Uma semana depois, em vinte e três de dezembro, chamaram os chefes;"
+    ],
+    [
+     "ligavam o aparelho no som, e a voz ficava mais alta;",
+     "ligavam o aparelho num circuito de som, e a voz ficava mais alta;"
+    ],
+    [
+     "em 1948, ganhou um nome: transistor;",
+     "em mil novecentos e quarenta e oito, ele ganhou um nome: transistor;"
+    ],
+    [
+     "e, em 1954, chegou o rádio de bolso.",
+     "e, em mil novecentos e cinquenta e quatro, chegou o rádio de bolso."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Laboratórios Bell, 23/12/1947"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Transistor",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "o nome, em 1948",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1954",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "o rádio de bolso",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Dois prêmios Nobel",
+   "lines": [
+    [
+     "Em 1956, Bardeen, Brattain e Shockley ganharam o Nobel;",
+     "Em mil novecentos e cinquenta e seis, Bardeen, Brattain e Shockley ganharam o Nobel de Física;"
+    ],
+    "o rei da Suécia reclamou: ele levou só um dos três filhos;",
+    [
+     "em 1957, em Illinois, explicou a supercondutividade;",
+     "em Illinois, em mil novecentos e cinquenta e sete, explicou a supercondutividade, com Cooper e Schrieffer;"
+    ],
+    [
+     "em 1972, ganhou o segundo Nobel de Física, algo único;",
+     "em mil novecentos e setenta e dois, ganhou o segundo Nobel de Física, algo único na história;"
+    ],
+    "e dessa vez, levou os três filhos."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Cerimônia do Nobel em Estocolmo"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Supercondutividade",
+        "style": "huge",
+        "size": 64,
+        "color": "red"
+       },
+       {
+        "text": "Teoria BCS, 1957",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "2 Nobel",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "1956 e 1972",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Em todo lugar",
+   "lines": [
+    [
+     "Bardeen morreu em 1991, aos 82 anos;",
+     "Bardeen morreu em mil novecentos e noventa e um, aos oitenta e dois anos;"
+    ],
+    [
+     "sabia que era importante, mas nunca imaginou a revolução;",
+     "sabia que o transistor era importante, mas nunca imaginou a revolução;"
+    ],
+    "hoje, computadores e celulares têm bilhões de transistores.",
+    "Sem o transistor, o que faltaria no seu dia?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1991",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "aos 82 anos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Das válvulas aos chips"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Sem o transistor,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "o que faltaria no seu dia?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 23 de dezembro, lembramos de John Bardeen.",
+     "e neste vinte e três de dezembro, lembramos de John Bardeen."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Bardeen",
+    "years": "1908 – 1991"
+   }
+  }
+ ]
+}

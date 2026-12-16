@@ -1,0 +1,406 @@
+{
+ "date": "2026-12-23",
+ "mmdd": "12.23",
+ "lang": "de",
+ "person": "John Bardeen",
+ "event": "Erster Transistor (1947, Bell Labs, New Jersey)",
+ "title": "John Bardeen: Der Tag, an dem jedes Handy begann",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Jedes Handy der Welt begann an diesem Tag.",
+    [
+     "Wer hat heute die Welt verändert? Der 23. Dezember.",
+     "Wer hat heute die Welt verändert? Der dreiundzwanzigste Dezember."
+    ],
+    [
+     "Heute vor 79 Jahren, in den Bell Labs in New Jersey,",
+     "Heute vor neunundsiebzig Jahren, in den Bell Labs in New Jersey,"
+    ],
+    "zeigte ein stiller Physiker seinen Chefs den ersten Transistor:",
+    "John Bardeen."
+   ],
+   "data": {
+    "hook": "Jedes Handy der Welt\nbegann an diesem Tag",
+    "sub": "1947  ──  2026",
+    "sub_at": 2,
+    "name": "Bardeen",
+    "name_years": "John Bardeen · 1908 – 1991",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.35,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Student mit fünfzehn",
+   "lines": [
+    [
+     "Geboren 1908 in Madison, Wisconsin;",
+     "Geboren wurde er neunzehnhundertacht in Madison, Wisconsin;"
+    ],
+    [
+     "schon mit 15 ging er an die Universität,",
+     "schon mit fünfzehn ging er an die Universität,"
+    ],
+    "später suchte er als Geophysiker nach Öl.",
+    "Nach der Promotion in Princeton",
+    [
+     "kam er 1945 zu den Bell Labs.",
+     "kam er neunzehnhundertfünfundvierzig zu den Bell Labs."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Madison",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Wisconsin, 1908",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Universität Wisconsin, 1920er"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1945",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Bell Labs",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Das Problem der Röhren",
+   "lines": [
+    "Damals liefen Telefonnetze, Radios und erste Computer mit Röhren:",
+    "groß, heiß und zerbrechlich, und sie mussten erst warm werden.",
+    "Gesucht war ein Ersatz aus Kristall;",
+    "Bardeen war der Theoretiker,",
+    "und Walter Brattain der Experimentator."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Röhren-Schaltschränke, 1940er"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Kristall",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "statt Röhre",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Theorie",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "+ Experiment",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Gold und Germanium",
+   "lines": [
+    "Brattain wickelte Goldfolie um einen kleinen Kunststoffkeil,",
+    "schlitzte sie an der Spitze mit einer Rasierklinge auf,",
+    "und drückte die zwei Goldspitzen auf ein Stück Germanium.",
+    [
+     "16.12.1947: Das Signal kam stärker heraus als hinein:",
+     "Am sechzehnten Dezember neunzehnhundertsiebenundvierzig kam das Signal stärker heraus, als es hineinging:"
+    ],
+    "Der Kristall verstärkte."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Goldfolie, Kunststoffkeil, Germanium"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "16.12.1947",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Verstärkung!",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Kurz vor Weihnachten",
+   "lines": [
+    [
+     "Am 23. Dezember kamen die Chefs ins Labor.",
+     "Eine Woche später, am dreiundzwanzigsten Dezember, kamen die Chefs ins Labor."
+    ],
+    [
+     "Im Kopfhörer wurde eine Stimme plötzlich lauter.",
+     "Mit Kopfhörern hörten sie, wie eine Stimme plötzlich lauter wurde."
+    ],
+    [
+     "1948 bekam das Bauteil seinen Namen: Transistor;",
+     "Neunzehnhundertachtundvierzig bekam das Bauteil seinen Namen: Transistor;"
+    ],
+    "bald steckte er in Hörgeräten und Radios."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Bell Labs, 23. Dezember 1947"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Transistor",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "1948",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Zweimal Nobel",
+   "lines": [
+    [
+     "1956 erhielt er mit Brattain und Shockley den Physik-Nobelpreis.",
+     "Neunzehnhundertsechsundfünfzig erhielt er mit Brattain und Shockley den Nobelpreis für Physik."
+    ],
+    [
+     "Der König rügte: Nur eins von drei Kindern war dabei;",
+     "In Stockholm rügte ihn der König: Nur eins seiner drei Kinder war dabei;"
+    ],
+    "Bardeen versprach: Beim nächsten Mal bringe ich alle mit.",
+    [
+     "1957 erklärte er mit zwei Kollegen die Supraleitung,",
+     "In Illinois erklärte er neunzehnhundertsiebenundfünfzig mit Cooper und Schrieffer die Supraleitung,"
+    ],
+    [
+     "1972 kam der zweite Nobelpreis, und diesmal alle Kinder mit;",
+     "und neunzehnhundertzweiundsiebzig kam der zweite Nobelpreis, und diesmal alle Kinder mit;"
+    ],
+    "bis heute ist er der Einzige mit zwei Physik-Nobelpreisen."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Nobelpreisfeier in Stockholm"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "BCS",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Supraleitung, 1957",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "2 ×",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Nobelpreis für Physik",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Überall Transistoren",
+   "lines": [
+    [
+     "Bardeen starb 1991 in Boston, mit 82 Jahren.",
+     "Bardeen starb neunzehnhunderteinundneunzig in Boston, mit zweiundachtzig Jahren."
+    ],
+    [
+     "Heute: in jedem Computer, Handy und Satelliten.",
+     "Heute stecken Transistoren in jedem Computer, jedem Handy und jedem Satelliten."
+    ],
+    "Ohne den Transistor: Was würde dir heute fehlen?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Von der Röhre zum Mikrochip"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Ohne den Transistor:",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "Was würde dir heute fehlen?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 23. Dezember erinnern wir an John Bardeen.",
+     "und am dreiundzwanzigsten Dezember erinnern wir an John Bardeen."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Bardeen",
+    "years": "1908 – 1991"
+   }
+  }
+ ]
+}

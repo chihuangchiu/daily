@@ -64,3 +64,4 @@
 | 2026-12-20 | Carl Sagan | gestorben (1996, Seattle, Washington, USA) |
 | 2026-12-21 | Frank Borman (Apollo 8) | Start von Apollo 8, erste Menschen verlassen die Erdumlaufbahn (1968, Cape Kennedy) |
 | 2026-12-22 | Srinivasa Ramanujan | Geburtstag (1887, Erode, Indien) |
+| 2026-12-23 | John Bardeen | erster Transistor vorgeführt (1947, Bell Labs, Murray Hill, New Jersey) |

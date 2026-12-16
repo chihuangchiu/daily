@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-23",
+ "mmdd": "12.23",
+ "lang": "en",
+ "person": "John Bardeen",
+ "event": "first transistor demonstrated (1947, Bell Labs, New Jersey)",
+ "title": "John Bardeen: The Tiny Switch Inside Every Phone | 79 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Every phone on Earth began on this day.",
+    [
+     "Who changed the world today? December 23.",
+     "Who changed the world today? December twenty-third."
+    ],
+    [
+     "79 years ago today, at Bell Labs in New Jersey,",
+     "Seventy-nine years ago today, at Bell Labs in New Jersey,"
+    ],
+    "a quiet physicist showed his bosses a tiny device;",
+    "it was the first transistor, and he was John Bardeen."
+   ],
+   "data": {
+    "hook": "Every phone on Earth\nbegan on this day",
+    "sub": "1947  ──  2026",
+    "sub_at": 2,
+    "name": "Bardeen",
+    "name_years": "John Bardeen · 1908 – 1991",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.35,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A student at fifteen",
+   "lines": [
+    [
+     "He was born in Madison, Wisconsin, in 1908;",
+     "He was born in Madison, Wisconsin, in nineteen oh eight;"
+    ],
+    [
+     "at just 15, he went to college to study engineering;",
+     "at just fifteen, he entered the University of Wisconsin to study engineering;"
+    ],
+    "later he earned a doctorate in physics at Princeton;",
+    [
+     "in 1945, he joined Bell Labs.",
+     "in nineteen forty-five, he joined Bell Labs."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "15",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Age he entered university",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "University of Wisconsin, 1920s"
+       }
+      ],
+      "at": 1,
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1945",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Bell Labs",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  The trouble with tubes",
+   "lines": [
+    [
+     "Phones, radios and early computers ran on vacuum tubes;",
+     "Back then, telephones, radios and the first computers ran on vacuum tubes;"
+    ],
+    [
+     "big, hot, fragile tubes that had to warm up first;",
+     "they were big, hot and fragile, and had to warm up before they worked;"
+    ],
+    "Bell Labs wanted a small, solid replacement;",
+    [
+     "Bardeen did the theory; Walter Brattain, the experiments.",
+     "Bardeen was the theorist; his partner Walter Brattain ran the experiments."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "items": [
+       {
+        "type": "image",
+        "src": "img6.png",
+        "caption": "Racks of vacuum tubes, 1940s"
+       }
+      ],
+      "at": 0,
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Bardeen · theory",
+        "style": "big",
+        "size": 70
+       },
+       {
+        "text": "Brattain · experiments",
+        "style": "big",
+        "size": 60,
+        "color": "red",
+        "at": 3,
+        "delay": 2.0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Gold and germanium",
+   "lines": [
+    [
+     "Guided by Bardeen, Brattain wrapped gold foil on a wedge,",
+     "Guided by Bardeen's theory, Brattain wrapped gold foil around a small plastic wedge,"
+    ],
+    "slit the foil at the tip with a razor blade,",
+    "and pressed the two gold points onto a slab of germanium;",
+    [
+     "on Dec. 16, 1947, the signal came out much stronger.",
+     "on December sixteenth, nineteen forty-seven, the signal came out much stronger than it went in."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Gold foil, a plastic wedge, germanium"
+       }
+      ],
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  A gift before Christmas",
+   "lines": [
+    [
+     "One week later, on December 23, they showed it to the managers;",
+     "One week later, on December twenty-third, they showed it to the managers;"
+    ],
+    "the bosses listened and heard a voice grow louder,",
+    "with no tube, no heat and no warm-up;",
+    [
+     "in 1948, the device got its name: the transistor;",
+     "in nineteen forty-eight, the device got its name: the transistor;"
+    ],
+    "soon it was in hearing aids, and then in pocket radios."
+   ],
+   "data": {
+    "phases": [
+     {
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Bell Labs, December 23, 1947"
+       }
+      ],
+      "at": 0,
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1948",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "“Transistor”",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Two Nobel Prizes",
+   "lines": [
+    [
+     "In 1956, Bardeen, Brattain and Shockley won the Nobel;",
+     "In nineteen fifty-six, Bardeen, Brattain and William Shockley shared the Nobel Prize in Physics;"
+    ],
+    "he brought only one of his three children to Stockholm,",
+    [
+     "the king scolded him; he promised all of them next time;",
+     "the king scolded him, and he promised to bring them all next time;"
+    ],
+    "then, in Illinois, he helped explain superconductivity;",
+    [
+     "in 1972, he won the physics prize again, and he kept his promise;",
+     "in nineteen seventy-two, he won the physics prize again, and he kept his promise;"
+    ],
+    "he is still the only person to win it twice."
+   ],
+   "data": {
+    "phases": [
+     {
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "The Nobel ceremony in Stockholm"
+       }
+      ],
+      "at": 0,
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "2×",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Nobel Prize in Physics",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  The switch in your pocket",
+   "lines": [
+    [
+     "He died in Boston in 1991, at eighty-two;",
+     "He died in Boston in nineteen ninety-one, at eighty-two;"
+    ],
+    [
+     "he never foresaw the revolution it would bring;",
+     "he said he never foresaw the revolution the transistor would bring;"
+    ],
+    "today, countless transistors switch inside every phone and computer;",
+    "Without the transistor, what would your day be missing?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "From vacuum tubes to microchips"
+       }
+      ],
+      "at": 0,
+      "until": 3
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "Without the transistor,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "what would your day be missing?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 23, we remember John Bardeen.",
+     "and on December twenty-third, we remember John Bardeen."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Bardeen",
+    "years": "1908 – 1991"
+   }
+  }
+ ]
+}

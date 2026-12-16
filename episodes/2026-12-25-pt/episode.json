@@ -1,0 +1,460 @@
+{
+ "date": "2026-12-25",
+ "mmdd": "12.25",
+ "lang": "pt",
+ "person": "Clara Barton",
+ "event": "nascimento (1821, Oxford, Massachusetts, EUA)",
+ "title": "Clara Barton: o anjo do campo de batalha | Há 205 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Uma bala atravessou a manga dela, e ela não parou.",
+    [
+     "Quem mudou o mundo hoje? 25 de dezembro.",
+     "Quem mudou o mundo hoje? Vinte e cinco de dezembro."
+    ],
+    [
+     "Há 205 anos, no dia de Natal de 1821,",
+     "Há duzentos e cinco anos, no dia de Natal de mil oitocentos e vinte e um,"
+    ],
+    "nascia nos Estados Unidos uma menina muito tímida:",
+    "Clara Barton, o anjo do campo de batalha."
+   ],
+   "data": {
+    "hook": "Uma bala na manga,\ne ela não parou",
+    "sub": "1821  ──  2026",
+    "sub_at": 2,
+    "name": "Barton",
+    "name_years": "Clara Barton · 1821 – 1912",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.36,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  A menina tímida",
+   "lines": [
+    [
+     "Aos 11 anos, o irmão David caiu do alto do celeiro;",
+     "Aos onze anos, o irmão dela, David, caiu do alto do celeiro;"
+    ],
+    "e Clara cuidou dele, dia após dia, durante dois anos;",
+    [
+     "Professora, em 1852 abriu uma escola gratuita em Bordentown;",
+     "Já professora, em mil oitocentos e cinquenta e dois, abriu uma escola gratuita em Bordentown;"
+    ],
+    [
+     "Mas puseram um homem na direção, com salário dobrado;",
+     "Mas a cidade pôs um homem para dirigi-la, com o dobro do salário dela;"
+    ],
+    "e Clara foi embora."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Cuidando do irmão, aos 11 anos"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "A escola gratuita de Bordentown"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "2×",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "o dobro do salário",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  O anjo do campo de batalha",
+   "lines": [
+    [
+     "Na Guerra Civil, levou suprimentos à frente de batalha;",
+     "Na Guerra Civil, ela juntou suprimentos por conta própria e foi à frente de batalha;"
+    ],
+    [
+     "Em Antietam, em 1862, chegou com uma carroça de suprimentos;",
+     "Em Antietam, em mil oitocentos e sessenta e dois, ela chegou com uma carroça de suprimentos;"
+    ],
+    "os médicos usavam palha de milho como curativo.",
+    [
+     "Dando água a um soldado, uma bala atravessou sua manga",
+     "Enquanto ela dava água a um soldado, uma bala atravessou a manga dela"
+    ],
+    [
+     "e matou o soldado; ela nunca remendou o furo;",
+     "e matou o homem que ela ajudava; ela nunca remendou aquele furo;"
+    ],
+    [
+     "Um cirurgião a chamou de anjo do campo de batalha.",
+     "O cirurgião James Dunn a chamou de o anjo do campo de batalha."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1862",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "rumo à frente de batalha",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Antietam, setembro de 1862"
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Anjo",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "do campo de batalha",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Os desaparecidos",
+   "lines": [
+    "Depois da guerra, milhares de famílias procuravam seus filhos;",
+    [
+     "Com aval de Lincoln, abriu o Escritório dos Desaparecidos;",
+     "Com a permissão de Lincoln, Clara abriu o Escritório dos Soldados Desaparecidos;"
+    ],
+    [
+     "recebeu mais de 63 mil cartas",
+     "recebeu mais de sessenta e três mil cartas"
+    ],
+    [
+     "e ajudou a encontrar mais de 22 mil soldados.",
+     "e ajudou a encontrar mais de vinte e dois mil soldados."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "O Escritório dos Soldados Desaparecidos"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "63.000",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "cartas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "22.000",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "soldados encontrados",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  A Cruz Vermelha",
+   "lines": [
+    [
+     "Em 1869, exausta, foi à Europa descansar,",
+     "Em mil oitocentos e sessenta e nove, exausta, foi à Europa descansar,"
+    ],
+    "e lá conheceu a Cruz Vermelha Internacional, de Genebra;",
+    [
+     "Em 21 de maio de 1881, fundou a Cruz Vermelha Americana,",
+     "Em vinte e um de maio de mil oitocentos e oitenta e um, fundou a Cruz Vermelha Americana,"
+    ],
+    [
+     "aos 59 anos, e foi a sua primeira presidente.",
+     "aos cinquenta e nove anos, e foi a sua primeira presidente."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Genebra",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "a Cruz Vermelha",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "21.05.1881",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Cruz Vermelha Americana",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Também na paz",
+   "lines": [
+    "A Cruz Vermelha passou a socorrer também em desastres naturais;",
+    [
+     "Em 1889, uma enchente devastou a cidade de Johnstown;",
+     "Em mil oitocentos e oitenta e nove, uma enchente devastou a cidade de Johnstown;"
+    ],
+    [
+     "Clara, aos 67 anos, chegou cinco dias depois",
+     "Clara, aos sessenta e sete anos, chegou cinco dias depois"
+    ],
+    "e ficou cinco meses, construindo abrigos;",
+    [
+     "Liderou a Cruz Vermelha por 23 anos.",
+     "Liderou a Cruz Vermelha por vinte e três anos."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Desastres",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "também em tempos de paz",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Socorro em Johnstown, 1889"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "23 anos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "à frente da Cruz Vermelha",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    [
+     "Morreu em abril de 1912, aos 90 anos;",
+     "Ela morreu em abril de mil novecentos e doze, aos noventa anos;"
+    ],
+    "a menina tímida nascida no Natal dedicou a vida a desconhecidos;",
+    "Se houvesse um desastre perto, como você ajudaria?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1912",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "aos 90 anos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Natal",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "uma vida pelos outros",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se houvesse um desastre perto,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "como você ajudaria?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 25 de dezembro, lembramos de Clara Barton.",
+     "e neste vinte e cinco de dezembro, lembramos de Clara Barton."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Clara Barton",
+    "years": "1821 – 1912"
+   }
+  }
+ ]
+}

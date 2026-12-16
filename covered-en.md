@@ -65,3 +65,4 @@
 | 2026-12-21 | Frank Borman (Apollo 8) | Apollo 8 launch, first humans to leave Earth orbit (1968, Cape Kennedy) | no (zh: 黃土水) |
 | 2026-12-22 | Srinivasa Ramanujan | born (1887, Erode, India) | yes |
 | 2026-12-23 | John Bardeen | first transistor demonstrated (1947, Bell Labs, New Jersey) | yes |
+| 2026-12-24 | Franz Xaver Gruber & Joseph Mohr | first performance of "Silent Night" (1818, Oberndorf, Austria) | yes |

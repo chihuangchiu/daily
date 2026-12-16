@@ -1,0 +1,428 @@
+{
+ "date": "2026-12-24",
+ "mmdd": "12.24",
+ "lang": "en",
+ "person": "Franz Xaver Gruber & Joseph Mohr",
+ "event": "first performance of \"Silent Night\" (1818, Oberndorf, Austria)",
+ "title": "Silent Night: A Song Written in One Afternoon | 208 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "A song written in one afternoon, sung for two centuries.",
+    [
+     "Who changed the world today? December 24.",
+     "Who changed the world today? December twenty-fourth."
+    ],
+    [
+     "208 years ago tonight, in Oberndorf near Salzburg,",
+     "Two hundred and eight years ago tonight, in Oberndorf near Salzburg,"
+    ],
+    "a village teacher and a young priest sang a brand-new carol:",
+    "Silent Night."
+   ],
+   "data": {
+    "hook": "Written in one afternoon,\nsung for 200 years",
+    "sub": "1818  ──  2026",
+    "sub_at": 2,
+    "name": "Silent Night",
+    "name_years": "Franz Xaver Gruber · Joseph Mohr",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.32,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A poem put away",
+   "lines": [
+    [
+     "It began with a poem, written in 1816;",
+     "It began with a poem, written in eighteen sixteen;"
+    ],
+    "Joseph Mohr, a young priest in the mountain village of Mariapfarr,",
+    "wrote six verses that began: Stille Nacht, Silent Night,",
+    "and then he put them away for two years."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1816",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "A young priest's poem",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Mariapfarr, 1816"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  The village teacher",
+   "lines": [
+    [
+     "Franz Xaver Gruber was born in 1787, the son of a linen weaver;",
+     "Franz Xaver Gruber was born in seventeen eighty-seven, the son of a linen weaver;"
+    ],
+    "he became the teacher and organist in the village of Arnsdorf,",
+    [
+     "and from 1816, also the organist of St. Nicholas Church in Oberndorf,",
+     "and from eighteen sixteen, also the organist of Saint Nicholas Church in Oberndorf,"
+    ],
+    "where Mohr was now the assistant priest.",
+    [
+     "On Christmas Eve 1818, Mohr brought him the poem,",
+     "On Christmas Eve, eighteen eighteen, Mohr brought him the poem,"
+    ],
+    "and asked for a melody for two voices and a guitar;",
+    "Gruber wrote it that same day, in his village schoolhouse."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1787",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "A weaver's son",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Arnsdorf",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Teacher and organist",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "The Arnsdorf schoolhouse"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  The first time",
+   "lines": [
+    [
+     "That night, at Christmas mass in St. Nicholas Church,",
+     "That night, at Christmas mass in Saint Nicholas Church,"
+    ],
+    "Mohr sang the tenor part and played the guitar;",
+    "Gruber sang bass, and the choir echoed the last lines of each verse.",
+    "A famous story says the organ was broken, so they used a guitar;",
+    "historians say that part is most likely a later legend."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "St. Nicholas Church, Christmas Eve 1818"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Legend?",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "The broken organ",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Out of the valley",
+   "lines": [
+    "An organ builder, Karl Mauracher, took the song to the Tyrol;",
+    "Tyrolean singing families, the Strassers and the Rainers,",
+    "carried it across Europe;",
+    [
+     "in 1839, the Rainer family sang it in New York.",
+     "in eighteen thirty-nine, the Rainer family sang it in New York."
+    ],
+    [
+     "But the authors were forgotten; some said Haydn wrote it;",
+     "But the authors were forgotten: some even said Haydn had written it;"
+    ],
+    [
+     "so in 1854, Gruber wrote down the true story of the song.",
+     "so in eighteen fifty-four, Gruber wrote down the true story of the song."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Tyrol",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Karl Mauracher",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Tyrolean singers on tour"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1839",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "New York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1854",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Gruber's own account",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  A truce in the trenches",
+   "lines": [
+    [
+     "On Christmas Eve 1914, in the trenches of the First World War,",
+     "On Christmas Eve, nineteen fourteen, in the trenches of the First World War,"
+    ],
+    "German soldiers began to sing Stille Nacht;",
+    "British soldiers knew the tune, and sang back in English;",
+    "and men from both sides met in no man's land."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Western Front, Christmas Eve 1914"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1914",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "The Christmas truce",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  A song for the world",
+   "lines": [
+    [
+     "Mohr died in 1848, and Gruber in 1863;",
+     "Mohr died in eighteen forty-eight, and Gruber in eighteen sixty-three;"
+    ],
+    [
+     "today it is sung in about 300 languages and dialects,",
+     "today it is sung in about three hundred languages and dialects,"
+    ],
+    [
+     "and in 2011, Austria listed it as intangible cultural heritage.",
+     "and in twenty eleven, Austria listed it as intangible cultural heritage."
+    ],
+    "If you could give the world one song, what would it say?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1818",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "One night, one song",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "300",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "languages and dialects",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If you could give the world one song,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "what would it say?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 24, we remember Gruber and Mohr.",
+     "and on December twenty-fourth, we remember Franz Gruber and Joseph Mohr."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Silent Night",
+    "years": "1818"
+   }
+  }
+ ]
+}

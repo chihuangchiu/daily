@@ -1,0 +1,484 @@
+{
+ "date": "2026-12-25",
+ "mmdd": "12.25",
+ "lang": "en",
+ "person": "Clara Barton",
+ "event": "born (1821, North Oxford, Massachusetts)",
+ "title": "Clara Barton: The Angel of the Battlefield | Born 205 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "A bullet tore through her sleeve. She kept going.",
+    [
+     "Who changed the world today? December 25.",
+     "Who changed the world today? December twenty-fifth."
+    ],
+    [
+     "205 years ago today, on Christmas Day 1821,",
+     "Two hundred and five years ago today, on Christmas Day, eighteen twenty-one,"
+    ],
+    "a girl was born in North Oxford, Massachusetts,",
+    "who would found the American Red Cross:",
+    "Clara Barton."
+   ],
+   "data": {
+    "hook": "A bullet tore\nthrough her sleeve",
+    "sub": "1821  ──  2026",
+    "sub_at": 2,
+    "name": "Barton",
+    "name_years": "Clara Barton · 1821 – 1912",
+    "name_at": 5,
+    "image": "opening.png",
+    "image_shift": 0.36,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A shy girl",
+   "lines": [
+    "Clara was a very shy child;",
+    "but at eleven, when her brother David fell from a barn rafter,",
+    "she nursed him for two years;",
+    [
+     "in 1852, she opened Bordentown's first free school.",
+     "in eighteen fifty-two, she opened the first free school in Bordentown, New Jersey."
+    ],
+    "It grew to hundreds of pupils,",
+    "but the town hired a man to run it, at twice her pay;",
+    "so Clara walked away."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Nursing her brother, age 11"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Bordentown's free school, 1852"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "2×",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "A man's salary",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  Angel of the battlefield",
+   "lines": [
+    [
+     "In 1854, she became one of the first women in a federal job;",
+     "In eighteen fifty-four, she became one of the first women in a federal job;"
+    ],
+    [
+     "when the Civil War began in 1861, she gathered supplies herself.",
+     "when the Civil War began in eighteen sixty-one, she gathered supplies herself."
+    ],
+    [
+     "At Antietam, in September 1862,",
+     "At Antietam, in September eighteen sixty-two,"
+    ],
+    "she arrived with a wagon full of supplies;",
+    "as she knelt to give a soldier a drink,",
+    "a bullet passed through her sleeve and killed him;",
+    "she never mended that hole;",
+    "a surgeon called her the angel of the battlefield."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1854",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "A federal job",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "1861",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "The Civil War",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 7,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Antietam, September 1862"
+       }
+      ]
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "Angel",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "of the battlefield",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Finding the missing",
+   "lines": [
+    [
+     "In 1865, with President Lincoln's permission,",
+     "In eighteen sixty-five, with President Lincoln's permission,"
+    ],
+    "she opened the Missing Soldiers Office, at her own expense;",
+    [
+     "more than 63,000 letters poured in,",
+     "more than sixty-three thousand letters poured in,"
+    ],
+    [
+     "and her office found more than 22,000 missing men.",
+     "and her office found more than twenty-two thousand missing men."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "The Missing Soldiers Office"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "63,000",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "letters",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "22,000",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "missing men found",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  The Red Cross",
+   "lines": [
+    [
+     "Worn out, she went to Europe in 1869 to rest,",
+     "Worn out, she went to Europe in eighteen sixty-nine to rest,"
+    ],
+    "and there she learned about the Red Cross;",
+    [
+     "in 1870, she helped in the Franco-Prussian War.",
+     "in eighteen seventy, she helped in the Franco-Prussian War."
+    ],
+    [
+     "On May 21, 1881, at 59, she founded the American Red Cross.",
+     "On May twenty-first, eighteen eighty-one, at fifty-nine, she founded the American Red Cross."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1869",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Geneva's idea",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "1870",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Franco-Prussian War",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "May 21, 1881",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "American Red Cross",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Not only in war",
+   "lines": [
+    "Her Red Cross helped in disasters, too;",
+    [
+     "after the 1889 Johnstown flood, she arrived at 67,",
+     "after the eighteen eighty-nine Johnstown flood, she arrived at sixty-seven,"
+    ],
+    "and stayed five months, building shelters for the homeless;",
+    [
+     "she led the Red Cross for 23 years, until 1904.",
+     "she led the Red Cross for twenty-three years, until nineteen oh four."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Disasters",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "in peacetime too",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Johnstown Flood relief, 1889"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "23",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "years at the helm",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Her gift",
+   "lines": [
+    [
+     "She died in 1912, at the age of 90;",
+     "She died in nineteen twelve, at the age of ninety;"
+    ],
+    "today, the American Red Cross still answers when disaster strikes;",
+    "born on Christmas Day, she gave her life to helping strangers.",
+    "If disaster struck near you, how would you help?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1912",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Age 90",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Red Cross",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Still answering the call",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If disaster struck near you,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "how would you help?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 25, we remember Clara Barton.",
+     "and on December twenty-fifth, we remember Clara Barton."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Barton",
+    "years": "1821 – 1912"
+   }
+  }
+ ]
+}

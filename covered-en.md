@@ -66,3 +66,4 @@
 | 2026-12-22 | Srinivasa Ramanujan | born (1887, Erode, India) | yes |
 | 2026-12-23 | John Bardeen | first transistor demonstrated (1947, Bell Labs, New Jersey) | yes |
 | 2026-12-24 | Franz Xaver Gruber & Joseph Mohr | first performance of "Silent Night" (1818, Oberndorf, Austria) | yes |
+| 2026-12-25 | Clara Barton | born (1821, Oxford, Massachusetts) | yes |

@@ -1,0 +1,486 @@
+{
+ "date": "2026-12-27",
+ "mmdd": "12.27",
+ "lang": "en",
+ "person": "Johannes Kepler",
+ "event": "born (1571, Weil der Stadt, Germany)",
+ "title": "Johannes Kepler: The Planets Don't Move in Circles | 455 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "He proved the planets don't move in circles.",
+    [
+     "Who changed the world today? December 27.",
+     "Who changed the world today? December twenty-seventh."
+    ],
+    [
+     "455 years ago today, on December 27, 1571,",
+     "Four hundred and fifty-five years ago today, on December twenty-seventh, fifteen seventy-one,"
+    ],
+    "a boy was born in Weil der Stadt, Germany,",
+    "who would find the laws of the planets:",
+    "Johannes Kepler."
+   ],
+   "data": {
+    "hook": "The planets don't\nmove in circles",
+    "sub": "1571  ──  2026",
+    "sub_at": 2,
+    "name": "Kepler",
+    "name_years": "Johannes Kepler · 1571 – 1630",
+    "name_at": 5,
+    "image": "opening.png",
+    "image_shift": 0.4,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A comet and a fever",
+   "lines": [
+    [
+     "In 1577, when he was six, his mother took him up a hill",
+     "In fifteen seventy-seven, when he was six, his mother took him up a hill"
+    ],
+    "to watch a great comet blaze across the sky.",
+    "As a child he caught smallpox, and it left his eyes weak;",
+    "At the University of Tübingen, his teacher Michael Maestlin",
+    [
+     "showed him Copernicus's idea: Earth circles the Sun.",
+     "showed him a bold idea: Copernicus's Earth goes around the Sun."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "The Great Comet of 1577"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Smallpox",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Weak eyes for life",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Sun at the centre",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "The idea of Copernicus",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  The secret of the universe",
+   "lines": [
+    [
+     "In 1594 he became a mathematics teacher in Graz, Austria;",
+     "In fifteen ninety-four he became a mathematics teacher in Graz, in Austria;"
+    ],
+    "and imagined the planets' paths nested around five perfect solids;",
+    [
+     "His 1596 book was the first published defence of Copernicus.",
+     "His book of fifteen ninety-six was the first published defence of Copernicus."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "A model of the heavens, Graz"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1596",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Defending Copernicus",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Tycho's treasure",
+   "lines": [
+    [
+     "In 1600 he was driven out of Graz for his Protestant faith,",
+     "In sixteen hundred he was driven out of Graz for his Protestant faith,"
+    ],
+    [
+     "and went to Prague to work with Tycho Brahe;",
+     "and went to Prague to work with the great star-watcher Tycho Brahe;"
+    ],
+    [
+     "When Tycho died in 1601, Kepler inherited his records,",
+     "When Tycho died in sixteen oh-one, Kepler inherited his records,"
+    ],
+    "and became the emperor's Imperial Mathematician."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1600",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Driven out",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "With Tycho Brahe, Prague 1600"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1601",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Imperial Mathematician",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Not a circle, an ellipse",
+   "lines": [
+    [
+     "For 2,000 years, planets were thought to move in circles;",
+     "For two thousand years, people believed planets moved in perfect circles;"
+    ],
+    [
+     "Kepler tried circle after circle for Mars; nothing fit;",
+     "Kepler tried circle after circle for Mars, but the numbers never quite fit;"
+    ],
+    "After years of calculations, he dared to let the circle go:",
+    "Mars travels on an ellipse, with the Sun off-centre.",
+    [
+     "In 1609 he added a second law: planets speed up near the Sun;",
+     "In sixteen oh-nine he added a second law: planets move faster near the Sun;"
+    ],
+    [
+     "in 1619, a third law linked each planet's year to its distance.",
+     "and in sixteen nineteen, a third law linked each planet's year to its distance."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "2,000 years",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "of perfect circles",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Mars",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "The numbers never fit",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Orbits are ellipses"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "3 laws",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "1609 · 1619",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Saving his mother",
+   "lines": [
+    "Then his own mother, Katharina, was accused of witchcraft;",
+    [
+     "In 1620 she was jailed and chained for fourteen months;",
+     "In sixteen twenty she was jailed and kept in chains for fourteen months;"
+    ],
+    "Kepler took over her defence himself;",
+    "Shown the instruments of torture, she still refused to confess;",
+    [
+     "In October 1621, she walked free.",
+     "In October sixteen twenty-one, she walked free."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Witch?",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "A mother accused",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "14",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "months in chains",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "She refused",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "to confess",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1621",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Free",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  His legacy",
+   "lines": [
+    [
+     "He died in 1630, but his laws lived on;",
+     "He died in sixteen thirty, but his laws lived on;"
+    ],
+    "Isaac Newton later explained them with gravity,",
+    [
+     "and NASA's Kepler telescope found over 2,600 exoplanets.",
+     "and NASA's Kepler space telescope found more than two thousand six hundred planets around other stars."
+    ],
+    "If everyone disagreed with you, would you still speak up?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1630",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "His laws live on",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "NASA's Kepler telescope"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If everyone disagreed with you,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "would you still speak up?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 27, we remember Johannes Kepler.",
+     "and on December twenty-seventh, we remember Johannes Kepler."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Kepler",
+    "years": "1571 – 1630"
+   }
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "date": "2026-12-21",
+ "mmdd": "12.21",
+ "lang": "es",
+ "person": "Frank Borman",
+ "event": "lanzamiento del Apolo 8 (1968, Cabo Kennedy, Florida)",
+ "title": "Frank Borman: los primeros en dejar la Tierra | Hace 58 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Guió a los primeros humanos que dejaron la Tierra.",
+    [
+     "¿Quién cambió el mundo hoy? 21 de diciembre.",
+     "¿Quién cambió el mundo hoy? Veintiuno de diciembre."
+    ],
+    [
+     "Hace 58 años, en Florida, tres hombres esperaban en lo alto",
+     "Hace cincuenta y ocho años, en Florida, tres hombres esperaban en lo alto"
+    ],
+    [
+     "de un gigantesco cohete Saturno V,",
+     "de un gigantesco cohete Saturno cinco,"
+    ],
+    "su comandante se llamaba Frank Borman."
+   ],
+   "data": {
+    "hook": "Guió a los primeros\nque dejaron la Tierra",
+    "sub": "1968  ──  2026",
+    "sub_at": 2,
+    "name": "Borman",
+    "name_years": "Frank Borman · 1928 – 2023",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.34,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Un niño que amaba volar",
+   "lines": [
+    [
+     "Nació en Indiana en 1928 y creció en Arizona,",
+     "Nació en Indiana en mil novecientos veintiocho, y creció en Arizona,"
+    ],
+    "de niño, su padre lo llevó a volar en un viejo biplano,",
+    [
+     "En 1950 se graduó en West Point,",
+     "En mil novecientos cincuenta se graduó en West Point,"
+    ],
+    "fue piloto de caza y piloto de pruebas,",
+    [
+     "y en 1962, la NASA lo eligió como astronauta.",
+     "y en mil novecientos sesenta y dos, la NASA lo eligió como astronauta."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1928",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Indiana · Arizona",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Su primer vuelo, con su padre"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1962",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Astronauta de la NASA",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Dos semanas en una cápsula",
+   "lines": [
+    [
+     "En diciembre de 1965, despegó en la Gemini 7 con Jim Lovell,",
+     "En diciembre de mil novecientos sesenta y cinco, despegó en la Gemini siete con Jim Lovell,"
+    ],
+    [
+     "casi 14 días en una cápsula diminuta,",
+     "pasaron casi catorce días encerrados en una cápsula diminuta,"
+    ],
+    [
+     "y en órbita se reunieron con la Gemini 6:",
+     "y en órbita se reunieron con la Gemini seis:"
+    ],
+    "fue el primer encuentro de dos naves en el espacio,",
+    [
+     "En 1967, un incendio en el Apolo 1 mató a tres astronautas,",
+     "En mil novecientos sesenta y siete, un incendio en el Apolo uno mató a tres astronautas,"
+    ],
+    "Borman investigó el accidente y ayudó a rediseñar la cápsula."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "14 días",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Gemini 7, 1965",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Gemini 6 y 7 en órbita, 1965"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1967",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "El incendio del Apolo 1",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Un cambio audaz",
+   "lines": [
+    [
+     "Su misión, el Apolo 8, iba a quedarse en órbita terrestre,",
+     "Su misión, el Apolo ocho, iba a quedarse en órbita terrestre,"
+    ],
+    [
+     "pero en agosto de 1968, la NASA tomó una decisión audaz:",
+     "pero en agosto de mil novecientos sesenta y ocho, la NASA tomó una decisión audaz:"
+    ],
+    "irían a la Luna, con solo unos meses para prepararse,",
+    [
+     "El 21 de diciembre, a las 7:51 de la mañana, despegaron,",
+     "El veintiuno de diciembre, a las siete y cincuenta y uno de la mañana, despegaron,"
+    ],
+    "y por primera vez, unos humanos salieron de la órbita de la Tierra."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "Agosto 1968",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Destino: la Luna",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Despega el Saturno V, 21/12/1968"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Alrededor de la Luna",
+   "lines": [
+    "Tres días después, en Nochebuena, llegaron a la Luna,",
+    "y fueron los primeros en ver con sus ojos su cara oculta,",
+    "dieron diez vueltas a su alrededor,",
+    "y Bill Anders fotografió la Tierra asomando sobre la Luna,",
+    "Borman contó que la Tierra era lo único con color allá afuera,",
+    "tan pequeña que podía taparla con el pulgar."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "El Apolo 8 orbita la Luna"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "10",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "vueltas a la Luna",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Salida de la Tierra",
+        "style": "huge",
+        "size": 70,
+        "color": "red"
+       },
+       {
+        "text": "Foto de Bill Anders, 1968",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Un mensaje en Nochebuena",
+   "lines": [
+    "Esa noche hablaron por televisión desde la órbita lunar,",
+    "y leyeron los diez primeros versículos del Génesis,",
+    "unos mil millones de personas los escuchaban,",
+    [
+     "Borman dijo: Buenas noches, buena suerte, feliz Navidad,",
+     "Borman se despidió: Buenas noches, buena suerte, feliz Navidad,"
+    ],
+    "y que Dios los bendiga a todos, a todos ustedes en la buena Tierra."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Nochebuena de 1968: la Luna en TV"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1000 millones",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "de espectadores",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  El camino a la Luna",
+   "lines": [
+    [
+     "En julio de 1969, el Apolo 11 llegó a la Luna,",
+     "En julio de mil novecientos sesenta y nueve, el Apolo once llegó a la Luna,"
+    ],
+    "y aquella foto de la Tierra cambió cómo vemos nuestro planeta,",
+    [
+     "y Frank Borman murió en 2023, a los 95 años.",
+     "y Frank Borman murió en dos mil veintitrés, a los noventa y cinco años."
+    ],
+    "Si vieras la Tierra desde la Luna, ¿qué dirías primero?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Julio 1969",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "El Apolo 11 en la Luna",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "2023",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Frank Borman, 95 años",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si vieras la Tierra desde la Luna,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "¿qué dirías primero?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 21 de diciembre, recordamos a Frank Borman.",
+     "y este veintiuno de diciembre, recordamos a Frank Borman."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Borman",
+    "years": "1928 – 2023"
+   }
+  }
+ ]
+}

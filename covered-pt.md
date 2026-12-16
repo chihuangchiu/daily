@@ -63,3 +63,4 @@
 | 2026-12-19 | Édith Piaf | nascimento (1915, Paris, França) |
 | 2026-12-20 | Carl Sagan | morte (1996, Seattle, EUA) |
 | 2026-12-21 | Frank Borman | lançamento da Apollo 8 (1968, Cabo Kennedy, Flórida, EUA) |
+| 2026-12-22 | Srinivasa Ramanujan | nascimento (1887, Erode, Índia) |

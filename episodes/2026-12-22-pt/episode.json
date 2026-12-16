@@ -1,0 +1,436 @@
+{
+ "date": "2026-12-22",
+ "mmdd": "12.22",
+ "lang": "pt",
+ "person": "Srinivasa Ramanujan",
+ "event": "nascimento (1887, Erode, Índia)",
+ "title": "Ramanujan: o escriturário que mudou a matemática | Há 139 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Um escriturário do porto mandou uma carta e mudou a matemática.",
+    [
+     "Quem mudou o mundo hoje? 22 de dezembro.",
+     "Quem mudou o mundo hoje? Vinte e dois de dezembro."
+    ],
+    [
+     "Há 139 anos, nascia um menino em Erode, na Índia;",
+     "Há cento e trinta e nove anos, nascia um menino em Erode, na Índia;"
+    ],
+    "sem diploma, ele virou um dos maiores matemáticos da história:",
+    "Srinivasa Ramanujan."
+   ],
+   "data": {
+    "hook": "Uma carta de um escriturário\nmudou a matemática",
+    "sub": "1887  ──  2026",
+    "sub_at": 2,
+    "name": "Ramanujan",
+    "name_years": "Srinivasa Ramanujan · 1887 – 1920",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.33,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Um velho livro de fórmulas",
+   "lines": [
+    [
+     "Cresceu pobre em Kumbakonam, cidade de templos;",
+     "Ele cresceu pobre, em Kumbakonam, uma cidade de templos;"
+    ],
+    [
+     "aos 16 anos, achou um velho livro com milhares de fórmulas;",
+     "aos dezesseis anos, achou um velho livro com milhares de fórmulas;"
+    ],
+    "sozinho, resolveu todas, e depois foi muito além;",
+    "só estudava matemática, perdeu a bolsa, e nunca teve diploma."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Kumbakonam",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Sul da Índia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Kumbakonam, 1903"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Sem diploma",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Só matemática",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Escriturário no porto",
+   "lines": [
+    [
+     "Por anos, levou seus cadernos atrás de quem os entendesse;",
+     "Por anos, levou seus cadernos para todo lado, procurando quem os entendesse;"
+    ],
+    [
+     "em 1912, virou escriturário no porto de Madras;",
+     "em março de mil novecentos e doze, enfim achou emprego: escriturário no porto de Madras;"
+    ],
+    "de dia somava contas; nas horas livres, escrevia fórmulas."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Cadernos",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "cheios de fórmulas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Porto de Madras, 1912"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Uma carta a Cambridge",
+   "lines": [
+    [
+     "Em janeiro de 1913, escreveu a G. H. Hardy, professor em Cambridge,",
+     "Em janeiro de mil novecentos e treze, escreveu a G. H. Hardy, professor em Cambridge,"
+    ],
+    "e mandou umas nove páginas de fórmulas;",
+    [
+     "algumas tinham de ser verdade: ninguém as inventaria;",
+     "algumas tinham de ser verdade, escreveu Hardy, pois ninguém as inventaria;"
+    ],
+    "Hardy convidou o jovem escriturário para ir à Inglaterra."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "9 páginas",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Janeiro de 1913",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Uma carta a Cambridge, 1913"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Cambridge",
+   "lines": [
+    [
+     "Abril de 1914: ele chegou ao Trinity College, em Cambridge;",
+     "Em abril de mil novecentos e catorze, ele chegou ao Trinity College, em Cambridge;"
+    ],
+    "com Hardy, publicou um artigo atrás do outro;",
+    [
+     "em 1917, ficou gravemente doente;",
+     "em mil novecentos e dezessete, ficou gravemente doente;"
+    ],
+    [
+     "mesmo assim, em maio de 1918, entrou para a Royal Society,",
+     "mesmo assim, em maio de mil novecentos e dezoito, entrou para a Royal Society,"
+    ],
+    [
+     "e em outubro, primeiro indiano membro do Trinity;",
+     "e em outubro, virou o primeiro indiano membro do Trinity College."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Trinity College, Cambridge"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1917",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Gravemente doente",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "FRS",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Royal Society, 1918",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  O táxi 1729",
+   "lines": [
+    [
+     "Hardy o visitou: o número do seu táxi era sem graça:",
+     "Hardy o visitou no hospital, e disse que seu táxi tinha um número sem graça:"
+    ],
+    [
+     "1729.",
+     "mil setecentos e vinte e nove."
+    ],
+    "Não, respondeu Ramanujan, é um número muito interessante:",
+    [
+     "o menor que é soma de dois cubos de dois jeitos diferentes;",
+     "o menor número que é soma de dois cubos, de dois jeitos diferentes;"
+    ],
+    [
+     "voltou à Índia em 1919, e morreu um ano depois, aos 32.",
+     "ele voltou para a Índia em mil novecentos e dezenove, e morreu um ano depois, com só trinta e dois anos."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "O táxi número 1729"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1729",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "1³+12³ = 9³+10³",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1920",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Aos 32 anos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Ainda sendo provadas",
+   "lines": [
+    [
+     "Ele deixou quase 3.900 resultados em seus cadernos;",
+     "Ele deixou quase três mil e novecentos resultados em seus cadernos;"
+    ],
+    [
+     "em 1976, seu caderno perdido apareceu em Cambridge,",
+     "em mil novecentos e setenta e seis, seu caderno perdido apareceu em Cambridge,"
+    ],
+    "e os matemáticos ainda provam suas fórmulas hoje;",
+    "a Índia celebra seu aniversário: o Dia Nacional da Matemática.",
+    "Se ninguém notasse seu talento, como faria o mundo enxergá-lo?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "3.900",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "resultados",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "12.22",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Dia Nacional da Matemática",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se ninguém notasse seu talento,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "como faria o mundo enxergá-lo?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 22 de dezembro, lembramos de Ramanujan.",
+     "e neste vinte e dois de dezembro, lembramos de Srinivasa Ramanujan."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Ramanujan",
+    "years": "1887 – 1920"
+   }
+  }
+ ]
+}

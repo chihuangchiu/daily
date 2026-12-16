@@ -1,0 +1,383 @@
+{
+ "date": "2026-12-21",
+ "mmdd": "12.21",
+ "lang": "de",
+ "person": "Frank Borman",
+ "event": "Start von Apollo 8, die ersten Menschen verlassen die Erdumlaufbahn (1968, Cape Kennedy)",
+ "title": "Frank Borman: Die ersten Menschen verlassen die Erde | Apollo 8",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Er führte die ersten Menschen, die je die Erde verließen.",
+    [
+     "Wer hat heute die Welt verändert? Der 21. Dezember.",
+     "Wer hat heute die Welt verändert? Der einundzwanzigste Dezember."
+    ],
+    [
+     "Heute vor 58 Jahren saßen drei Männer auf der größten Rakete,",
+     "Heute vor achtundfünfzig Jahren saßen drei Männer auf der größten Rakete, die es je gab;"
+    ],
+    "ihr Kommandant hieß Frank Borman."
+   ],
+   "data": {
+    "hook": "Die ersten Menschen,\ndie die Erde verließen",
+    "sub": "1968  ──  2026",
+    "sub_at": 2,
+    "name": "Borman",
+    "name_years": "Frank Borman · 1928 – 2023",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.34,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Ein Junge, der fliegen wollte",
+   "lines": [
+    [
+     "Er wurde 1928 in Indiana geboren und wuchs in Arizona auf;",
+     "Er wurde neunzehnhundertachtundzwanzig in Indiana geboren und wuchs in Arizona auf;"
+    ],
+    [
+     "als Junge flog er mit dem Vater im alten Doppeldecker;",
+     "als kleiner Junge nahm ihn sein Vater in einem alten Doppeldecker mit;"
+    ],
+    [
+     "1950 schloss er West Point ab und wurde Testpilot;",
+     "Neunzehnhundertfünfzig schloss er West Point ab und wurde Testpilot;"
+    ],
+    [
+     "1962 wählte ihn die NASA als Astronauten aus.",
+     "neunzehnhundertzweiundsechzig wählte ihn die NASA als Astronauten aus."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1928",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Indiana · Arizona",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Erster Flug mit dem Vater"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "NASA",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Astronaut, 1962",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Zwei Wochen in der Kapsel",
+   "lines": [
+    [
+     "Im Dezember 1965 flog er mit Jim Lovell in Gemini 7,",
+     "Im Dezember neunzehnhundertfünfundsechzig flog er mit Jim Lovell in Gemini sieben,"
+    ],
+    "und sie blieben fast zwei Wochen in der Umlaufbahn;",
+    [
+     "Gemini 6 kam ihnen bis auf wenige Meter nahe:",
+     "Gemini sechs kam ihnen bis auf wenige Meter nahe:"
+    ],
+    "das erste Treffen zweier Raumschiffe im All."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "14 Tage",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Gemini 7, 1965",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Gemini 6 und 7 treffen sich, 1965"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Auf zum Mond",
+   "lines": [
+    [
+     "Apollo 8 war eigentlich als Test in der Erdumlaufbahn geplant;",
+     "Apollo acht war eigentlich als Test in der Erdumlaufbahn geplant;"
+    ],
+    [
+     "im August 1968 wagte die NASA eine kühne Änderung: zum Mond;",
+     "doch im August neunzehnhundertachtundsechzig wagte die NASA eine kühne Änderung: einmal um den Mond;"
+    ],
+    [
+     "am 21. Dezember starteten Borman, Lovell und Bill Anders,",
+     "am einundzwanzigsten Dezember starteten Borman, Lovell und Bill Anders in Florida,"
+    ],
+    [
+     "als erste Menschen mit einer Saturn-V-Rakete;",
+     "als erste Menschen überhaupt mit einer Saturn-Fünf-Rakete;"
+    ],
+    "Stunden später ließen sie die Erdumlaufbahn hinter sich,",
+    "als erste Menschen auf dem Weg zu einer anderen Welt."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Erde → Mond",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "August 1968",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Start der Saturn V, 21.12.1968"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Rund um den Mond",
+   "lines": [
+    "Drei Tage später, an Heiligabend, erreichten sie den Mond,",
+    "als erste Menschen sahen sie seine Rückseite mit eigenen Augen;",
+    [
+     "Bill Anders fotografierte den Erdaufgang: Earthrise;",
+     "dann fotografierte Bill Anders den Erdaufgang über dem Mond: Earthrise;"
+    ],
+    [
+     "Borman sagte, die Erde sei dort draußen das einzig Farbige,",
+     "Borman sagte, die Erde sei dort draußen das Einzige mit Farbe,"
+    ],
+    "so klein, dass man sie hinter dem Daumen verstecken konnte."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Apollo 8 umkreist den Mond"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Earthrise",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "24. Dezember 1968",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Eine Botschaft vom Mond",
+   "lines": [
+    "In jener Nacht sendeten sie live aus der Mondumlaufbahn;",
+    "die Crew las die ersten Verse aus dem Buch Genesis;",
+    "und Borman schloss: Gute Nacht, viel Glück, frohe Weihnachten,",
+    "und Gott segne euch alle, euch alle auf der guten Erde;",
+    "etwa eine Milliarde Menschen sahen oder hörten zu;",
+    [
+     "am 27. Dezember landeten sie sicher im Pazifik.",
+     "am siebenundzwanzigsten Dezember landeten sie sicher im Pazifik."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Heiligabend 1968: Mond im Fernsehen"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1 Milliarde",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Menschen schalteten ein",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Die gute Erde",
+   "lines": [
+    [
+     "Sieben Monate später landete Apollo 11 auf dem Mond;",
+     "Sieben Monate später landete Apollo elf auf dem Mond;"
+    ],
+    [
+     "Frank Borman starb 2023, im Alter von fünfundneunzig Jahren.",
+     "Frank Borman starb zweitausenddreiundzwanzig, im Alter von fünfundneunzig Jahren."
+    ],
+    "Du siehst die Erde vom Mond aus: Was sagst du als Erstes?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Juli 1969",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Apollo 11 landet",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Du siehst die Erde vom Mond aus:",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "Was sagst du als Erstes?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 21. Dezember erinnern wir an Frank Borman.",
+     "und am einundzwanzigsten Dezember erinnern wir an Frank Borman."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Borman",
+    "years": "1928 – 2023"
+   }
+  }
+ ]
+}

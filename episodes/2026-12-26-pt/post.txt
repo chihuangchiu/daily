@@ -1,0 +1,23 @@
+Título: Charles Babbage: o computador da era do vapor | Há 235 anos
+
+Em 26 de dezembro de 1791 nascia em Londres Charles Babbage, o matemático que sonhou calcular com engrenagens e que hoje é chamado de pai do computador.
+
+Na época dele, navegadores e astrônomos dependiam de tabelas de números calculadas à mão, por pessoas chamadas de "computadores". Em 1821, ao conferir essas tabelas com o amigo John Herschel, Babbage encontrou um erro atrás do outro e exclamou: quem dera esses cálculos fossem feitos a vapor!
+
+Em 1822 ele montou um pequeno modelo de máquina de calcular, e o governo britânico pagou a construção da Máquina de Diferenças. O artesão Joseph Clement fabricava as peças: a máquina completa teria cerca de 25 mil. Em 1832, um sétimo da máquina ficou pronto e funcionou. Mas em 1833, depois de uma briga com Clement, a obra parou. O governo gastou mais de 17 mil libras e acabou desistindo.
+
+Em 1834, Babbage imaginou algo muito maior: a Máquina Analítica, capaz de qualquer cálculo. As instruções viriam em cartões perfurados, como os dos teares de Jacquard. Ela teria um "Armazém" para guardar mil números, a memória, e um "Moinho" para fazer as contas, o processador. Era o plano de um computador moderno, com um século de antecedência.
+
+Ada Lovelace entendeu a ideia como ninguém. Em 1843 ela publicou notas sobre a máquina, maiores que o próprio artigo que traduziu. Numa delas mostrou, passo a passo, como a máquina calcularia os números de Bernoulli, o que muitos chamam de primeiro programa de computador. Ela escreveu que a máquina teceria padrões algébricos, como o tear de Jacquard tece flores e folhas.
+
+Depois, Babbage desenhou a Máquina de Diferenças número 2, com cerca de 8 mil peças. Morreu em Londres em 18 de outubro de 1871, sem ver nenhuma de suas máquinas completa. Em 1991, nos 200 anos do seu nascimento, o Museu de Ciências de Londres construiu a máquina seguindo os desenhos dele: cinco toneladas de engrenagens, e ela funcionou.
+
+Hoje, todo computador tem memória, processador e programa. O mundo levou mais de um século para alcançar a ideia de Babbage.
+
+Nossa pergunta: se o mundo demorasse um século para te entender, você continuaria?
+
+Conte sua resposta nos comentários.
+
+A narração é uma voz gerada por IA e este vídeo foi feito com ajuda de IA. Se encontrar algum erro, avise nos comentários.
+
+#UmDiaComoHoje #QuemMudouOMundoHoje #CharlesBabbage #AdaLovelace #Computador #HistóriaDaComputação

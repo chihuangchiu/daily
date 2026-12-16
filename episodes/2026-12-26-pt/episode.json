@@ -1,0 +1,513 @@
+{
+ "date": "2026-12-26",
+ "mmdd": "12.26",
+ "lang": "pt",
+ "person": "Charles Babbage",
+ "event": "nascimento (1791, Londres, Inglaterra)",
+ "title": "Charles Babbage: o computador da era do vapor | Há 235 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ele projetou um computador na era do vapor.",
+    [
+     "Quem mudou o mundo hoje? 26 de dezembro.",
+     "Quem mudou o mundo hoje? Vinte e seis de dezembro."
+    ],
+    [
+     "Há 235 anos, em 1791, nascia em Londres",
+     "Há duzentos e trinta e cinco anos, em mil setecentos e noventa e um, nascia em Londres"
+    ],
+    "um homem que sonhou calcular com engrenagens:",
+    "Charles Babbage, chamado de pai do computador."
+   ],
+   "data": {
+    "hook": "Um computador\nna era do vapor",
+    "sub": "1791  ──  2026",
+    "sub_at": 2,
+    "name": "Babbage",
+    "name_years": "Charles Babbage · 1791 – 1871",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.38,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Tabelas cheias de erros",
+   "lines": [
+    "Navegadores usavam tabelas de números calculadas à mão;",
+    [
+     "Em 1821, ao conferi-las com o amigo John Herschel,",
+     "Em mil oitocentos e vinte e um, ao conferi-las com o amigo John Herschel,"
+    ],
+    "Babbage achou um erro atrás do outro;",
+    [
+     "e exclamou: quem dera esses cálculos fossem a vapor!",
+     "e exclamou: quem dera esses cálculos fossem feitos a vapor!"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "À mão",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "cada número das tabelas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Conferindo tabelas à mão, 1821"
+       }
+      ],
+      "until": 4
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  A máquina de diferenças",
+   "lines": [
+    [
+     "Em 1822, montou um modelo, e o governo pagou a obra;",
+     "Em mil oitocentos e vinte e dois, montou um modelo, e o governo britânico pagou a construção;"
+    ],
+    [
+     "o artesão Joseph Clement fazia as peças: seriam 25 mil;",
+     "o artesão Joseph Clement fazia as peças: seriam vinte e cinco mil;"
+    ],
+    [
+     "Em 1832, um sétimo da máquina ficou pronto e funcionou;",
+     "Em mil oitocentos e trinta e dois, um sétimo da máquina ficou pronto e funcionou;"
+    ],
+    [
+     "Mas em 1833, após uma briga com Clement, a obra parou;",
+     "Mas em mil oitocentos e trinta e três, depois de uma briga com Clement, a obra parou;"
+    ],
+    [
+     "Gastas mais de 17 mil libras, o governo desistiu.",
+     "O governo gastou mais de dezessete mil libras e desistiu."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1822",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "o primeiro modelo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "A oficina de Joseph Clement"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1/7",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "e funcionou",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "£17.000",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "e o governo desistiu",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  A máquina analítica",
+   "lines": [
+    [
+     "1834: a máquina analítica, capaz de qualquer cálculo;",
+     "Em mil oitocentos e trinta e quatro, imaginou a máquina analítica, capaz de qualquer cálculo;"
+    ],
+    "as ordens viriam em cartões perfurados,",
+    "como os dos teares de Jacquard;",
+    [
+     "teria um Armazém para guardar mil números, a memória,",
+     "teria um Armazém para guardar mil números, a memória,"
+    ],
+    "e um Moinho para fazer as contas, o processador;",
+    "era o plano de um computador, um século antes."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1834",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "a máquina analítica",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Cartões perfurados de um tear Jacquard"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Armazém = memória",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "Moinho = processador",
+        "style": "title",
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "100 anos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "de antecedência",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Ada Lovelace",
+   "lines": [
+    "Ada Lovelace entendeu a ideia como ninguém;",
+    [
+     "Em 1843, publicou notas sobre ela, maiores que o artigo;",
+     "Em mil oitocentos e quarenta e três, publicou notas sobre a máquina, maiores que o próprio artigo;"
+    ],
+    "numa delas, mostrou passo a passo",
+    "como a máquina calcularia os números de Bernoulli;",
+    [
+     "é chamado de primeiro programa de computador;",
+     "muitos chamam isso de primeiro programa de computador;"
+    ],
+    [
+     "Ela teceria padrões algébricos, como o tear tece flores.",
+     "Ela escreveu que a máquina teceria padrões algébricos, como o tear tece flores."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "As notas de Ada Lovelace, 1843"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Bernoulli",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "passo a passo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1º",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "programa de computador",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Padrões algébricos",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "como flores num tear",
+        "style": "mid",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Cem anos depois",
+   "lines": [
+    [
+     "Desenhou a Máquina de Diferenças nº 2, com 8 mil peças;",
+     "Depois, ele desenhou a Máquina de Diferenças número dois, com oito mil peças;"
+    ],
+    [
+     "Morreu em 1871 sem ver nenhuma máquina completa;",
+     "Mas morreu em mil oitocentos e setenta e um, sem ver nenhuma máquina completa;"
+    ],
+    [
+     "Em 1991, nos 200 anos do seu nascimento,",
+     "Em mil novecentos e noventa e um, nos duzentos anos do seu nascimento,"
+    ],
+    [
+     "o Museu de Ciências de Londres a construiu;",
+     "o Museu de Ciências de Londres a construiu pelos desenhos dele;"
+    ],
+    "cinco toneladas de engrenagens, e ela funcionou."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "8.000",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "peças",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "1871",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "nenhuma máquina completa",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Máquina de Diferenças nº 2, 1991"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    [
+     "Hoje, computadores têm memória, processador e programa;",
+     "Hoje, todo computador tem memória, processador e programa;"
+    ],
+    [
+     "o mundo levou um século para alcançar a ideia dele;",
+     "o mundo levou mais de um século para alcançar a ideia dele;"
+    ],
+    "Se o mundo demorasse um século, você continuaria?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Hoje",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "em cada computador",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "+100 anos",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "para o mundo alcançar",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se o mundo demorasse um século,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "você continuaria?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 26 de dezembro, lembramos de Charles Babbage.",
+     "e neste vinte e seis de dezembro, lembramos de Charles Babbage."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Charles Babbage",
+    "years": "1791 – 1871"
+   }
+  }
+ ]
+}

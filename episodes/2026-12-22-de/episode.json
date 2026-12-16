@@ -1,0 +1,433 @@
+{
+ "date": "2026-12-22",
+ "mmdd": "12.22",
+ "lang": "de",
+ "person": "Srinivasa Ramanujan",
+ "event": "Geburtstag (1887, Erode, Indien)",
+ "title": "Ramanujan: Der Hafenschreiber, der die Mathematik veränderte",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ein Hafenschreiber schickte einen Brief und veränderte die Mathematik.",
+    [
+     "Wer hat heute die Welt verändert? Der 22. Dezember.",
+     "Wer hat heute die Welt verändert? Der zweiundzwanzigste Dezember."
+    ],
+    [
+     "Heute vor 139 Jahren kam in Erode, Indien, ein Junge zur Welt;",
+     "Heute vor hundertneununddreißig Jahren kam in Erode in Indien ein Junge zur Welt;"
+    ],
+    "ohne Abschluss wurde er einer der größten Mathematiker:",
+    "Srinivasa Ramanujan."
+   ],
+   "data": {
+    "hook": "Ein Brief eines Schreibers\nveränderte die Mathematik",
+    "sub": "1887  ──  2026",
+    "sub_at": 2,
+    "name": "Ramanujan",
+    "name_years": "Srinivasa Ramanujan · 1887 – 1920",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.33,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Ein altes Formelbuch",
+   "lines": [
+    "Er wuchs arm auf, in der Tempelstadt Kumbakonam;",
+    [
+     "Mit 16 fand er ein altes Buch mit Tausenden Formeln;",
+     "mit etwa sechzehn Jahren fand er ein altes Buch voller Formeln;"
+    ],
+    "allein arbeitete er sie durch, und ging weit darüber hinaus;",
+    "er lernte nur Mathematik, und verlor sein Stipendium,",
+    "einen Abschluss machte er nie."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Kumbakonam",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Südindien",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Kumbakonam, 1903"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Kein Abschluss",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Nur Mathematik",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Ein Schreiber im Hafen",
+   "lines": [
+    "Jahrelang trug er seine Notizbücher herum,",
+    "und suchte jemanden, der sie verstand;",
+    [
+     "Im März 1912 wurde er Schreiber im Hafen von Madras;",
+     "im März neunzehnhundertzwölf wurde er Schreiber im Hafen von Madras;"
+    ],
+    "tagsüber rechnete er Konten,",
+    "und in jeder freien Minute schrieb er neue Formeln."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Notizbücher",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "voller Formeln",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Hafenbehörde Madras, 1912"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Ein Brief nach Cambridge",
+   "lines": [
+    [
+     "Im Januar 1913 schrieb er an G. H. Hardy in Cambridge,",
+     "Im Januar neunzehnhundertdreizehn schrieb er an G. H. Hardy, Professor in Cambridge,"
+    ],
+    "und schickte ihm rund neun Seiten Formeln;",
+    [
+     "Einige müssen wahr sein: Niemand könnte sie erfinden;",
+     "einige müssen wahr sein, schrieb Hardy, denn niemand hätte die Fantasie, sie zu erfinden;"
+    ],
+    "Hardy lud den jungen Schreiber nach England ein."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "9 Seiten",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Januar 1913",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Ein Brief nach Cambridge, 1913"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Cambridge",
+   "lines": [
+    [
+     "April 1914: Er zog ins Trinity College, Cambridge;",
+     "Im April neunzehnhundertvierzehn zog er ins Trinity College in Cambridge;"
+    ],
+    "mit Hardy veröffentlichte er Arbeit um Arbeit;",
+    [
+     "1917 erkrankte er schwer;",
+     "neunzehnhundertsiebzehn erkrankte er schwer;"
+    ],
+    [
+     "doch im Mai 1918 wurde er Mitglied der Royal Society,",
+     "doch im Mai neunzehnhundertachtzehn wurde er Mitglied der Royal Society,"
+    ],
+    "und im Oktober der erste indische Fellow des Trinity College."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Trinity College, Cambridge"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1917",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Schwer krank",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "FRS",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Royal Society, 1918",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Taxi 1729",
+   "lines": [
+    [
+     "Hardy fand die Nummer seines Taxis langweilig:",
+     "Hardy besuchte ihn im Krankenhaus und nannte die Nummer seines Taxis langweilig:"
+    ],
+    [
+     "1729.",
+     "siebzehnhundertneunundzwanzig."
+    ],
+    "Nein, antwortete Ramanujan, das ist eine sehr interessante Zahl:",
+    [
+     "die kleinste Summe zweier Kubikzahlen auf zwei Arten;",
+     "die kleinste Zahl, die sich auf zwei Arten als Summe zweier Kubikzahlen schreiben lässt;"
+    ],
+    [
+     "1919 fuhr er heim nach Indien und starb ein Jahr später, mit 32.",
+     "neunzehnhundertneunzehn fuhr er heim nach Indien und starb ein Jahr später, mit zweiunddreißig."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Taxi Nr. 1729"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1729",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "1³+12³ = 9³+10³",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1920",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Mit nur 32",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Bis heute bewiesen",
+   "lines": [
+    [
+     "Er hinterließ fast 3900 Ergebnisse;",
+     "Er hinterließ fast dreitausendneunhundert Ergebnisse;"
+    ],
+    [
+     "1976 tauchte sein verlorenes Notizbuch in Cambridge auf,",
+     "neunzehnhundertsechsundsiebzig tauchte sein verlorenes Notizbuch in Cambridge auf,"
+    ],
+    "und bis heute beweisen Mathematiker seine Formeln;",
+    "Indien feiert seinen Geburtstag als Nationalen Tag der Mathematik.",
+    [
+     "Bemerkt niemand dein Talent: Wie zeigst du es der Welt?",
+     "Wenn niemand dein Talent bemerkt: Wie zeigst du es der Welt?"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "3900",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Ergebnisse",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "12.22",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Tag der Mathematik",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Bemerkt niemand dein Talent:",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "Wie zeigst du es der Welt?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 22. Dezember erinnern wir an Srinivasa Ramanujan.",
+     "und am zweiundzwanzigsten Dezember erinnern wir an Srinivasa Ramanujan."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Ramanujan",
+    "years": "1887 – 1920"
+   }
+  }
+ ]
+}

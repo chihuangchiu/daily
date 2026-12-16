@@ -1,0 +1,491 @@
+{
+ "date": "2026-12-25",
+ "mmdd": "12.25",
+ "lang": "de",
+ "person": "Clara Barton",
+ "event": "Geburtstag (1821, North Oxford, Massachusetts)",
+ "title": "Clara Barton: Die Kugel im Ärmel",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Eine Kugel durchschlug ihren Ärmel, und sie machte einfach weiter.",
+    [
+     "Wer hat heute die Welt verändert? Der 25. Dezember.",
+     "Wer hat heute die Welt verändert? Der fünfundzwanzigste Dezember."
+    ],
+    [
+     "Heute vor 205 Jahren, am Weihnachtstag, kam sie zur Welt:",
+     "Heute vor zweihundertfünf Jahren, am Weihnachtstag, kam sie zur Welt:"
+    ],
+    "Clara Barton, der Engel des Schlachtfelds."
+   ],
+   "data": {
+    "hook": "Eine Kugel im Ärmel –\nsie machte weiter",
+    "sub": "1821  ──  2026",
+    "sub_at": 2,
+    "name": "Barton",
+    "name_years": "Clara Barton · 1821 – 1912",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.36,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Das schüchterne Mädchen",
+   "lines": [
+    "Clara war ein sehr schüchternes Kind.",
+    "Mit elf pflegte sie zwei Jahre lang ihren verletzten Bruder.",
+    [
+     "Als junge Lehrerin gründete sie 1852 in Bordentown",
+     "Als junge Lehrerin gründete sie achtzehnhundertzweiundfünfzig in Bordentown"
+    ],
+    "die erste kostenlose Schule der Stadt.",
+    "Aus sechs Schülern wurden bald Hunderte.",
+    "Doch die Leitung bekam ein Mann, mit doppeltem Gehalt.",
+    "Clara ging."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1821",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Ein stilles Kind",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Clara mit elf, am Bett des Bruders"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Freie Schule in Bordentown, 1852"
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "2 ×",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "Gehalt für einen Mann",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Der Engel des Schlachtfelds",
+   "lines": [
+    [
+     "Im Bürgerkrieg sammelte sie selbst Verbandszeug.",
+     "Im Bürgerkrieg sammelte sie selbst Verbandszeug."
+    ],
+    [
+     "Am 17. September 1862, bei Antietam,",
+     "Am siebzehnten September achtzehnhundertzweiundsechzig, bei Antietam,"
+    ],
+    "brachte sie einen Wagen voller Vorräte an die Front.",
+    "Als sie einem Soldaten zu trinken gab,",
+    "durchschlug eine Kugel ihren Ärmel und tötete den Mann.",
+    "Das Loch in ihrem Ärmel hat sie nie geflickt.",
+    "Der Chirurg James Dunn nannte sie den Engel des Schlachtfelds."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1861",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Bürgerkrieg",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Antietam, September 1862"
+       }
+      ],
+      "until": 6
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "Engel",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "des Schlachtfelds",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Die Vermissten",
+   "lines": [
+    [
+     "Mit Lincolns Erlaubnis eröffnete sie 1865 auf eigene Kosten",
+     "Mit Lincolns Erlaubnis eröffnete sie achtzehnhundertfünfundsechzig auf eigene Kosten"
+    ],
+    "ein Büro für vermisste Soldaten.",
+    [
+     "Mehr als 63.000 Briefe kamen dort an,",
+     "Mehr als dreiundsechzigtausend Briefe kamen dort an,"
+    ],
+    [
+     "und sie klärte das Schicksal von über 22.000 Vermissten.",
+     "und sie klärte das Schicksal von über zweiundzwanzigtausend Vermissten."
+    ],
+    [
+     "In Andersonville half sie, fast 13.000 Gräber zu kennzeichnen.",
+     "Im Lager Andersonville half sie, fast dreizehntausend Gräber zu kennzeichnen."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Das Büro für vermisste Soldaten"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "22.000",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "Vermisste gefunden",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "13.000",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "Gräber in Andersonville",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Das Rote Kreuz",
+   "lines": [
+    [
+     "1869 reiste sie nach Europa",
+     "Achtzehnhundertneunundsechzig reiste sie nach Europa"
+    ],
+    "und lernte in Genf das Internationale Rote Kreuz kennen.",
+    [
+     "Zurück in Amerika warb sie für ein eigenes Rotes Kreuz.",
+     "Zurück in Amerika warb sie unermüdlich für ein eigenes Rotes Kreuz."
+    ],
+    [
+     "Am 21. Mai 1881 gründete sie das Amerikanische Rote Kreuz,",
+     "Am einundzwanzigsten Mai achtzehnhunderteinundachtzig gründete sie das Amerikanische Rote Kreuz,"
+    ],
+    "mit neunundfünfzig Jahren, als seine erste Präsidentin.",
+    [
+     "1882 traten die USA der Genfer Konvention bei.",
+     "Achtzehnhundertzweiundachtzig traten die USA der Genfer Konvention bei."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Genf",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "1869 · das Rote Kreuz",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "21. 5. 1881",
+        "style": "huge",
+        "color": "red",
+        "size": 100
+       },
+       {
+        "text": "Amerikanisches Rotes Kreuz",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1882",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Genfer Konvention",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Nicht nur im Krieg",
+   "lines": [
+    "Ihr Rotes Kreuz half auch bei Naturkatastrophen.",
+    [
+     "Nach der Flut von Johnstown 1889 kam sie mit siebenundsechzig,",
+     "Nach der Flut von Johnstown, achtzehnhundertneunundachtzig, kam sie mit siebenundsechzig Jahren,"
+    ],
+    "blieb fünf Monate und baute Unterkünfte für Obdachlose.",
+    [
+     "Sie führte das Rote Kreuz dreiundzwanzig Jahre lang.",
+     "Sie führte das Rote Kreuz dreiundzwanzig Jahre lang."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Flut",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "Johnstown, 1889",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Hilfe nach der Flut, Johnstown 1889"
+       },
+       {
+        "text": "5 Monate vor Ort",
+        "style": "mid"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "23",
+        "style": "huge",
+        "color": "red",
+        "size": 150
+       },
+       {
+        "text": "Jahre an der Spitze",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Ihr Vermächtnis",
+   "lines": [
+    [
+     "Sie starb 1912 mit neunzig Jahren in Maryland.",
+     "Sie starb neunzehnhundertzwölf mit neunzig Jahren in Maryland."
+    ],
+    "Ihr Rotes Kreuz hilft bis heute.",
+    "Am Weihnachtstag geboren, schenkte sie ihr Leben Fremden.",
+    "Bei einem Unglück nebenan: Wie würdest du helfen?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1912",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Glen Echo, Maryland",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Rotes Kreuz",
+        "style": "huge",
+        "color": "red",
+        "size": 80
+       },
+       {
+        "text": "hilft bis heute",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Bei einem Unglück nebenan:",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "Wie würdest du helfen?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 25. Dezember erinnern wir an Clara Barton.",
+     "und am fünfundzwanzigsten Dezember erinnern wir an Clara Barton."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Barton",
+    "years": "1821 – 1912"
+   }
+  }
+ ]
+}

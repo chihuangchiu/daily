@@ -66,3 +66,4 @@
 | 2026-12-22 | Srinivasa Ramanujan | Geburtstag (1887, Erode, Indien) |
 | 2026-12-23 | John Bardeen | erster Transistor vorgeführt (1947, Bell Labs, Murray Hill, New Jersey) |
 | 2026-12-24 | Franz Xaver Gruber und Joseph Mohr | Uraufführung von „Stille Nacht“ (1818, Oberndorf bei Salzburg) |
+| 2026-12-25 | Clara Barton | Geburtstag (1821, North Oxford, Massachusetts) |

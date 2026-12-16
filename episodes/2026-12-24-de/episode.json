@@ -1,0 +1,434 @@
+{
+ "date": "2026-12-24",
+ "mmdd": "12.24",
+ "lang": "de",
+ "person": "Franz Xaver Gruber und Joseph Mohr",
+ "event": "Uraufführung von „Stille Nacht“ (1818, Oberndorf bei Salzburg)",
+ "title": "Stille Nacht: Ein Nachmittag, zwei Jahrhunderte",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "An einem Nachmittag geschrieben, seit zwei Jahrhunderten gesungen.",
+    [
+     "Wer hat heute die Welt verändert? Der 24. Dezember.",
+     "Wer hat heute die Welt verändert? Der vierundzwanzigste Dezember."
+    ],
+    [
+     "Heute vor 208 Jahren, in Oberndorf bei Salzburg,",
+     "Heute vor zweihundertacht Jahren, in Oberndorf bei Salzburg,"
+    ],
+    [
+     "sangen ein Lehrer und ein Priester erstmals ein Lied:",
+     "sangen ein Dorflehrer und ein junger Priester zum ersten Mal ein Lied:"
+    ],
+    "Stille Nacht, mit der Melodie von Franz Xaver Gruber."
+   ],
+   "data": {
+    "hook": "Ein Nachmittag –\nzwei Jahrhunderte",
+    "sub": "1818  ──  2026",
+    "sub_at": 2,
+    "name": "Gruber",
+    "name_years": "Franz Xaver Gruber · 1787 – 1863",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.32,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Ein Gedicht",
+   "lines": [
+    [
+     "1816 war Joseph Mohr Hilfspriester in Mariapfarr.",
+     "Achtzehnhundertsechzehn war Joseph Mohr Hilfspriester in Mariapfarr."
+    ],
+    "Dort schrieb er ein Gedicht: Stille Nacht.",
+    "Dann legte er es beiseite, zwei Jahre lang."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1816",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Joseph Mohr",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Mariapfarr, 1816"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Der Dorflehrer",
+   "lines": [
+    [
+     "Gruber kam 1787 als Sohn eines Leinenwebers zur Welt;",
+     "Gruber kam siebzehnhundertsiebenundachtzig als Sohn eines Leinenwebers zur Welt;"
+    ],
+    "dann wurde er Lehrer und Organist im Dorf Arnsdorf,",
+    [
+     "ab 1816 auch Organist von Sankt Nikolaus in Oberndorf.",
+     "und ab achtzehnhundertsechzehn auch Organist von Sankt Nikolaus in Oberndorf."
+    ],
+    [
+     "Zu Weihnachten 1818 bat Mohr ihn um eine Melodie",
+     "Zu Weihnachten achtzehnhundertachtzehn bat Mohr ihn um eine Melodie"
+    ],
+    "für zwei Stimmen und Gitarre.",
+    "Gruber schrieb sie in Arnsdorf, an einem einzigen Nachmittag."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1787",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Sohn eines Webers",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Sankt Nikolaus",
+        "style": "huge",
+        "color": "red",
+        "size": 80
+       },
+       {
+        "text": "Oberndorf bei Salzburg",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Das Schulhaus in Arnsdorf"
+       },
+       {
+        "text": "2 Stimmen + Gitarre",
+        "style": "mid"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Die erste Aufführung",
+   "lines": [
+    [
+     "Am Heiligen Abend 1818, in der Christmette,",
+     "Am Heiligen Abend achtzehnhundertachtzehn, in der Christmette,"
+    ],
+    "sang Mohr Tenor und spielte Gitarre,",
+    "und Gruber sang den Bass.",
+    "Oft heißt es, die Orgel sei kaputt gewesen;",
+    "doch das ist wohl eine spätere Legende."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Christmette, Oberndorf 1818"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Legende?",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "Die kaputte Orgel",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Hinaus in die Welt",
+   "lines": [
+    "Der Orgelbauer Karl Mauracher brachte das Lied nach Tirol.",
+    "Sängerfamilien wie die Rainers trugen es weiter,",
+    [
+     "und 1839 sangen die Rainers es in New York.",
+     "und achtzehnhundertneununddreißig sangen die Rainers es in New York."
+    ],
+    "Die Autoren gerieten in Vergessenheit:",
+    "Manche hielten es sogar für ein Werk von Haydn.",
+    [
+     "1854 schrieb Gruber auf, wie das Lied entstanden war.",
+     "Achtzehnhundertvierundfünfzig schrieb Gruber auf, wie das Lied entstanden war."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Tiroler Sänger auf Tournee"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "Haydn?",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "Wer schrieb das Lied?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1854",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Grubers Bericht",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Stille Nacht an der Front",
+   "lines": [
+    [
+     "Am Heiligen Abend 1914, im Ersten Weltkrieg,",
+     "Am Heiligen Abend neunzehnhundertvierzehn, im Ersten Weltkrieg,"
+    ],
+    "sangen deutsche Soldaten in den Schützengräben Stille Nacht.",
+    "Die Briten kannten die Melodie und sangen auf Englisch zurück,",
+    "und man traf sich im Niemandsland."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Westfront, Heiliger Abend 1914"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Niemandsland",
+        "style": "huge",
+        "color": "red",
+        "size": 90
+       },
+       {
+        "text": "Weihnachten 1914",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Ein Lied für die Welt",
+   "lines": [
+    [
+     "Heute: in rund 300 Sprachen und Dialekten;",
+     "Heute singt man es in rund dreihundert Sprachen und Dialekten;"
+    ],
+    [
+     "seit 2011 immaterielles Kulturerbe in Österreich.",
+     "seit zweitausendelf ist es immaterielles Kulturerbe in Österreich."
+    ],
+    [
+     "Mohr starb 1848, bevor man die Autoren kannte;",
+     "Mohr starb achtzehnhundertachtundvierzig, noch bevor man die Autoren kannte;"
+    ],
+    [
+     "Gruber starb 1863 in Hallein.",
+     "Gruber starb achtzehnhundertdreiundsechzig in Hallein."
+    ],
+    "Ein Lied für die ganze Welt: Wovon würde deins erzählen?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "300",
+        "style": "huge",
+        "color": "red",
+        "size": 150
+       },
+       {
+        "text": "Sprachen und Dialekte",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "UNESCO",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "Kulturerbe seit 2011",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "1848 · 1863",
+        "style": "huge",
+        "color": "red",
+        "size": 90
+       },
+       {
+        "text": "Mohr · Gruber",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Ein Lied für die ganze Welt:",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "Wovon würde deins erzählen?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 24. Dezember erinnern wir an Gruber und Mohr.",
+     "und am vierundzwanzigsten Dezember erinnern wir an Franz Xaver Gruber und Joseph Mohr."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Gruber & Mohr",
+    "years": "Stille Nacht · 1818"
+   }
+  }
+ ]
+}

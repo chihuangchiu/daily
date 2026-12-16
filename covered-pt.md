@@ -68,3 +68,4 @@
 | 2026-12-24 | Franz Xaver Gruber e Joseph Mohr | primeira apresentação de Noite Feliz (1818, Oberndorf, perto de Salzburgo, Áustria) |
 | 2026-12-25 | Clara Barton | nascimento (1821, North Oxford, Massachusetts, EUA) |
 | 2026-12-26 | Charles Babbage | nascimento (1791, Londres, Inglaterra) |
+| 2026-12-27 | Johannes Kepler | nascimento (1571, Weil der Stadt, Alemanha) |

@@ -1,0 +1,519 @@
+{
+ "date": "2026-12-27",
+ "mmdd": "12.27",
+ "lang": "pt",
+ "person": "Johannes Kepler",
+ "event": "nascimento (1571, Weil der Stadt, Alemanha)",
+ "title": "Johannes Kepler: os planetas não andam em círculos | Há 455 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ele provou que os planetas não andam em círculos.",
+    [
+     "Quem mudou o mundo hoje? 27 de dezembro.",
+     "Quem mudou o mundo hoje? Vinte e sete de dezembro."
+    ],
+    [
+     "Há 455 anos, em 1571, nascia em Weil der Stadt,",
+     "Há quatrocentos e cinquenta e cinco anos, em mil quinhentos e setenta e um, nascia em Weil der Stadt,"
+    ],
+    "um menino pobre, de olhos fracos,",
+    "que descobriu como os planetas se movem: Johannes Kepler."
+   ],
+   "data": {
+    "hook": "Os planetas não andam\nem círculos",
+    "sub": "1571  ──  2026",
+    "sub_at": 2,
+    "name": "Kepler",
+    "name_years": "Johannes Kepler · 1571 – 1630",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.4,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  O cometa e a varíola",
+   "lines": [
+    [
+     "Em 1577, aos seis anos, a mãe o levou a um morro",
+     "Em mil quinhentos e setenta e sete, aos seis anos, a mãe o levou a um morro"
+    ],
+    "para ver um grande cometa no céu;",
+    "Mas a varíola deixou sua visão fraca;",
+    "Em Tübingen, o professor Michael Maestlin",
+    "lhe ensinou Copérnico: a Terra gira em torno do Sol."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "O Grande Cometa de 1577"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Varíola",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "e a visão ficou fraca",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Tübingen",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "o Sol no centro",
+        "style": "head"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  O segredo do universo",
+   "lines": [
+    [
+     "Em 1594, virou professor de matemática em Graz;",
+     "Em mil quinhentos e noventa e quatro, virou professor de matemática em Graz, na Áustria,"
+    ],
+    "e imaginou os planetas guiados por cinco sólidos perfeitos,",
+    [
+     "encaixados uns dentro dos outros;",
+     "encaixados uns dentro dos outros;"
+    ],
+    [
+     "Em 1596, publicou O Segredo do Universo,",
+     "Em mil quinhentos e noventa e seis, publicou o livro O Segredo do Universo,"
+    ],
+    "a primeira defesa publicada de Copérnico."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1594",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "professor em Graz",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Um modelo do universo, Graz"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1596",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "O Segredo do Universo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Os dados de Tycho",
+   "lines": [
+    [
+     "Em 1600, foi expulso de Graz por ser protestante,",
+     "Em mil e seiscentos, foi expulso de Graz por ser protestante,"
+    ],
+    "e foi trabalhar com Tycho Brahe, perto de Praga;",
+    [
+     "Em 1601, Tycho morreu,",
+     "Em mil seiscentos e um, Tycho morreu,"
+    ],
+    "e Kepler herdou suas anotações",
+    "e o cargo de Matemático Imperial."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1600",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "expulso de Graz",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Com Tycho Brahe, Praga, 1600"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Matemático",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Imperial",
+        "style": "head"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Não é círculo, é elipse",
+   "lines": [
+    [
+     "Todos pensavam em círculos, mas Kepler,",
+     "Todos pensavam em círculos, mas Kepler,"
+    ],
+    [
+     "calculando Marte por anos, achava uma pequena diferença;",
+     "calculando Marte por anos, sempre achava uma pequena diferença;"
+    ],
+    "até perceber: Marte anda numa elipse, com o Sol num dos focos;",
+    [
+     "Em 1609, no livro Astronomia Nova, mostrou também",
+     "Em mil seiscentos e nove, no livro Astronomia Nova, mostrou também"
+    ],
+    "que o planeta corre mais rápido perto do Sol;",
+    [
+     "Em 1619, veio a terceira lei,",
+     "Em mil seiscentos e dezenove, veio a terceira lei,"
+    ],
+    "que liga o tempo de cada órbita à distância do Sol."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Marte",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "anos de cálculos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "As órbitas são elipses"
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "3 leis",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "1609 · 1619",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Salvar a mãe",
+   "lines": [
+    [
+     "Em 1620, sua mãe, Katharina, foi presa, acusada de bruxaria;",
+     "Em mil seiscentos e vinte, sua mãe, Katharina, foi presa, acusada de bruxaria,"
+    ],
+    "e ficou acorrentada por uns catorze meses;",
+    [
+     "Kepler escreveu quase toda a defesa: 128 páginas;",
+     "Kepler escreveu quase toda a defesa dela: cento e vinte e oito páginas;"
+    ],
+    "Diante dos instrumentos de tortura, ela se recusou a confessar;",
+    [
+     "Em outubro de 1621, ela foi libertada.",
+     "e em outubro de mil seiscentos e vinte e um, foi libertada."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1620",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "acusada de bruxaria",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "14 meses",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "acorrentada",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "128",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "páginas de defesa",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Ela não confessou",
+        "style": "title",
+        "color": "red"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1621",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "libertada",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    [
+     "Morreu em 1630, em Ratisbona;",
+     "Morreu em mil seiscentos e trinta, em Ratisbona;"
+    ],
+    "depois, Newton explicou suas leis com a gravidade;",
+    [
+     "Em 2009, a NASA lançou o telescópio Kepler,",
+     "Em dois mil e nove, a NASA lançou o telescópio espacial Kepler,"
+    ],
+    [
+     "que confirmou mais de 2.600 planetas fora do Sistema Solar;",
+     "que confirmou mais de dois mil e seiscentos planetas fora do Sistema Solar;"
+    ],
+    "Se todos pensassem diferente, você diria o que acha?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1630",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Ratisbona",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Newton",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "e a gravidade",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "O telescópio Kepler da NASA"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se todos pensassem diferente,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "você diria o que acha?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 27 de dezembro, lembramos de Johannes Kepler.",
+     "e neste vinte e sete de dezembro, lembramos de Johannes Kepler."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Johannes Kepler",
+    "years": "1571 – 1630"
+   }
+  }
+ ]
+}

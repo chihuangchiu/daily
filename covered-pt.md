@@ -62,3 +62,4 @@
 | 2026-12-18 | Paul Klee | nascimento (1879, Münchenbuchsee, perto de Berna, Suíça) |
 | 2026-12-19 | Édith Piaf | nascimento (1915, Paris, França) |
 | 2026-12-20 | Carl Sagan | morte (1996, Seattle, EUA) |
+| 2026-12-21 | Frank Borman | lançamento da Apollo 8 (1968, Cabo Kennedy, Flórida, EUA) |

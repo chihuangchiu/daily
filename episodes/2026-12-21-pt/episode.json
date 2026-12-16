@@ -1,0 +1,422 @@
+{
+ "date": "2026-12-21",
+ "mmdd": "12.21",
+ "lang": "pt",
+ "person": "Frank Borman",
+ "event": "lançamento da Apollo 8 (1968, Cabo Kennedy, Flórida)",
+ "title": "Frank Borman: os primeiros humanos a deixar a Terra | Apollo 8",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ele comandou os primeiros humanos a deixar a Terra.",
+    [
+     "Quem mudou o mundo hoje? 21 de dezembro.",
+     "Quem mudou o mundo hoje? Vinte e um de dezembro."
+    ],
+    [
+     "Há 58 anos, três homens no topo do maior foguete já feito;",
+     "Há cinquenta e oito anos, três homens esperavam no topo do maior foguete já construído;"
+    ],
+    [
+     "às 7h51 da manhã, os motores rugiram;",
+     "às sete e cinquenta e um da manhã, os motores rugiram;"
+    ],
+    "o comandante se chamava Frank Borman."
+   ],
+   "data": {
+    "hook": "Os primeiros humanos\na deixar a Terra",
+    "sub": "1968  ──  2026",
+    "sub_at": 2,
+    "name": "Borman",
+    "name_years": "Frank Borman · 1928 – 2023",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.34,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  O menino que amava voar",
+   "lines": [
+    [
+     "Borman nasceu em Indiana, em 1928, e cresceu no Arizona;",
+     "Frank Borman nasceu em Indiana, em mil novecentos e vinte e oito, e cresceu no Arizona;"
+    ],
+    "ainda pequeno, o pai o levou para voar num velho biplano.",
+    [
+     "Formou-se em West Point em 1950 e virou piloto de caça;",
+     "Formou-se em West Point em mil novecentos e cinquenta, e virou piloto de caça;"
+    ],
+    [
+     "depois, piloto de testes; em 1962, a NASA o escolheu.",
+     "depois foi piloto de testes, e em mil novecentos e sessenta e dois, a NASA o escolheu."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1928",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Indiana, EUA",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "O primeiro voo com o pai"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1962",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Astronauta da NASA",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Duas semanas numa cápsula",
+   "lines": [
+    [
+     "Em dezembro de 1965, ele partiu na Gemini 7 com Jim Lovell;",
+     "Em dezembro de mil novecentos e sessenta e cinco, ele partiu na Gemini Sete, com Jim Lovell;"
+    ],
+    [
+     "os dois passaram quase 14 dias numa cápsula minúscula;",
+     "os dois passaram quase catorze dias numa cápsula minúscula;"
+    ],
+    [
+     "a Gemini 6 chegou ao lado: o 1º encontro no espaço.",
+     "lá em cima, a Gemini Seis chegou quase lado a lado: o primeiro encontro de naves no espaço."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "14 dias",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Gemini 7, 1965",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Gemini 6 e 7 no espaço, 1965"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Uma mudança ousada",
+   "lines": [
+    [
+     "A Apollo 8 deveria apenas dar voltas ao redor da Terra;",
+     "A Apollo Oito deveria apenas dar voltas ao redor da Terra;"
+    ],
+    [
+     "mas em agosto de 1968, a NASA decidiu: ela iria até a Lua;",
+     "mas em agosto de mil novecentos e sessenta e oito, a NASA decidiu: ela iria até a Lua."
+    ],
+    [
+     "Em 21 de dezembro, o Saturno V decolou com os três;",
+     "Em vinte e um de dezembro, o Saturno Cinco decolou com os três;"
+    ],
+    "horas depois, veio a ordem de seguir para a Lua,",
+    [
+     "os primeiros humanos a deixar a órbita da Terra.",
+     "e eles se tornaram os primeiros humanos a deixar a órbita da Terra."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Agosto 1968",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Destino: a Lua",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "O Saturno V decola, 21/12/1968"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Ao redor da Lua",
+   "lines": [
+    "Três dias depois, na véspera de Natal, chegaram à Lua;",
+    "foram os primeiros a ver o lado oculto da Lua;",
+    [
+     "deram 10 voltas ao redor dela, em cerca de 20 horas;",
+     "deram dez voltas ao redor dela, em cerca de vinte horas;"
+    ],
+    "Bill Anders fotografou a Terra nascendo no horizonte lunar;",
+    [
+     "Borman: a Terra era a única coisa colorida no universo.",
+     "Borman disse que a Terra era a única coisa colorida no universo."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "A Apollo 8 ao redor da Lua"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "10",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "voltas ao redor da Lua",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "A única cor",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "a Terra, vista da Lua",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Uma mensagem de Natal",
+   "lines": [
+    "Naquela noite, eles falaram ao vivo pela televisão;",
+    [
+     "leram o Gênesis: No princípio, Deus criou os céus e a terra;",
+     "leram o Gênesis: No princípio, Deus criou os céus e a terra;"
+    ],
+    "cerca de um bilhão de pessoas estavam assistindo;",
+    "Borman se despediu: Boa noite, boa sorte, feliz Natal,",
+    "e que Deus abençoe todos vocês, na boa Terra."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Natal de 1968: a Lua na TV"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1 bilhão",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "de pessoas assistindo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  O caminho para a Lua",
+   "lines": [
+    [
+     "Sete meses depois, a Apollo 11 pousou na Lua;",
+     "Sete meses depois, a Apollo Onze pousou na Lua;"
+    ],
+    [
+     "e a foto do nascer da Terra mudou como vemos o planeta.",
+     "e a foto do nascer da Terra mudou o jeito de vermos o nosso planeta."
+    ],
+    [
+     "Frank Borman morreu em 2023, aos 95 anos.",
+     "Frank Borman morreu em dois mil e vinte e três, aos noventa e cinco anos."
+    ],
+    "Se você visse a Terra da Lua, o que diria primeiro?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Apollo 11",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Julho de 1969",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "2023",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Aos 95 anos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se você visse a Terra da Lua,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "o que diria primeiro?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 21 de dezembro, lembramos de Frank Borman.",
+     "e neste vinte e um de dezembro, lembramos de Frank Borman."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Borman",
+    "years": "1928 – 2023"
+   }
+  }
+ ]
+}

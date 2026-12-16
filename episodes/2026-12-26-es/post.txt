@@ -1,0 +1,23 @@
+Título: Charles Babbage: una computadora en la era del vapor | Hace 235 años
+
+El 26 de diciembre de 1791 nació en Londres Charles Babbage, el matemático que soñó con hacer cálculos con engranajes y al que hoy llaman el padre de la computadora.
+
+En su época, las tablas de números que usaban astrónomos y navegantes las calculaban personas, a mano. En 1821, Babbage y su amigo John Herschel revisaban unas tablas astronómicas y encontraban un error tras otro. Babbage exclamó que ojalá esos cálculos los hiciera una máquina de vapor, y Herschel le respondió que era muy posible.
+
+En 1822 construyó un pequeño modelo de su máquina diferencial. Con dinero del gobierno británico, el ingeniero Joseph Clement fabricó las piezas; la máquina completa habría necesitado unas 25.000. En 1832 funcionó una séptima parte, que Babbage mostraba a los invitados de sus veladas. Pero en 1833 una disputa con Clement detuvo el trabajo; el gobierno había gastado más de 17.000 libras y en 1842 abandonó el proyecto.
+
+En 1834 Babbage imaginó algo aún mayor: la máquina analítica, capaz de cualquier cálculo. Tarjetas perforadas, como las de los telares de Jacquard, le dirían qué hacer. Tendría un almacén para guardar números, como la memoria, y un molino para calcular, como el procesador: el plano de una computadora moderna, un siglo antes de tiempo.
+
+La joven matemática Ada Lovelace entendió su idea como nadie. En 1843 publicó una traducción de un artículo sobre la máquina con notas propias más largas que el texto original. En la nota G explicó cómo calcular los números de Bernoulli, lo que muchos consideran el primer programa de computadora, e imaginó que la máquina podría incluso componer música.
+
+Más tarde Babbage diseñó una segunda máquina diferencial, con unas 8.000 piezas, pero murió en Londres en 1871 sin ver terminada ninguna de sus máquinas. En 1991, por el bicentenario de su nacimiento, el Museo de Ciencias de Londres la construyó siguiendo sus planos: cinco toneladas de engranajes que funcionaron a la perfección.
+
+Hoy cada computadora tiene memoria, procesador y programas, las mismas ideas de Babbage y Ada de hace casi dos siglos.
+
+Nuestra pregunta: Si tardaran cien años en entenderte, ¿seguirías adelante?
+
+Cuéntanos tu respuesta en los comentarios.
+
+La narración es una voz generada por IA y este video se hizo con ayuda de IA. Si encuentras un error, avísanos en los comentarios.
+
+#UnDíaComoHoy #QuiénCambióElMundoHoy #CharlesBabbage #AdaLovelace #Computación #Historia

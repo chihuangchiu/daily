@@ -1,0 +1,435 @@
+{
+ "date": "2026-12-26",
+ "mmdd": "12.26",
+ "lang": "es",
+ "person": "Charles Babbage",
+ "event": "nacimiento (1791, Londres)",
+ "title": "Charles Babbage: una computadora en la era del vapor | Hace 235 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Diseñó una computadora en plena era del vapor.",
+    [
+     "¿Quién cambió el mundo hoy? 26 de diciembre.",
+     "¿Quién cambió el mundo hoy? Veintiséis de diciembre."
+    ],
+    [
+     "Hace 235 años, en Londres,",
+     "Hace doscientos treinta y cinco años, en Londres,"
+    ],
+    "nació Charles Babbage, un matemático genial,",
+    "que soñó con hacer cálculos con engranajes,",
+    "y hoy lo llaman el padre de la computadora."
+   ],
+   "data": {
+    "hook": "Una computadora\nen la era del vapor",
+    "sub": "1791  ──  2026",
+    "sub_at": 2,
+    "name": "Babbage",
+    "name_years": "Charles Babbage · 1791 – 1871",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.38,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Tablas llenas de errores",
+   "lines": [
+    "Entonces, las tablas de números las calculaban personas, a mano.",
+    [
+     "En 1821, Babbage y su amigo John Herschel revisaban unas tablas,",
+     "En mil ochocientos veintiuno, Babbage y su amigo John Herschel revisaban unas tablas, y hallaban un error tras otro,"
+    ],
+    [
+     "Babbage: ojalá una máquina de vapor hiciera esto,",
+     "Babbage exclamó que ojalá estos cálculos los hiciera una máquina de vapor,"
+    ],
+    "y Herschel le respondió que era muy posible."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "A mano",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Tablas calculadas por personas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Revisando tablas a mano, 1821"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  La máquina diferencial",
+   "lines": [
+    [
+     "En 1822 construyó un pequeño modelo de su máquina diferencial,",
+     "En mil ochocientos veintidós construyó un pequeño modelo de su máquina diferencial,"
+    ],
+    [
+     "con dinero público, Joseph Clement hizo las piezas,",
+     "con dinero del gobierno, el ingeniero Joseph Clement hizo las piezas,"
+    ],
+    [
+     "en 1832 funcionó una séptima parte de la máquina,",
+     "en mil ochocientos treinta y dos funcionó una séptima parte de la máquina,"
+    ],
+    [
+     "pero en 1833 una disputa con Clement lo detuvo todo,",
+     "pero en mil ochocientos treinta y tres, una disputa con Clement lo detuvo todo,"
+    ],
+    [
+     "el gobierno gastó más de 17.000 libras, y se rindió.",
+     "el gobierno había gastado más de diecisiete mil libras, y se rindió."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1822",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Un pequeño modelo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "El taller de Joseph Clement"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "17.000",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "libras gastadas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  La máquina analítica",
+   "lines": [
+    [
+     "En 1834 imaginó la máquina analítica, para todo cálculo,",
+     "En mil ochocientos treinta y cuatro imaginó la máquina analítica, capaz de cualquier cálculo,"
+    ],
+    "tarjetas perforadas, como las de los telares, le dirían qué hacer,",
+    "tendría un almacén para los números, como la memoria,",
+    "y un molino para calcular, como el procesador:",
+    "el plano de una computadora moderna, un siglo antes."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1834",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "La máquina analítica",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Tarjetas perforadas de un telar Jacquard"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "cards",
+        "cards": [
+         {
+          "head": "Almacén",
+          "sub": "Memoria"
+         },
+         {
+          "head": "Molino",
+          "sub": "Procesador",
+          "at": 4
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Ada Lovelace",
+   "lines": [
+    "La joven matemática Ada Lovelace entendió su idea como nadie,",
+    [
+     "en 1843 publicó notas sobre ella, más largas que el artículo original,",
+     "en mil ochocientos cuarenta y tres publicó notas sobre ella, más largas que el artículo original,"
+    ],
+    [
+     "en la nota G, explicó cómo calcular los números de Bernoulli:",
+     "en la nota G, explicó cómo calcular los números de Bernoulli,"
+    ],
+    "para muchos, el primer programa de computadora,",
+    "e imaginó que la máquina podría incluso componer música."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Las notas de Ada Lovelace, 1843"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Nota G",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "El primer programa",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Música",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Una máquina creativa",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Cien años tarde",
+   "lines": [
+    [
+     "Luego diseñó otra máquina diferencial, de 8.000 piezas,",
+     "Luego diseñó una segunda máquina diferencial, con unas ocho mil piezas,"
+    ],
+    [
+     "pero murió en Londres en 1871, sin ver ninguna terminada,",
+     "pero murió en Londres en mil ochocientos setenta y uno, sin ver ninguna terminada,"
+    ],
+    [
+     "en 1991, por su bicentenario,",
+     "en mil novecientos noventa y uno, por su bicentenario,"
+    ],
+    "el Museo de Ciencias de Londres la construyó con sus planos,",
+    "cinco toneladas de engranajes, y funcionó a la perfección."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "8.000",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "piezas en su segundo diseño",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "1871",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Sin ver su máquina terminada",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "La máquina diferencial 2, en 1991"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Su legado",
+   "lines": [
+    [
+     "Cada computadora tiene memoria, procesador y programas,",
+     "Hoy, cada computadora tiene memoria, procesador y programas,"
+    ],
+    "las ideas de Babbage y Ada, de hace casi dos siglos.",
+    "Si tardaran cien años en entenderte, ¿seguirías adelante?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Hoy",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Memoria, procesador, programa",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si tardaran cien años en entenderte,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "¿seguirías adelante?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 26 de diciembre, recordamos a Charles Babbage.",
+     "y este veintiséis de diciembre, recordamos a Charles Babbage."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Babbage",
+    "years": "1791 – 1871"
+   }
+  }
+ ]
+}

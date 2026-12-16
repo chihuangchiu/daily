@@ -67,3 +67,4 @@
 | 2026-12-23 | John Bardeen | primer transistor demostrado en los Laboratorios Bell (1947, Murray Hill, Nueva Jersey) |
 | 2026-12-24 | Franz Xaver Gruber y Joseph Mohr | estreno de Noche de paz (1818, Oberndorf, cerca de Salzburgo, Austria) |
 | 2026-12-25 | Clara Barton | nacimiento (1821, North Oxford, Massachusetts) — fundadora de la Cruz Roja Americana |
+| 2026-12-26 | Charles Babbage | nacimiento (1791, Londres) — pionero de la computación |

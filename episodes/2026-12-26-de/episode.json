@@ -1,0 +1,471 @@
+{
+ "date": "2026-12-26",
+ "mmdd": "12.26",
+ "lang": "de",
+ "person": "Charles Babbage",
+ "event": "Geburtstag (1791, London)",
+ "title": "Charles Babbage: Ein Computer im Zeitalter des Dampfes",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Er entwarf einen Computer im Zeitalter der Dampfmaschine.",
+    [
+     "Wer hat heute die Welt verändert? Der 26. Dezember.",
+     "Wer hat heute die Welt verändert? Der sechsundzwanzigste Dezember."
+    ],
+    [
+     "Heute vor 235 Jahren kam in London zur Welt:",
+     "Heute vor zweihundertfünfunddreißig Jahren wurde in London ein Mathematiker geboren:"
+    ],
+    [
+     "Charles Babbage, der von Zahnrad-Rechnern träumte.",
+     "Charles Babbage, der von Rechenmaschinen aus Zahnrädern träumte."
+    ]
+   ],
+   "data": {
+    "hook": "Ein Computer im\nZeitalter des Dampfes",
+    "sub": "1791  ──  2026",
+    "sub_at": 2,
+    "name": "Babbage",
+    "name_years": "Charles Babbage · 1791 – 1871",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.38,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Fehler in den Tabellen",
+   "lines": [
+    [
+     "Seeleute brauchten Tabellen, von Hand berechnet.",
+     "Seeleute und Astronomen brauchten Zahlentabellen, von Hand berechnet."
+    ],
+    [
+     "1821 prüften Babbage und John Herschel solche Tabellen",
+     "Achtzehnhunderteinundzwanzig prüften Babbage und sein Freund John Herschel solche Tabellen"
+    ],
+    "und fanden einen Fehler nach dem anderen.",
+    [
+     "Babbage seufzte: Wenn das doch mit Dampf berechnet würde!",
+     "Babbage seufzte: Ich wünschte, diese Rechnungen würden mit Dampf erledigt!"
+    ],
+    "Herschel antwortete: Das ist durchaus möglich."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Tabellen",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "von Hand gerechnet",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Tabellen prüfen, 1821"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Dampf",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "statt Handarbeit?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Die Differenzmaschine",
+   "lines": [
+    [
+     "Babbage baute ein Modell, der Staat zahlte für mehr.",
+     "Babbage baute ein Modell, und die Regierung zahlte für eine große Maschine."
+    ],
+    [
+     "Joseph Clement fertigte die Teile, rund 25.000.",
+     "Der Werkzeugmacher Joseph Clement fertigte die Teile, rund fünfundzwanzigtausend."
+    ],
+    [
+     "1832 lief ein Teilstück, etwa ein Siebtel der Maschine.",
+     "Achtzehnhundertzweiunddreißig lief ein Teilstück, etwa ein Siebtel der Maschine."
+    ],
+    [
+     "Doch nach einem Streit mit Clement stand der Bau 1833 still.",
+     "Doch nach einem Streit mit Clement stand der Bau achtzehnhundertdreiunddreißig still."
+    ],
+    "Über siebzehntausend Pfund waren ausgegeben."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Die Werkstatt von Joseph Clement"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "1833",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Baustopp",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "17.000",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "Pfund",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Die Analytische Maschine",
+   "lines": [
+    [
+     "Seine kühnere Idee: eine Maschine für jede Rechnung.",
+     "Da hatte Babbage schon eine kühnere Idee: eine Maschine für jede Rechnung."
+    ],
+    "Gesteuert mit Lochkarten, wie beim Jacquard-Webstuhl,",
+    [
+     "mit Speicher für Zahlen und einem Rechenwerk, der Mühle.",
+     "mit einem Speicher für Zahlen und einem Rechenwerk, der Mühle."
+    ],
+    [
+     "Der Bauplan heutiger Computer, ein Jahrhundert zu früh.",
+     "Das ist der Bauplan heutiger Computer, ein Jahrhundert zu früh."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Lochkarten am Jacquard-Webstuhl"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Speicher",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "+ Mühle",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1834",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "ein Jahrhundert zu früh",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Ada Lovelace",
+   "lines": [
+    [
+     "Die Mathematikerin Ada Lovelace verstand ihn gut.",
+     "Die junge Mathematikerin Ada Lovelace verstand ihn besonders gut."
+    ],
+    [
+     "1843 übersetzte sie einen Artikel über die Maschine",
+     "Achtzehnhundertdreiundvierzig übersetzte sie einen Artikel über die Maschine"
+    ],
+    [
+     "und zeigte, wie sie Bernoulli-Zahlen berechnen sollte,",
+     "und zeigte in ihren Anmerkungen, wie sie Bernoulli-Zahlen berechnen sollte,"
+    ],
+    "oft das erste Computerprogramm genannt.",
+    [
+     "Sie webe algebraische Muster wie der Webstuhl Blumen.",
+     "Sie schrieb, die Maschine webe algebraische Muster, so wie der Webstuhl Blumen und Blätter webt."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Adas Anmerkungen, 1843"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Programm",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "das erste?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Muster",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "wie Blumen im Stoff",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Hundert Jahre zu spät",
+   "lines": [
+    [
+     "Als er 1871 starb, war keine große Maschine fertig.",
+     "Doch als er achtzehnhunderteinundsiebzig in London starb, war keine seiner großen Maschinen fertig."
+    ],
+    [
+     "1991, zu seinem zweihundertsten Geburtstag,",
+     "Neunzehnhunderteinundneunzig, zu seinem zweihundertsten Geburtstag,"
+    ],
+    [
+     "baute das Science Museum sie nach seinen Plänen:",
+     "baute das Science Museum in London die Maschine nach seinen Plänen."
+    ],
+    [
+     "fünf Tonnen, 8.000 Teile, und sie rechnete richtig.",
+     "Fünf Tonnen schwer, achttausend Teile, und sie rechnete richtig."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1871",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "nichts vollendet",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Differenzmaschine Nr. 2, 1991"
+       },
+       {
+        "text": "5 Tonnen · sie rechnet",
+        "style": "mid"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Sein Vermächtnis",
+   "lines": [
+    [
+     "Speicher, Prozessor, Programm: alles mit Zahnrädern.",
+     "Speicher, Prozessor, Programm: Babbage plante das alles mit Zahnrädern."
+    ],
+    "Man nennt ihn heute den Vater des Computers.",
+    [
+     "Würdest du weitermachen, wenn die Welt 100 Jahre braucht?",
+     "Würdest du weitermachen, wenn die Welt hundert Jahre braucht?"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Speicher",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "Prozessor · Programm",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "Vater",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "des Computers",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Würdest du weitermachen,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "wenn die Welt 100 Jahre braucht?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 26. Dezember erinnern wir an Charles Babbage.",
+     "und am sechsundzwanzigsten Dezember erinnern wir an Charles Babbage."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Babbage",
+    "years": "1791 – 1871"
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+Titel: Charles Babbage: Ein Computer im Zeitalter des Dampfes | Vor 235 Jahren
+
+Am 26. Dezember 1791 wurde in London Charles Babbage geboren, ein Mathematiker, der von Rechenmaschinen aus Zahnrädern träumte.
+
+Seeleute und Astronomen arbeiteten damals mit Zahlentabellen, die Menschen von Hand berechnet hatten. 1821 prüften Babbage und sein Freund John Herschel solche Tabellen und fanden einen Fehler nach dem anderen. Babbage seufzte: „Ich wünschte, diese Rechnungen würden mit Dampf erledigt!" Herschel antwortete: „Das ist durchaus möglich."
+
+Babbage baute ein Modell seiner Differenzmaschine, und die britische Regierung bezahlte eine große Version. Der Werkzeugmacher Joseph Clement fertigte die Teile, rund 25.000 sollten es werden. 1832 lief ein Teilstück, etwa ein Siebtel der Maschine. Doch nach einem Streit mit Clement stand der Bau 1833 still, nachdem über 17.000 Pfund ausgegeben waren.
+
+Da hatte Babbage schon eine kühnere Idee: die Analytische Maschine, die jede beliebige Rechnung ausführen sollte. Gesteuert werden sollte sie mit Lochkarten wie beim Jacquard-Webstuhl, mit einem Speicher für Zahlen und einem Rechenwerk, der „Mühle". Das ist der Bauplan heutiger Computer, ein Jahrhundert zu früh.
+
+Die junge Mathematikerin Ada Lovelace verstand ihn besonders gut. 1843 übersetzte sie einen Artikel über die Maschine und zeigte in ihren Anmerkungen, wie sie Bernoulli-Zahlen berechnen sollte. Das gilt oft als das erste Computerprogramm. Sie schrieb, die Maschine webe algebraische Muster, so wie der Jacquard-Webstuhl Blumen und Blätter webt.
+
+Als Babbage am 18. Oktober 1871 in London starb, war keine seiner großen Maschinen fertig. 1991, zu seinem 200. Geburtstag, baute das Science Museum in London seine Differenzmaschine Nr. 2 nach seinen Plänen: fünf Tonnen schwer, 8.000 Teile, und sie rechnete richtig.
+
+Speicher, Prozessor, Programm: Babbage hatte das alles mit Zahnrädern geplant. Heute nennt man ihn den Vater des Computers.
+
+Unsere Frage an dich: Würdest du weitermachen, wenn die Welt hundert Jahre braucht, um dich zu verstehen?
+
+Schreib deine Antwort in die Kommentare.
+
+Die Erzählstimme ist KI-generiert, und dieses Video wurde mit Hilfe von KI erstellt. Wenn dir ein Fehler auffällt, schreib es gern in die Kommentare.
+
+#AnDiesemTag #WerHatHeuteDieWeltVerändert #CharlesBabbage #AdaLovelace #Computer #Geschichte

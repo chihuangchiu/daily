@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-22",
+ "weather": {
+  "city": "台北",
+  "summary": "晴時多雲，冷氣團減弱，15至22度，降雨機率百分之二十，白天回暖、早晚仍涼"
+ },
+ "sky": "冬至，太陽走進摩羯座，盈凸月走進雙子座，水星與獅子座木星三分相",
+ "opening": "大家週二早安，我是卡卡夫人！今天冬至，太陽走進摩羯座，摩羯座的朋友生日快樂！記得吃碗湯圓。你身邊有摩羯座嗎？留言告訴我！今天月亮走進雙子座，十二星座運勢，從第十二名倒數！",
+ "open_scene": "雙手放鬆擺在桌上，說話時輕輕點頭、偶爾歪頭微笑",
+ "outfit": "深紫色絲絨上衣，披著金色細邊的深藍色披肩，不戴帽子",
+ "signs": [
+  {"rank": 12, "key": "pisces", "love": 2, "work": 1, "money": 2, "color": "淡紫色", "hex": "#c8a2d8", "num": "12",
+   "tip": "步調慢一點，先把小事做完。", "say": "放慢腳步，先做小事。"},
+  {"rank": 11, "key": "sagittarius", "love": 2, "work": 2, "money": 2, "color": "寶藍色", "hex": "#1f4fa8", "num": "3",
+   "tip": "意見容易不同，多聽一聽再回應。", "say": "多聽一聽，再回應。"},
+  {"rank": 10, "key": "virgo", "love": 2, "work": 3, "money": 2, "color": "米白色", "hex": "#f3ecdc", "num": "18",
+   "tip": "別對自己太嚴格，做到八成就很好。", "say": "放過自己，八成就好。"},
+  {"rank": 9, "key": "cancer", "love": 4, "work": 2, "money": 2, "color": "銀灰色", "hex": "#b8bcc4", "num": "2",
+   "tip": "感情運溫和，給身邊人一個擁抱。", "say": "給身邊人，一個擁抱。"},
+  {"rank": 8, "key": "taurus", "love": 3, "work": 4, "money": 2, "color": "薄荷綠", "hex": "#98e0c0", "num": "15",
+   "tip": "工作穩穩來，按部就班最有效。", "say": "按部就班，最有效。"},
+  {"rank": 7, "key": "scorpio", "love": 4, "work": 3, "money": 3, "color": "酒紅色", "hex": "#8b1e3f", "num": "13",
+   "tip": "魅力提升，主動問候有好回音。", "say": "主動問候，有回音！"},
+  {"rank": 6, "key": "aries", "love": 4, "work": 3, "money": 4, "color": "火焰紅", "hex": "#e8332a", "num": "9",
+   "tip": "點子很多，挑一個馬上動手！", "say": "挑一個，馬上做！"},
+  {"rank": 5, "key": "leo", "love": 3, "work": 4, "money": 5, "color": "金黃色", "hex": "#f2b705", "num": "19",
+   "tip": "人緣不錯，合作的事會很順！", "say": "找人合作，更順利！"},
+  {"rank": 4, "key": "capricorn", "love": 4, "work": 5, "money": 4, "color": "墨綠色", "hex": "#1f4d3a", "num": "10",
+   "tip": "生日快樂，新的一歲訂個小目標！", "say": "生日快樂，訂個目標！"},
+  {"rank": 3, "key": "aquarius", "love": 4, "work": 5, "money": 5, "color": "電光藍", "hex": "#2f6fff", "num": "4",
+   "tip": "靈感一直來，適合動腦想企劃！", "say": "想企劃，靈感多！"},
+  {"rank": 2, "key": "libra", "love": 5, "work": 4, "money": 5, "color": "粉紅色", "hex": "#f4a6c0", "num": "6",
+   "tip": "社交運很旺，約朋友聊聊天吧！", "say": "約朋友，聊聊天！"},
+  {"rank": 1, "key": "gemini", "love": 5, "work": 5, "money": 5, "color": "天空藍", "hex": "#87ceeb", "num": "21",
+   "tip": "月亮來到本座，勇敢說出想法！", "say": "說出想法，被看見！"}
+ ],
+ "bonus": [
+  {
+   "chip": "今日開運飲品",
+   "title": "暖呼呼桂圓紅棗茶",
+   "lines": ["雙子月好心情，暖暖迎好運", "早晚仍偏涼，熱茶暖手心"],
+   "say": "最後是卡卡夫人的開運推薦！冬至來杯桂圓紅棗茶，暖暖甜甜，好運跟著回升！",
+   "img_prompt": "a steaming glass mug of Taiwanese longan and red jujube tea, dark amber tea with plump red dates and dried longans floating inside, a small ceramic saucer with extra red dates and longans beside it on a wooden table, a cozy window with soft winter morning light in the background. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  },
+  {
+   "chip": "今日開運小習慣",
+   "title": "整理桌面迎好運",
+   "lines": ["太陽進摩羯，有條理好運到", "桌面清爽，心情也跟著清爽"],
+   "say": "今日開運小習慣，是整理桌面！太陽走進摩羯座，桌面清爽，好運也跟著來！",
+   "img_prompt": "a neat and tidy wooden desk by a window, a few books stacked neatly, a pen holder, a small potted succulent, a warm glowing desk lamp, a cup of tea, soft winter morning light, everything organized, calm and fresh. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  }
+ ]
+}

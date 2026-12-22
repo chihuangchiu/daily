@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-23",
+ "weather": {
+  "city": "台北",
+  "summary": "多雲時晴，白天回暖，17至26度，降雨機率百分之二十，週五起強烈冷氣團或寒流南下"
+ },
+ "sky": "月亮在雙子座、接近滿月，水星與獅子座木星三分相",
+ "opening": "大家週三早安，我是卡卡夫人！明天就是平安夜了，白天回暖，晚上出門記得帶件外套。今年你最想收到什麼禮物？留言告訴我！今天月亮在雙子座，十二星座運勢，從第十二名倒數！",
+ "open_scene": "雙手輕輕交疊放在桌上，說到留言時對著鏡頭親切地笑一下",
+ "outfit": "駝色針織開襟外套，內搭白色高領上衣，不戴帽子",
+ "signs": [
+  {"rank": 12, "key": "sagittarius", "love": 1, "work": 2, "money": 2, "color": "橘色", "hex": "#f28c28", "num": "27",
+   "tip": "計畫容易生變，保留一點彈性。", "say": "保留彈性，不慌張。"},
+  {"rank": 11, "key": "pisces", "love": 2, "work": 2, "money": 2, "color": "海水藍", "hex": "#3fa7c9", "num": "7",
+   "tip": "腦袋有點亂，列個清單理一理。", "say": "列個清單，理一理。"},
+  {"rank": 10, "key": "virgo", "love": 2, "work": 3, "money": 2, "color": "奶茶色", "hex": "#c8a27c", "num": "5",
+   "tip": "事情變多了，一次專心做一件。", "say": "一次一件，慢慢來。"},
+  {"rank": 9, "key": "aries", "love": 2, "work": 2, "money": 4, "color": "珊瑚紅", "hex": "#ff6f61", "num": "1",
+   "tip": "財運小有起色，記帳會有收穫！", "say": "記個帳，有收穫！"},
+  {"rank": 8, "key": "cancer", "love": 4, "work": 2, "money": 3, "color": "珍珠白", "hex": "#f5f2ea", "num": "16",
+   "tip": "家人是後盾，晚上一起吃頓飯。", "say": "陪家人，吃頓飯。"},
+  {"rank": 7, "key": "scorpio", "love": 4, "work": 3, "money": 3, "color": "深紫色", "hex": "#4b2a6b", "num": "8",
+   "tip": "魅力加分，打扮一下再出門！", "say": "打扮一下，更有自信！"},
+  {"rank": 6, "key": "taurus", "love": 3, "work": 4, "money": 3, "color": "森林綠", "hex": "#2e7d4f", "num": "24",
+   "tip": "穩定發揮，今天的努力會被看見。", "say": "穩穩做，被看見。"},
+  {"rank": 5, "key": "capricorn", "love": 4, "work": 4, "money": 4, "color": "咖啡色", "hex": "#6f4e37", "num": "28",
+   "tip": "太陽在本座，訂下新年小計畫！", "say": "新年計畫，現在訂！"},
+  {"rank": 4, "key": "aquarius", "love": 4, "work": 5, "money": 4, "color": "湖水綠", "hex": "#40c4b4", "num": "11",
+   "tip": "腦筋轉得快，難題迎刃而解！", "say": "動動腦，難題解開！"},
+  {"rank": 3, "key": "leo", "love": 4, "work": 4, "money": 5, "color": "橘紅色", "hex": "#ff5a1f", "num": "33",
+   "tip": "人氣旺旺，聚會中成為焦點！", "say": "聚會中，當焦點！"},
+  {"rank": 2, "key": "gemini", "love": 5, "work": 5, "money": 4, "color": "檸檬黃", "hex": "#f7e04b", "num": "14",
+   "tip": "滿月在本座，心願大聲說出來！", "say": "說出心願，好運來！"},
+  {"rank": 1, "key": "libra", "love": 5, "work": 5, "money": 5, "color": "玫瑰金", "hex": "#d4a59a", "num": "23",
+   "tip": "人緣好到爆，邀約一個接一個！", "say": "好人緣，邀約不斷！"}
+ ],
+ "bonus": [
+  {
+   "chip": "今日開運美食",
+   "title": "鬆軟舒芙蕾鬆餅",
+   "lines": ["滿月在雙子，輕盈甜點添好運", "白天回暖，早晚加件外套"],
+   "say": "最後是卡卡夫人的開運推薦！雙子座滿月，來份鬆軟的舒芙蕾鬆餅，輕盈甜蜜好心情！",
+   "img_prompt": "a stack of three fluffy Japanese souffle pancakes on a pastel ceramic plate, topped with a pat of melting butter, fresh strawberries and a drizzle of golden honey, light airy jiggly texture, a small honey jar and a fork beside the plate on a wooden table, soft morning light from a window in the background. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  },
+  {
+   "chip": "今日開運去處",
+   "title": "河濱公園賞滿月",
+   "lines": ["雙子座滿月，夜晚抬頭賞月", "多雲時晴，散步剛剛好"],
+   "say": "今日開運去處，是河濱公園！今晚月亮又大又圓，散散步、賞賞月，心情跟著放鬆！",
+   "img_prompt": "a peaceful riverside park at night under a huge bright full moon, a winding walking path along the calm river with softly glowing lamp posts, the full moon reflected on the water, an empty wooden bench, leafy trees and distant city lights, starry night sky. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  }
+ ]
+}

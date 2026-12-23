@@ -1,0 +1,406 @@
+{
+ "date": "2027-01-03",
+ "mmdd": "01.03",
+ "lang": "pt",
+ "person": "Lucretia Mott",
+ "event": "nascimento (1793, Nantucket, Massachusetts)",
+ "title": "Lucretia Mott: proibida de falar, criou sua própria convenção | Há 234 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Proibida de falar, ela organizou sua própria convenção!",
+    [
+     "Quem mudou o mundo hoje? 3 de janeiro.",
+     "Quem mudou o mundo hoje? Três de janeiro."
+    ],
+    [
+     "Há 234 anos, em 3 de janeiro de 1793,",
+     "Há duzentos e trinta e quatro anos, em três de janeiro de mil setecentos e noventa e três,"
+    ],
+    "nascia na ilha de Nantucket, Lucretia Mott,",
+    "uma quaker que lutou contra a escravidão e pelas mulheres."
+   ],
+   "data": {
+    "hook": "Proibida de falar,\ncriou sua convenção",
+    "sub": "1793  ──  2027",
+    "sub_at": 2,
+    "name": "Mott",
+    "name_years": "Lucretia Mott · 1793 – 1880",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.34,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  A ilha dos baleeiros",
+   "lines": [
+    "Nantucket era uma ilha de caçadores de baleias,",
+    "e seu pai era capitão de navio, quase sempre no mar;",
+    "a família era quaker, e anos depois se mudou para a Filadélfia."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Nantucket, ilha dos baleeiros"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Filadélfia",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "a cidade da sua vida",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  O salário injusto",
+   "lines": [
+    [
+     "Aos 13 anos, foi para o internato quaker Nine Partners,",
+     "Aos treze anos, foi para o internato quaker Nine Partners,"
+    ],
+    "onde depois virou professora;",
+    [
+     "as professoras ganhavam bem menos que os homens,",
+     "logo viu que as professoras ganhavam bem menos que os homens,"
+    ],
+    "e decidiu lutar por tudo o que as mulheres mereciam."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "A escola Nine Partners"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Salário menor",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "para as professoras",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Sem açúcar de escravos",
+   "lines": [
+    "Ela recusava algodão e açúcar feitos por escravizados;",
+    [
+     "em 1833, cofundou uma sociedade antiescravista de mulheres;",
+     "em mil oitocentos e trinta e três, ajudou a fundar uma sociedade antiescravista de mulheres;"
+    ],
+    [
+     "Em maio de 1838, uma multidão incendiou o Pennsylvania Hall,",
+     "Em maio de mil oitocentos e trinta e oito, uma multidão incendiou o Pennsylvania Hall,"
+    ],
+    "um salão antiescravista inaugurado só três dias antes;",
+    "e depois seguiu rumo à casa dos Mott;",
+    [
+     "Os Mott esperaram calmos; um amigo desviou a multidão.",
+     "Lucretia e James esperaram em casa, calmos, e um amigo desviou a multidão."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1833",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "mulheres contra a escravidão",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "O incêndio do Pennsylvania Hall, 1838"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Londres, 1840",
+   "lines": [
+    [
+     "Em 1840, foi delegada a uma convenção em Londres;",
+     "Em mil oitocentos e quarenta, foi a Londres como delegada à Convenção Mundial Contra a Escravidão;"
+    ],
+    "mas as mulheres foram proibidas de participar;",
+    "ali, conheceu a jovem Elizabeth Cady Stanton,",
+    [
+     "e nasceu a ideia de uma convenção das mulheres.",
+     "e nasceu a ideia de uma convenção pelos direitos das mulheres."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Londres, 1840: mulheres à parte"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Uma convenção",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "pelas mulheres",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Seneca Falls",
+   "lines": [
+    [
+     "Em julho de 1848,",
+     "Em julho de mil oitocentos e quarenta e oito,"
+    ],
+    "numa capela de Seneca Falls, em Nova York,",
+    "aconteceu a primeira convenção pelos direitos das mulheres;",
+    "lá foi lida a Declaração de Sentimentos:",
+    "todos os homens e mulheres são criados iguais;",
+    "e pedia direitos para as mulheres, até o direito de voto;",
+    [
+     "100 pessoas assinaram: 68 mulheres e 32 homens.",
+     "Cem pessoas assinaram: sessenta e oito mulheres e trinta e dois homens."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Seneca Falls, julho de 1848"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 6,
+      "items": [
+       {
+        "text": "Declaração",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "de Sentimentos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "100",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "68 mulheres · 32 homens",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    "Depois, sua casa virou um ponto da Ferrovia Subterrânea,",
+    "a rede que ajudava escravizados a fugir;",
+    [
+     "em 1866, presidiu a Associação pela Igualdade de Direitos;",
+     "em mil oitocentos e sessenta e seis, presidiu a Associação Americana pela Igualdade de Direitos;"
+    ],
+    [
+     "Morreu em 1880, aos 87 anos;",
+     "Morreu em mil oitocentos e oitenta, aos oitenta e sete anos;"
+    ],
+    [
+     "as americanas só ganharam o voto em 1920, quarenta anos depois.",
+     "as americanas só ganharam o voto em mil novecentos e vinte, quarenta anos depois."
+    ],
+    "Se as regras te deixassem de fora, o que você faria?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Ferrovia",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "Subterrânea",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "1866",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Igualdade de Direitos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 5,
+      "items": [
+       {
+        "text": "1920",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "o voto das mulheres",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se as regras te deixassem de fora,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       },
+       {
+        "text": "o que você faria?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 3 de janeiro, lembramos de Lucretia Mott.",
+     "e neste três de janeiro, lembramos de Lucretia Mott."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Lucretia Mott",
+    "years": "1793 – 1880"
+   }
+  }
+ ]
+}

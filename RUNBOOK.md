@@ -324,6 +324,17 @@ same time as the Japanese YouTube post (Tokyo 07:00; slots.py lists it as "ja YT
   pt short date/question chunks were said twice twice (caught by halves.sh; "Narradora calma e calorosa." fixed them); pt hook/date came
   out slow once (5–6 s) and a "ritmo rápido" style fixed it; ja chunk endings cut off twice (「落ち着いた温かいナレーター。はっきり、最後まで読む。」 fixed).
   Commons served no Clara Barton file to Image MCP (4 names, non-200); the Library of Congress copy of the 1904 Purdy photo worked.
+- **2026-12-23 weekly run, 12/28–01/03 (Lumière brothers, Casals, 濱野彌四郎 zh + Levi-Montalcini world, Edison, Coubertin, Clausius,
+  Lucretia Mott; 42 videos, ALL Gemini, 8 MiniMax clips all first try with aspect_ratio 9:16, NT$120).** Same orchestration as 12/16:
+  8 parallel asset forks (~15–20 min), then one day = 6 video forks per round (~30–35 min each). Shared helpers recreated in
+  /tmp/claude-0/s (asr1.py, post.py, lock.sh acquire|release media|git|build, media_upload.sh, media_remove.sh, VIDEO_FORK.md).
+  media_remove.sh must use `git rm --sparse --cached` in the sparse clone (without --sparse it fails and the mp4 stays on media).
+  Measured (scene-joined chunks, short styles; zh fast body style): zh 735–784 spoken chars → 164.1–169.5 s; en 2080–2227 → 163.0–169.7 s;
+  es 2174–2240 → 165.5–168.6 s; pt 2142–2209 → 163.0–169.9 s; ja 1025–1060 (incl. punct.) → 162.8–169.3 s; de 2125–2217 → 164.4–169.4 s.
+  First drafts usually ran 170–177 s: aim a little lower (zh ~745, en ~2120, es ~2190, pt ~2150, ja ~1020, de ~2150).
+  Whisper base misheard spoken four-digit counts ("mil noventa y tres", "tausenddreiundneunzig", 千九十三 → 1993/1399/1930): say
+  "more than a thousand" and keep the exact figure on screen. ja 「一月ついたち」 was heard as 1月2日; 「一月一日」 was heard right.
+  Reusing the already-checked subscribe-line chunk from the previous day of the same language worked every day.
 - A subtitle-only fix (spoken text unchanged) can be patched in both episode.json and timeline.json without
   re-running narrate.py.
 

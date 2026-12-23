@@ -1,0 +1,414 @@
+{
+ "date": "2026-12-30",
+ "mmdd": "12.30",
+ "lang": "pt",
+ "person": "Rita Levi-Montalcini",
+ "event": "morte (2012, Roma, aos 103 anos)",
+ "title": "Rita Levi-Montalcini: o Nobel que nasceu num quarto | Há 14 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Proibida de fazer ciência, ela montou um laboratório no quarto.",
+    [
+     "Quem mudou o mundo hoje? 30 de dezembro.",
+     "Quem mudou o mundo hoje? Trinta de dezembro."
+    ],
+    [
+     "Há 14 anos, em 2012, morria em Roma, aos 103 anos,",
+     "Há catorze anos, em trinta de dezembro de dois mil e doze, morria em Roma, aos cento e três anos,"
+    ],
+    "a cientista que descobriu como os nervos crescem:",
+    "Rita Levi-Montalcini."
+   ],
+   "data": {
+    "hook": "Um laboratório\nno quarto",
+    "sub": "2012  ──  2026",
+    "sub_at": 2,
+    "name": "Levi-Montalcini",
+    "name_years": "Rita Levi-Montalcini · 1909 – 2012",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.38,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  O não do pai",
+   "lines": [
+    [
+     "Nasceu em Turim, em 1909, judia, com uma irmã gêmea;",
+     "Ela nasceu em Turim, em mil novecentos e nove, numa família judia, com uma irmã gêmea;"
+    ],
+    [
+     "O pai achava que carreira atrapalharia uma mãe;",
+     "O pai achava que uma carreira atrapalharia a vida de esposa e mãe;"
+    ],
+    [
+     "Aos 20 anos, ela pediu a ele para estudar medicina;",
+     "Aos vinte anos, ela pediu a ele para estudar medicina;"
+    ],
+    [
+     "Em 1936, formou-se em medicina com a nota máxima.",
+     "Em mil novecentos e trinta e seis, formou-se em medicina com a nota máxima."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Pedindo ao pai, Turim"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "20 anos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "a decisão de estudar",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1936",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "médica, nota máxima",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  O laboratório no quarto",
+   "lines": [
+    [
+     "Em 1938, leis raciais tiraram os judeus da universidade;",
+     "Em mil novecentos e trinta e oito, as leis raciais de Mussolini expulsaram os judeus da universidade;"
+    ],
+    [
+     "Em 1940, montou um pequeno laboratório no próprio quarto,",
+     "Em mil novecentos e quarenta, montou um pequeno laboratório no próprio quarto,"
+    ],
+    "com um microscópio e uma incubadora feita pelo irmão;",
+    "Uma agulha de costura afiada virou o seu bisturi;",
+    [
+     "Comprava ovos de camponeses, dizendo: para meus bebês,",
+     "Comprava ovos dos camponeses, dizendo que eram para os seus bebês,"
+    ],
+    "e estudava, em embriões de galinha, como os nervos crescem;",
+    "Durante a guerra, viveu escondida em Florença com a família."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1938",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "as leis raciais",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Seu laboratório secreto, anos 1940"
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "Florença",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "escondida na guerra",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Um ano que virou trinta",
+   "lines": [
+    [
+     "Em 1947, Viktor Hamburger a chamou a Saint Louis, EUA;",
+     "Em mil novecentos e quarenta e sete, o embriologista Viktor Hamburger a convidou para Saint Louis, nos Estados Unidos;"
+    ],
+    "Era para ficar só alguns meses, e ela ficou trinta anos."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1947",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Saint Louis, EUA",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "30 anos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "em vez de alguns meses",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  A auréola",
+   "lines": [
+    [
+     "No início dos anos 50, um tumor de camundongo",
+     "No início dos anos cinquenta, um tumor de camundongo"
+    ],
+    "fez as fibras nervosas crescerem sem parar;",
+    "No Rio de Janeiro, numa placa de cultura,",
+    "as fibras cresceram ao redor do tumor, como uma auréola;",
+    [
+     "Uma substância nova: o fator de crescimento do nervo;",
+     "Ali havia uma substância desconhecida: o fator de crescimento do nervo;"
+    ],
+    [
+     "Com o bioquímico Stanley Cohen, ela a isolou.",
+     "Com o bioquímico Stanley Cohen, ela conseguiu isolar essa substância."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Uma auréola de nervos crescendo"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Saint Louis, com Stanley Cohen"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Estocolmo",
+   "lines": [
+    [
+     "Em 1986, aos 77 anos, ela e Cohen dividiram o Nobel,",
+     "Em mil novecentos e oitenta e seis, aos setenta e sete anos, Rita e Cohen dividiram o Prêmio Nobel de Medicina,"
+    ],
+    "pela descoberta dos fatores de crescimento;",
+    [
+     "A moça barrada pelo pai subiu ao palco em Estocolmo.",
+     "A moça que o pai não queria na universidade subiu ao palco em Estocolmo."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Prêmio Nobel, Estocolmo 1986"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    "De volta à Itália, dirigiu um instituto de pesquisa em Roma;",
+    [
+     "Em 2001, tornou-se senadora vitalícia,",
+     "Em dois mil e um, tornou-se senadora vitalícia,"
+    ],
+    "e sua fundação ajuda mulheres na África a estudar;",
+    "Ela disse uma vez que não era o corpo, e sim a mente;",
+    "Se fechassem a porta do seu sonho, você abriria outra em casa?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Roma",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "de volta à Itália",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "2001",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "senadora vitalícia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "103 anos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "eu sou a mente",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se fechassem a porta do seu sonho,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "você abriria outra em casa?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 30 de dezembro, lembramos de Levi-Montalcini.",
+     "e neste trinta de dezembro, lembramos de Rita Levi-Montalcini."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Rita Levi-Montalcini",
+    "years": "1909 – 2012"
+   }
+  }
+ ]
+}

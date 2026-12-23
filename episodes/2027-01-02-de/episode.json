@@ -1,0 +1,487 @@
+{
+ "date": "2027-01-02",
+ "mmdd": "01.02",
+ "lang": "de",
+ "person": "Rudolf Clausius",
+ "event": "Geburtstag (1822, Köslin)",
+ "title": "Rudolf Clausius: Warum Kaffee immer abkühlt",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Er fand heraus, warum heißer Kaffee immer abkühlt.",
+    [
+     "Wer hat heute die Welt verändert? Der 2. Januar.",
+     "Wer hat heute die Welt verändert? Der zweite Januar."
+    ],
+    [
+     "Am 2. Januar 1822 kam in Köslin, heute Polen, ein Junge zur Welt:",
+     "Am zweiten Januar achtzehnhundertzweiundzwanzig kam in Köslin, heute Polen, ein Junge zur Welt:"
+    ],
+    "Rudolf Clausius, der der Wärme ihr Gesetz gab."
+   ],
+   "data": {
+    "hook": "Warum Kaffee\nimmer abkühlt",
+    "sub": "1822  ──  2027",
+    "sub_at": 2,
+    "name": "Clausius",
+    "name_years": "Rudolf Clausius · 1822 – 1888",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.36,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Der Sohn des Pfarrers",
+   "lines": [
+    "Sein Vater war Pfarrer und leitete eine kleine Schule;",
+    [
+     "ab 1840 studierte er in Berlin Mathematik und Physik;",
+     "nach dem Gymnasium in Stettin studierte er ab achtzehnhundertvierzig in Berlin Mathematik und Physik;"
+    ],
+    [
+     "den Doktor machte er in Halle, über das Licht in der Luft.",
+     "seinen Doktor machte er in Halle, über das Licht in der Luft."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Die Schule seines Vaters in Köslin"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Halle",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "Licht am Himmel",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Das Rätsel der Dampfmaschine",
+   "lines": [
+    "Damals trieben Dampfmaschinen Fabriken und Eisenbahnen an;",
+    [
+     "doch keine verwandelte ihre ganze Wärme in Arbeit, aber warum?",
+     "doch keine Maschine verwandelte ihre ganze Wärme in Arbeit, aber warum?"
+    ],
+    [
+     "Carnot und Energieerhaltung: ein Widerspruch?",
+     "Carnots Prinzip und die Erhaltung der Energie schienen sich zu widersprechen;"
+    ],
+    [
+     "1850, mit 28, zeigte Clausius, dass beide zugleich gelten;",
+     "achtzehnhundertfünfzig, mit achtundzwanzig, zeigte Clausius, dass beide zugleich gelten;"
+    ],
+    [
+     "so formulierte er die zwei Hauptsätze der Wärmelehre.",
+     "so formulierte er die zwei Hauptsätze der Wärmelehre."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Das Zeitalter der Dampfmaschinen"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1850",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "mit 28",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "2 Hauptsätze",
+        "style": "huge",
+        "color": "red",
+        "size": 90
+       },
+       {
+        "text": "der Wärmelehre",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Wärme fließt nur bergab",
+   "lines": [
+    [
+     "Wärme fließt von selbst nur von heiß zu kalt;",
+     "Sein Gedanke ist einfach: Wärme fließt von selbst nur vom Heißen zum Kalten;"
+    ],
+    [
+     "Kaffee kühlt ab, Eis schmilzt, umgekehrt nie von allein.",
+     "Kaffee kühlt ab, Eis schmilzt, und umgekehrt geschieht das nie von allein."
+    ],
+    [
+     "Von kalt zu heiß braucht es Arbeit, wie der Kühlschrank Strom;",
+     "Vom Kalten zum Heißen geht es nur mit Arbeit, so wie der Kühlschrank Strom braucht;"
+    ],
+    [
+     "keine Maschine ist perfekt, Wärme geht verloren.",
+     "darum kann keine Maschine vollkommen sein; ein Teil der Wärme geht immer verloren."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Wärme fließt von heiß zu kalt"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Kühlschrank",
+        "style": "huge",
+        "color": "red",
+        "size": 100
+       },
+       {
+        "text": "braucht Strom",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Kein Motor",
+        "style": "huge",
+        "color": "red",
+        "size": 100
+       },
+       {
+        "text": "ist perfekt",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Ein neues Wort: Entropie",
+   "lines": [
+    [
+     "1865 gab er seiner wichtigsten Größe einen Namen: Entropie;",
+     "Achtzehnhundertfünfundsechzig gab er seiner wichtigsten Größe einen Namen: Entropie;"
+    ],
+    [
+     "das Wort ist griechisch und heißt Verwandlung.",
+     "das Wort kommt aus dem Griechischen und bedeutet Verwandlung."
+    ],
+    [
+     "Sein Fazit: Die Energie der Welt ist konstant,",
+     "Sein Fazit: Die Energie der Welt ist konstant,"
+    ],
+    "und die Entropie der Welt strebt einem Maximum zu;",
+    "von selbst wird die Welt also immer unordentlicher."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1865",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Entropie",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Energie",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "bleibt gleich",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Entropie",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "wächst",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Entropie: von Ordnung zu Unordnung"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Der Professor im Krieg",
+   "lines": [
+    [
+     "1870, im Deutsch-Französischen Krieg, lehrte Clausius in Bonn;",
+     "Achtzehnhundertsiebzig, im Deutsch-Französischen Krieg, lehrte Clausius in Bonn;"
+    ],
+    [
+     "mit 48 stellte er aus Studenten einen Sanitätstrupp auf;",
+     "mit achtundvierzig stellte er aus seinen Studenten einen Sanitätstrupp auf;"
+    ],
+    [
+     "er wurde am Bein verwundet, litt lebenslang Schmerzen.",
+     "er wurde am Bein verwundet und litt sein Leben lang an Schmerzen."
+    ],
+    [
+     "1875 starb seine Frau bei einer Geburt,",
+     "Fünf Jahre später starb seine Frau bei einer Geburt,"
+    ],
+    [
+     "und allein zog er sechs Kinder groß.",
+     "und allein zog er sechs Kinder groß."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1870",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Bonn",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Sein studentischer Sanitätstrupp, 1870"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "6 Kinder",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "allein erzogen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Sein Vermächtnis",
+   "lines": [
+    [
+     "Clausius starb am 24. August 1888 in Bonn;",
+     "Clausius starb am vierundzwanzigsten August achtzehnhundertachtundachtzig in Bonn;"
+    ],
+    [
+     "heute folgt jeder Motor, jeder Kühlschrank seinem Gesetz,",
+     "heute folgt jeder Motor, jedes Kraftwerk, jeder Kühlschrank seinem Gesetz,"
+    ],
+    [
+     "und wenn dein Kaffee abkühlt, siehst du es am Werk.",
+     "und wenn dein Kaffee abkühlt, siehst du sein Gesetz am Werk."
+    ],
+    [
+     "Wenn alles zerfällt, was willst du bewahren?",
+     "Wenn alles mit der Zeit zerfällt, was willst du bewahren?"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1888",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Bonn",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Jeder Motor",
+        "style": "huge",
+        "color": "red",
+        "size": 100
+       },
+       {
+        "text": "folgt seinem Gesetz",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Wenn alles zerfällt,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "was willst du bewahren?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 2. Januar erinnern wir an Rudolf Clausius.",
+     "und am zweiten Januar erinnern wir an Rudolf Clausius."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Clausius",
+    "years": "1822 – 1888"
+   }
+  }
+ ]
+}

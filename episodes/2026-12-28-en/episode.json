@@ -1,0 +1,441 @@
+{
+ "date": "2026-12-28",
+ "mmdd": "12.28",
+ "lang": "en",
+ "person": "Auguste and Louis Lumière",
+ "event": "first public paid film screening (1895, Grand Café, Paris)",
+ "title": "The Lumière Brothers: The Night Cinema Was Born | 131 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Thirty people paid one franc, and cinema was born.",
+    [
+     "Who changed the world today? December 28.",
+     "Who changed the world today? December twenty-eighth."
+    ],
+    [
+     "131 years ago today, on December 28, 1895,",
+     "One hundred and thirty-one years ago today, on December twenty-eighth, eighteen ninety-five,"
+    ],
+    "in a café basement in Paris, two brothers turned on a machine,",
+    "and moving pictures filled a screen for a paying crowd:",
+    "Auguste and Louis Lumière."
+   ],
+   "data": {
+    "hook": "Thirty people,\none franc, cinema",
+    "sub": "1895  ──  2026",
+    "sub_at": 2,
+    "name": "Lumière",
+    "name_years": "Auguste & Louis Lumière",
+    "name_at": 5,
+    "image": "opening.png",
+    "image_shift": 0.3,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  The photographer's sons",
+   "lines": [
+    [
+     "Auguste and Louis were born in Besançon, France, in the 1860s;",
+     "Auguste and Louis were born in Besançon, France, in the eighteen sixties;"
+    ],
+    [
+     "Their father Antoine, a photographer, moved to Lyon,",
+     "Their father Antoine, a photographer, moved the family to Lyon,"
+    ],
+    "and made photographic plates;",
+    "At seventeen, Louis made a faster, more sensitive dry plate,",
+    [
+     "and by 1894 the factory made fifteen million plates a year.",
+     "and by eighteen ninety-four the factory made fifteen million plates a year."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Besançon",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "1862 · 1864",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "The family plate workshop, Lyon"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "15 million",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "plates a year",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  A box for one",
+   "lines": [
+    [
+     "In 1894, Antoine saw Thomas Edison's Kinetoscope in Paris;",
+     "In eighteen ninety-four, Antoine saw Thomas Edison's Kinetoscope in Paris;"
+    ],
+    "a wooden peep-box that only one person at a time could look into;",
+    "He came home and told his sons they could do better,",
+    "with pictures a whole room could watch together."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "1894: one viewer at a time"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Do better",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "A picture for a whole room",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Like a sewing machine",
+   "lines": [
+    "Louis found the key in a sewing machine:",
+    [
+     "a little claw that pulled the film, stopped, and pulled again;",
+     "a little claw that pulled the film forward, stopped, and pulled again;"
+    ],
+    "In one light wooden box, it was camera, printer and projector;",
+    [
+     "and on February 13, 1895, the brothers applied for a patent;",
+     "and on February thirteenth, eighteen ninety-five, the brothers applied for a patent;"
+    ],
+    "Their first film showed workers leaving the family factory in Lyon."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "A mechanism like a sewing machine"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "3 in 1",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Camera · printer · projector",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Film no. 1",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Workers leaving the factory",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  The Grand Café",
+   "lines": [
+    [
+     "Then came December 28, in the basement of the Grand Café;",
+     "Then came December twenty-eighth, in the basement of the Grand Café;"
+    ],
+    "About thirty people paid one franc each for a ticket;",
+    "Ten short films, each under a minute, flickered on the screen;",
+    "A magician, Georges Méliès, asked to buy a machine; they said no;",
+    [
+     "Legend says a train film made people duck; likely exaggerated;",
+     "Legend says a film of an arriving train made people duck, likely an exaggeration;"
+    ],
+    "Within weeks, thousands were lining up outside."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Paris, 28 December 1895"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "10 films",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "under a minute each",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Méliès",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "The answer was no",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "The train",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "A legend",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Thousands",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "lined up",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Filming the world",
+   "lines": [
+    [
+     "In 1896, their shows opened in London, Brussels and New York;",
+     "In eighteen ninety-six, their shows opened in London, Brussels and New York;"
+    ],
+    [
+     "In 1907 came the Autochrome, the first practical colour photo.",
+     "Later, in nineteen oh-seven, they launched the Autochrome, the first practical colour photograph."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1896",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "London · Brussels · New York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "1907",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Photos in colour",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Their legacy",
+   "lines": [
+    [
+     "Louis died in 1948, and Auguste in 1954;",
+     "Louis died in nineteen forty-eight, and Auguste in nineteen fifty-four;"
+    ],
+    [
+     "But every cinema and phone video began in that Paris basement;",
+     "But every cinema, and every video on your phone, began in that basement in Paris;"
+    ],
+    "If everyone said your idea had no future, would you keep going?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Every cinema today"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If everyone said your idea",
+        "style": "head",
+        "size": 30,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "had no future, would you keep going?",
+        "style": "head",
+        "size": 30,
+        "color": "red",
+        "at": 2
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 28, we remember the Lumière brothers.",
+     "and on December twenty-eighth, we remember the Lumière brothers."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Lumière",
+    "years": "Auguste & Louis"
+   }
+  }
+ ]
+}

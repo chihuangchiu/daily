@@ -1,0 +1,376 @@
+{
+ "date": "2027-01-02",
+ "mmdd": "01.02",
+ "lang": "es",
+ "person": "Rudolf Clausius",
+ "event": "nacimiento (1822, Köslin, Prusia)",
+ "title": "Rudolf Clausius: por qué el café caliente siempre se enfría | Hace 205 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Descubrió por qué el café caliente siempre se enfría.",
+    [
+     "¿Quién cambió el mundo hoy? 2 de enero.",
+     "¿Quién cambió el mundo hoy? Dos de enero."
+    ],
+    [
+     "Hace 205 años, el 2 de enero de 1822, nació en Köslin, Prusia,",
+     "Hace doscientos cinco años, el dos de enero de mil ochocientos veintidós, nació en Köslin, en Prusia,"
+    ],
+    [
+     "Rudolf Clausius, el físico que descubrió la ley del calor.",
+     "Rudolf Clausius, el físico que descubrió la ley del calor."
+    ]
+   ],
+   "data": {
+    "hook": "¿Por qué el café\nsiempre se enfría?",
+    "sub": "1822  ──  2027",
+    "sub_at": 2,
+    "name": "Clausius",
+    "name_years": "Rudolf Clausius · 1822 – 1888",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.36,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  El hijo del pastor",
+   "lines": [
+    "Su padre era pastor protestante e inspector escolar,",
+    "y dirigía una pequeña escuela, donde Rudolf empezó a estudiar,",
+    [
+     "y en 1840 entró en la Universidad de Berlín.",
+     "y en mil ochocientos cuarenta entró en la Universidad de Berlín."
+    ],
+    [
+     "Le atraía la historia, pero eligió matemáticas y física,",
+     "Al principio le atraía la historia, pero eligió las matemáticas y la física,"
+    ],
+    "y más tarde obtuvo el doctorado en Halle."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "La escuela de su padre en Köslin"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1840",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Universidad de Berlín",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  El enigma del vapor",
+   "lines": [
+    [
+     "Era la época del vapor, que movía fábricas y trenes,",
+     "Era la época de las máquinas de vapor, que movían fábricas y trenes,"
+    ],
+    [
+     "pero nadie sabía por qué no aprovechaban todo el calor.",
+     "pero nadie entendía bien por qué ninguna aprovechaba todo su calor."
+    ],
+    "Dos ideas parecían chocar: la de Carnot sobre las máquinas,",
+    "y la nueva ley de que la energía nunca se crea ni se destruye.",
+    [
+     "En 1850, con solo 28 años, publicó un artículo que unió las dos ideas,",
+     "En mil ochocientos cincuenta, con solo veintiocho años, publicó un artículo que unió las dos ideas,"
+    ],
+    "y así formuló las dos leyes de la termodinámica."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "La era de las máquinas de vapor"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1850",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "las dos leyes del calor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Del calor al frío",
+   "lines": [
+    [
+     "Su idea: el calor va solo de lo caliente a lo frío,",
+     "Su idea, en palabras sencillas: el calor va por sí solo de lo caliente a lo frío,"
+    ],
+    "por eso el café se enfría y el hielo se derrite, y no al contrario.",
+    [
+     "Llevarlo de lo frío a lo caliente cuesta trabajo,",
+     "Para llevar calor de lo frío a lo caliente hay que pagar con trabajo,"
+    ],
+    "como hace la nevera, que gasta electricidad,",
+    "y por eso ninguna máquina puede convertir todo su calor en trabajo."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "El calor va de lo caliente a lo frío"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "100 %",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "ninguna máquina lo logra",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Entropía",
+   "lines": [
+    [
+     "En 1865, en Zúrich, inventó una palabra nueva: entropía,",
+     "En mil ochocientos sesenta y cinco, en Zúrich, inventó una palabra nueva: entropía,"
+    ],
+    "que viene del griego y significa transformación.",
+    "Y lo resumió así: la energía del universo es constante,",
+    "y la entropía del universo tiende a un máximo,",
+    "es decir, todo tiende a pasar del orden al desorden."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Entropía",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "del griego: transformación",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Entropía: del orden al desorden"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  El profesor en la guerra",
+   "lines": [
+    [
+     "En 1870, durante la guerra franco-prusiana,",
+     "En mil ochocientos setenta, durante la guerra franco-prusiana,"
+    ],
+    "organizó con sus estudiantes de Bonn un cuerpo de ambulancias,",
+    "y fue herido en una pierna.",
+    [
+     "En 1875 murió su esposa al dar a luz,",
+     "En mil ochocientos setenta y cinco murió su esposa al dar a luz,"
+    ],
+    "y él crió solo a sus seis hijos."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Su cuerpo de ambulancias, 1870"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "6 hijos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "los crió él solo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Su legado",
+   "lines": [
+    [
+     "Murió en Bonn el 24 de agosto de 1888,",
+     "Murió en Bonn el veinticuatro de agosto de mil ochocientos ochenta y ocho,"
+    ],
+    "y hoy, cada motor, cada nevera y cada aire acondicionado",
+    "obedecen la ley que él puso en palabras.",
+    "Si todo tiende al desorden, ¿qué orden cuidarás tú?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1888",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Bonn",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Su ley",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "en cada motor y cada nevera",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si todo tiende al desorden,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "¿qué orden cuidarás tú?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 2 de enero, recordamos a Rudolf Clausius.",
+     "y este dos de enero, recordamos a Rudolf Clausius."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Clausius",
+    "years": "1822 – 1888"
+   }
+  }
+ ]
+}

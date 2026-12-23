@@ -1,0 +1,516 @@
+{
+ "date": "2026-12-29",
+ "mmdd": "12.29",
+ "lang": "es",
+ "person": "Pablo Casals",
+ "event": "nacimiento (1876, El Vendrell, Cataluña)",
+ "title": "Pablo Casals: el violonchelista que rescató a Bach | Hace 150 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Encontró una obra olvidada de Bach en una tienda vieja.",
+    [
+     "¿Quién cambió el mundo hoy? 29 de diciembre.",
+     "¿Quién cambió el mundo hoy? Veintinueve de diciembre."
+    ],
+    [
+     "Hace 150 años, en El Vendrell, en Cataluña,",
+     "Hace ciento cincuenta años, en El Vendrell, en Cataluña,"
+    ],
+    [
+     "nació Pablo Casals, que devolvió a Bach al mundo,",
+     "nació Pablo Casals, el violonchelista que devolvió a Bach al mundo,"
+    ],
+    "y que un día dejó de tocar para defender la libertad."
+   ],
+   "data": {
+    "hook": "Halló un Bach olvidado\nen una tienda vieja",
+    "sub": "1876  ──  2026",
+    "sub_at": 2,
+    "name": "Casals",
+    "name_years": "Pablo Casals · 1876 – 1973",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.32,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  El hijo del organista",
+   "lines": [
+    "Su padre era el organista de la iglesia del pueblo,",
+    "y le dio sus primeras clases de piano y violín.",
+    [
+     "Pero a los once años oyó un violonchelo y se enamoró,",
+     "Pero a los once años, Pablo escuchó un violonchelo y se enamoró,"
+    ],
+    [
+     "y en 1888, su madre lo llevó a estudiar música a Barcelona.",
+     "y en mil ochocientos ochenta y ocho, su madre lo llevó a estudiar música a Barcelona."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "El Vendrell",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "29 de diciembre de 1876",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "El órgano de su padre"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "11 años",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Descubre el violonchelo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Barcelona",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "1888",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  La tienda del puerto",
+   "lines": [
+    [
+     "En 1890, con trece años, entró con su padre",
+     "En mil ochocientos noventa, con trece años, entró con su padre"
+    ],
+    "en una vieja tienda de música, cerca del puerto.",
+    "Allí encontró algo increíble:",
+    "las seis suites de Bach para violonchelo solo.",
+    "En aquella época se veían como simples ejercicios,",
+    "pero Casals las estudió cada día durante doce años,",
+    "antes de atreverse a tocarlas en público."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Una tienda de música, Barcelona 1890"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "6 suites",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Bach · violonchelo solo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "12 años",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "practicando cada día",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Música para todos",
+   "lines": [
+    [
+     "A los 23 años triunfó en París,",
+     "A los veintitrés años triunfó en París,"
+    ],
+    [
+     "y en 1920, su propia orquesta debutó en Barcelona.",
+     "y en mil novecientos veinte, su propia orquesta debutó en Barcelona."
+    ],
+    "Y creó conciertos para obreros,",
+    "que pagaban una cuota muy pequeña."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "París",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "A los 23 años",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "1920",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Orquestra Pau Casals",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Conciertos para trabajadores"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  El violonchelo en silencio",
+   "lines": [
+    [
+     "En 1939, tras la Guerra Civil, se fue al exilio,",
+     "En mil novecientos treinta y nueve, tras la Guerra Civil, se fue al exilio,"
+    ],
+    "a Prades, un pueblo francés al pie de los Pirineos.",
+    "Prometió no volver a España mientras gobernara Franco,",
+    "ni tocar en los países que reconocían a ese gobierno.",
+    [
+     "Desde 1946 dejó de dar conciertos públicos,",
+     "Desde mil novecientos cuarenta y seis, dejó de dar conciertos públicos,"
+    ],
+    [
+     "pero en 1950, a los 200 años de la muerte de Bach,",
+     "pero en mil novecientos cincuenta, a los doscientos años de la muerte de Bach,"
+    ],
+    "grandes músicos viajaron hasta Prades para tocar con él."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1939",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "El exilio",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "El exilio en Prades"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 5,
+      "items": [
+       {
+        "text": "1946",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Un silencio de protesta",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Prades",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "1950 · Festival Bach",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  El canto de los pájaros",
+   "lines": [
+    [
+     "En 1956 se mudó a Puerto Rico,",
+     "En mil novecientos cincuenta y seis se mudó a Puerto Rico,"
+    ],
+    [
+     "y el 24 de octubre de 1971, con 94 años,",
+     "y el veinticuatro de octubre de mil novecientos setenta y uno, con noventa y cuatro años,"
+    ],
+    "subió al escenario de las Naciones Unidas,",
+    "y recibió la Medalla de la Paz de manos de U Thant.",
+    "Dijo con orgullo que era catalán,",
+    "y tocó en su violonchelo El cant dels ocells,",
+    "una canción de su tierra, como un canto por la paz."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Puerto Rico",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "1956",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Las Naciones Unidas, 1971"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "94 años",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Medalla de la Paz de la ONU",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "El cant dels ocells",
+        "style": "huge",
+        "size": 72,
+        "color": "red"
+       },
+       {
+        "text": "El canto de los pájaros",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Su legado",
+   "lines": [
+    [
+     "Murió en San Juan en 1973, a los 96 años.",
+     "Murió en San Juan en mil novecientos setenta y tres, a los noventa y seis años."
+    ],
+    "Hoy, todo violonchelista toca las suites de Bach,",
+    "las mismas que un niño de trece años rescató del olvido.",
+    "Si decir que no te costara todo, ¿lo dirías igual?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1876 – 1973",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "96 años de música",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Bach",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "en cada violonchelo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si decir que no te costara todo,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "¿lo dirías igual?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 29 de diciembre, recordamos a Pablo Casals.",
+     "y este veintinueve de diciembre, recordamos a Pablo Casals."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Casals",
+    "years": "1876 – 1973"
+   }
+  }
+ ]
+}

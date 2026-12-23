@@ -1,0 +1,525 @@
+{
+ "date": "2026-12-28",
+ "mmdd": "12.28",
+ "lang": "de",
+ "person": "Auguste und Louis Lumière",
+ "event": "Erste öffentliche Filmvorführung (1895, Grand Café, Paris)",
+ "title": "Die Brüder Lumière: Die Nacht, in der das Kino geboren wurde",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Dreißig Leute zahlten einen Franc, und das Kino war geboren.",
+    [
+     "Wer hat heute die Welt verändert? Der 28. Dezember.",
+     "Wer hat heute die Welt verändert? Der achtundzwanzigste Dezember."
+    ],
+    [
+     "Vor 131 Jahren: dreißig Gäste in einem Pariser Keller.",
+     "Heute vor hunderteinunddreißig Jahren saßen in Paris rund dreißig Gäste in einem Keller;"
+    ],
+    "Was ihnen die Brüder Lumière zeigten, veränderte die Welt."
+   ],
+   "data": {
+    "hook": "Ein Franc Eintritt –\ndas Kino ist geboren",
+    "sub": "1895  ──  2026",
+    "sub_at": 2,
+    "name": "Lumière",
+    "name_years": "Auguste & Louis Lumière",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.3,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Söhne eines Fotografen",
+   "lines": [
+    [
+     "Auguste kam 1862 zur Welt, Louis 1864, beide in Besançon.",
+     "Auguste kam achtzehnhundertzweiundsechzig zur Welt, Louis achtzehnhundertvierundsechzig, beide in Besançon;"
+    ],
+    [
+     "Ihr Vater Antoine, Fotograf in Lyon, stellte Fotoplatten her.",
+     "Ihr Vater Antoine, ein Fotograf in Lyon, stellte fotografische Platten her;"
+    ],
+    [
+     "Mit siebzehn verbesserte Louis die Trockenplatte.",
+     "Mit siebzehn verbesserte Louis die Trockenplatte;"
+    ],
+    [
+     "1894 machte die Fabrik 15 Millionen Platten im Jahr.",
+     "Achtzehnhundertvierundneunzig machte die Fabrik fünfzehn Millionen Platten im Jahr."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Die Plattenwerkstatt in Lyon"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "17",
+        "style": "huge",
+        "color": "red",
+        "size": 150
+       },
+       {
+        "text": "Louis verbessert die Platte",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "15 Mio.",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "Platten pro Jahr",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Ein Kasten für einen",
+   "lines": [
+    [
+     "1894 sah der Vater in Paris Edisons Kinetoskop:",
+     "Achtzehnhundertvierundneunzig sah der Vater in Paris Edisons Kinetoskop:"
+    ],
+    [
+     "einen Holzkasten, in den nur einer hineinschauen konnte.",
+     "einen Holzkasten, in den nur ein Mensch hineinschauen konnte;"
+    ],
+    [
+     "Er spornte seine Söhne an, es besser zu machen.",
+     "Er spornte seine Söhne an, es besser zu machen."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "1894: immer nur ein Zuschauer"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Für alle?",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "eine bessere Maschine",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Wie eine Nähmaschine",
+   "lines": [
+    [
+     "Louis baute einen Greifer, der den Film ruckweise weiterzog,",
+     "Louis baute einen Greifer, der den Film ruckweise weiterzog,"
+    ],
+    [
+     "so wie eine Nähmaschine den Stoff.",
+     "so wie eine Nähmaschine den Stoff;"
+    ],
+    [
+     "In einem kleinen Holzkasten steckten Kamera und Projektor.",
+     "In einem kleinen Holzkasten steckten Kamera und Projektor;"
+    ],
+    [
+     "Am 13. Februar 1895 meldeten sie das Patent an.",
+     "Am dreizehnten Februar achtzehnhundertfünfundneunzig meldeten sie das Patent an;"
+    ],
+    [
+     "Ihr erster Film: Arbeiter verlassen die Fabrik in Lyon.",
+     "Ihr erster Film zeigte Arbeiter, die ihre Fabrik in Lyon verlassen."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Eine Mechanik wie eine Nähmaschine"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Kinematograph",
+        "style": "huge",
+        "color": "red",
+        "size": 80
+       },
+       {
+        "text": "Kamera und Projektor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "1895",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "das Patent",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Film Nr. 1",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "Arbeiter verlassen die Fabrik",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Der Keller des Grand Café",
+   "lines": [
+    [
+     "Am 28. Dezember 1895, im Grand Café in Paris,",
+     "Am achtundzwanzigsten Dezember achtzehnhundertfünfundneunzig, im Grand Café in Paris,"
+    ],
+    [
+     "zahlte jeder Gast einen Franc Eintritt.",
+     "zahlte jeder Gast einen Franc Eintritt;"
+    ],
+    [
+     "Zehn kurze Filme, jeder kürzer als eine Minute.",
+     "Zehn kurze Filme, jeder kürzer als eine Minute;"
+    ],
+    [
+     "Der Legende nach wichen manche vor einem Zug zurück,",
+     "Der Legende nach wichen manche vor einem einfahrenden Zug zurück,"
+    ],
+    [
+     "doch das ist wohl übertrieben.",
+     "doch das ist wohl übertrieben;"
+    ],
+    [
+     "Im Publikum saß der Zauberkünstler Georges Méliès;",
+     "Im Publikum saß der Zauberkünstler Georges Méliès;"
+    ],
+    [
+     "seine Bitte, eine Maschine zu kaufen, lehnten sie ab.",
+     "seine Bitte, eine Maschine zu kaufen, lehnten die Brüder ab;"
+    ],
+    [
+     "Nach wenigen Wochen standen Tausende Schlange.",
+     "Nach wenigen Wochen standen Tausende Schlange."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Paris, 28. Dezember 1895"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "Der Zug",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "nur eine Legende?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "until": 7,
+      "items": [
+       {
+        "text": "Méliès",
+        "style": "huge",
+        "color": "red",
+        "size": 130
+       },
+       {
+        "text": "Zauberkünstler",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "Tausende",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "stehen Schlange",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Die ganze Welt im Film",
+   "lines": [
+    [
+     "1896 gab es Vorführungen in London, Brüssel und New York.",
+     "Achtzehnhundertsechsundneunzig gab es Vorführungen in London, Brüssel und New York;"
+    ],
+    [
+     "Kameraleute der Brüder filmten rund um den Globus:",
+     "Kameraleute der Brüder filmten rund um den Globus:"
+    ],
+    [
+     "mehr als 1.400 Filme in zehn Jahren.",
+     "mehr als vierzehnhundert Filme in zehn Jahren;"
+    ],
+    [
+     "1907 brachten sie die Autochrome heraus,",
+     "Neunzehnhundertsieben brachten sie dann die Autochrome heraus,"
+    ],
+    [
+     "die erste brauchbare Farbfotografie.",
+     "die erste brauchbare Farbfotografie."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1896",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "London · Brüssel · New York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "1.400",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Filme in zehn Jahren",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Farbe",
+        "style": "huge",
+        "color": "red",
+        "size": 130
+       },
+       {
+        "text": "Autochrome, 1907",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Ihr Vermächtnis",
+   "lines": [
+    [
+     "Jedes Kino und jedes Video auf deinem Handy",
+     "Jedes Kino und jedes Video auf deinem Handy"
+    ],
+    [
+     "führt zu diesem Keller in Paris.",
+     "führt zu diesem Keller in Paris;"
+    ],
+    [
+     "Louis soll das Kino eine Erfindung ohne Zukunft genannt haben.",
+     "Dabei soll Louis das Kino eine Erfindung ohne Zukunft genannt haben."
+    ],
+    "Würdest du weitermachen, wenn alle sagen: keine Zukunft?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Jedes Kino von heute"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "ohne Zukunft?",
+        "style": "huge",
+        "color": "red",
+        "size": 90
+       },
+       {
+        "text": "so soll Louis gesagt haben",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Würdest du weitermachen,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "wenn alle sagen: keine Zukunft?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 28. Dezember erinnern wir an Auguste und Louis Lumière.",
+     "und am achtundzwanzigsten Dezember erinnern wir an Auguste und Louis Lumière."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Lumière",
+    "years": "1895"
+   }
+  }
+ ]
+}

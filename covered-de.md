@@ -69,3 +69,4 @@
 | 2026-12-25 | Clara Barton | Geburtstag (1821, North Oxford, Massachusetts) |
 | 2026-12-26 | Charles Babbage | Geburtstag (1791, London) |
 | 2026-12-27 | Johannes Kepler | Geburtstag (1571, Weil der Stadt) |
+| 2026-12-28 | Auguste und Louis Lumière | erste öffentliche Filmvorführung (1895, Grand Café, Paris) |

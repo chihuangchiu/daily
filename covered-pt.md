@@ -69,3 +69,4 @@
 | 2026-12-25 | Clara Barton | nascimento (1821, North Oxford, Massachusetts, EUA) |
 | 2026-12-26 | Charles Babbage | nascimento (1791, Londres, Inglaterra) |
 | 2026-12-27 | Johannes Kepler | nascimento (1571, Weil der Stadt, Alemanha) |
+| 2026-12-28 | Auguste e Louis Lumière | primeira sessão pública e paga de cinema (1895, Grand Café, Paris) |

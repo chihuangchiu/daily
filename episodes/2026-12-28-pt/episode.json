@@ -1,0 +1,437 @@
+{
+ "date": "2026-12-28",
+ "mmdd": "12.28",
+ "lang": "pt",
+ "person": "Auguste e Louis Lumière",
+ "event": "primeira sessão pública e paga de cinema (1895, Grand Café, Paris)",
+ "title": "Irmãos Lumière: a noite em que nasceu o cinema | Há 131 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Trinta pessoas pagaram um franco, e nasceu o cinema.",
+    [
+     "Quem mudou o mundo hoje? 28 de dezembro.",
+     "Quem mudou o mundo hoje? Vinte e oito de dezembro."
+    ],
+    [
+     "Há 131 anos, em 1895, no porão de um café de Paris,",
+     "Há cento e trinta e um anos, em mil oitocentos e noventa e cinco, no porão de um café de Paris,"
+    ],
+    "cerca de trinta pessoas pagaram para ver algo nunca visto:",
+    "a invenção dos irmãos Auguste e Louis Lumière."
+   ],
+   "data": {
+    "hook": "Um franco, 30 pessoas:\ne nasceu o cinema",
+    "sub": "1895  ──  2026",
+    "sub_at": 2,
+    "name": "Lumière",
+    "name_years": "Auguste & Louis Lumière",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.3,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Os filhos do fotógrafo",
+   "lines": [
+    [
+     "Auguste nasceu em 1862 e Louis em 1864, em Besançon, na França;",
+     "Auguste nasceu em mil oitocentos e sessenta e dois, e Louis em mil oitocentos e sessenta e quatro, em Besançon, na França;"
+    ],
+    "O pai, Antoine, fotógrafo, levou a família para Lyon,",
+    "onde abriu uma fábrica de chapas fotográficas;",
+    [
+     "Aos 17 anos, Louis criou uma chapa muito mais sensível,",
+     "Aos dezessete anos, Louis criou uma chapa seca muito mais sensível,"
+    ],
+    [
+     "e em 1894 a fábrica já fazia quinze milhões de chapas por ano.",
+     "e em mil oitocentos e noventa e quatro a fábrica já fazia quinze milhões de chapas por ano."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A oficina de chapas da família, Lyon"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "15 milhões",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "de chapas por ano",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Uma caixa para uma pessoa",
+   "lines": [
+    [
+     "Em 1894, Antoine viu em Paris o Cinetoscópio de Thomas Edison;",
+     "Em mil oitocentos e noventa e quatro, Antoine viu em Paris o Cinetoscópio de Thomas Edison;"
+    ],
+    "Era uma caixa de madeira com um visor:",
+    [
+     "as imagens se moviam, mas só uma pessoa via por vez;",
+     "as imagens se moviam, mas só uma pessoa podia olhar de cada vez;"
+    ],
+    "Antoine voltou para casa e desafiou os filhos a fazer melhor."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1894",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "o Cinetoscópio de Edison",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "1894: um espectador por vez"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Façam melhor!",
+        "style": "title",
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Como uma máquina de costura",
+   "lines": [
+    "Louis teve a ideia pensando numa máquina de costura:",
+    "uma garra puxa o filme, para, e puxa de novo;",
+    "Assim nasceu o Cinematógrafo, uma caixa leve",
+    [
+     "que filmava e projetava para muita gente ao mesmo tempo;",
+     "que filmava e projetava numa tela, para muita gente ao mesmo tempo;"
+    ],
+    [
+     "1895: primeiro filme, operários saindo da fábrica.",
+     "Em março de mil oitocentos e noventa e cinco, mostraram o primeiro filme: operários saindo da fábrica."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Um mecanismo de máquina de costura"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Cinematógrafo",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "filma e projeta",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1895",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "o primeiro filme",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  O porão do Grand Café",
+   "lines": [
+    [
+     "Em 28 de dezembro de 1895, no Salão Indiano do Grand Café,",
+     "Em vinte e oito de dezembro de mil oitocentos e noventa e cinco, no Salão Indiano do Grand Café,"
+    ],
+    "o público pagou um franco por dez filmes de menos de um minuto;",
+    [
+     "Um trem na tela assustou o público? Deve ser exagero;",
+     "Dizem que um trem na tela assustou o público, mas deve ser exagero;"
+    ],
+    [
+     "O mágico Méliès quis comprar a máquina, e ouviu um não;",
+     "Na plateia, o mágico Georges Méliès quis comprar a máquina, e ouviu um não;"
+    ],
+    "Em poucas semanas, milhares de pessoas faziam fila."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1 franco",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "dez filmes curtos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Paris, 28 de dezembro de 1895"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Méliès",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "o mágico na plateia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Milhares",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "na fila",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Filmar o mundo inteiro",
+   "lines": [
+    [
+     "Em 1896, já chegava a Londres, Bruxelas e Nova York;",
+     "Em mil oitocentos e noventa e seis, o Cinematógrafo já chegava a Londres, Bruxelas e Nova York;"
+    ],
+    [
+     "Pelo mundo, filmaram mais de 1.400 filmes;",
+     "Os operadores dos Lumière filmaram pelo mundo mais de mil e quatrocentos filmes;"
+    ],
+    [
+     "Depois, criaram a foto em cores: o Autocromo, lançado em 1907.",
+     "Depois, criaram a fotografia em cores: o Autocromo, lançado em mil novecentos e sete."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1896",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Londres · Bruxelas · Nova York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "1.400",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "filmes pelo mundo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Autocromo",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "fotos em cores, 1907",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    "Hoje, cada sala de cinema, e cada vídeo no seu celular,",
+    "nasceram naquele porão de Paris;",
+    "Se ninguém acreditasse na sua ideia, você continuaria?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Cada sala de cinema hoje"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se ninguém acreditasse",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "na sua ideia, você continuaria?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 28 de dezembro, lembramos dos Lumière.",
+     "e neste vinte e oito de dezembro, lembramos de Auguste e Louis Lumière."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Irmãos Lumière",
+    "years": "1862 – 1954"
+   }
+  }
+ ]
+}

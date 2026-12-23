@@ -1,0 +1,417 @@
+{
+ "date": "2027-01-02",
+ "mmdd": "01.02",
+ "lang": "en",
+ "person": "Rudolf Clausius",
+ "event": "born (1822, Köslin, Prussia)",
+ "title": "Rudolf Clausius: Why Hot Coffee Always Cools | 205 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "He discovered why hot coffee always cools down.",
+    [
+     "Who changed the world today? January 2.",
+     "Who changed the world today? January second."
+    ],
+    [
+     "205 years ago today, on January 2, 1822,",
+     "Two hundred and five years ago today, on January second, eighteen twenty-two,"
+    ],
+    "a boy was born in Köslin, in Prussia,",
+    "who would one day explain why heat flows only one way:",
+    "Rudolf Clausius."
+   ],
+   "data": {
+    "hook": "Why hot coffee\nalways cools down",
+    "sub": "1822  ──  2027",
+    "sub_at": 2,
+    "name": "Clausius",
+    "name_years": "Rudolf Clausius · 1822 – 1888",
+    "name_at": 5,
+    "image": "opening.png",
+    "image_shift": 0.36,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A pastor's son",
+   "lines": [
+    "His father was a Lutheran pastor,",
+    "and young Rudolf first learned in his father's own small school;",
+    [
+     "In 1840, he entered the University of Berlin;",
+     "In eighteen forty, he entered the University of Berlin;"
+    ],
+    "At first he loved history, but he chose mathematics and physics."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "His father's school in Köslin"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "1840",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "University of Berlin",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Physics",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "over history",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  The steam engine puzzle",
+   "lines": [
+    "It was the age of steam: engines drove factories, ships and trains,",
+    [
+     "but no engine could use all its heat. No one knew why;",
+     "but no engine could turn all of its heat into work, and no one knew why;"
+    ],
+    [
+     "In 1850, at twenty-eight, Clausius published the answer;",
+     "In eighteen fifty, at twenty-eight, Clausius published the answer;"
+    ],
+    "His paper set out the two laws of thermodynamics."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "The age of steam engines"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1850",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Two laws of heat",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Heat flows one way",
+   "lines": [
+    "His rule sounds simple: by itself, heat flows only from hot to cold;",
+    [
+     "Coffee cools, ice melts, and never the other way;",
+     "Hot coffee cools, ice melts in a warm room, and never the other way;"
+    ],
+    "To push heat back from cold to hot, you must pay with work,",
+    "which is why your refrigerator needs electricity;",
+    "So no engine can ever be perfect: some heat is always lost."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Hot → Cold",
+        "style": "huge",
+        "size": 96,
+        "color": "red"
+       },
+       {
+        "text": "only by itself",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Heat flows from hot to cold"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  A new word",
+   "lines": [
+    [
+     "In 1865, he gave his idea a name: entropy,",
+     "In eighteen sixty-five, he gave his idea a name: entropy,"
+    ],
+    "from the Greek word for transformation;",
+    "Left alone, things drift from order toward disorder,",
+    "and entropy measures how far they have gone;",
+    "He summed it up in two famous sentences:",
+    "The energy of the universe is constant;",
+    "the entropy of the universe tends to a maximum."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Entropy",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "1865",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Entropy: from order to disorder"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Energy: constant",
+        "style": "head",
+        "color": "red"
+       },
+       {
+        "text": "Entropy: rising",
+        "style": "head",
+        "color": "red",
+        "at": 6
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  The professor at war",
+   "lines": [
+    [
+     "In 1870, war broke out between France and Prussia;",
+     "In eighteen seventy, war broke out between France and Prussia;"
+    ],
+    "In Bonn, the forty-eight-year-old professor",
+    "organized his students into an ambulance corps;",
+    "He was wounded in the leg, and the pain never left him;",
+    [
+     "In 1875, his wife died in childbirth,",
+     "In eighteen seventy-five, his wife died in childbirth,"
+    ],
+    "and he raised their six children on his own."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1870",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "War",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "His student ambulance corps, 1870"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "6",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "children, raised alone",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  His legacy",
+   "lines": [
+    [
+     "Clausius died in Bonn in 1888, at the age of sixty-six;",
+     "Clausius died in Bonn in eighteen eighty-eight, at the age of sixty-six;"
+    ],
+    "Today, every engine, power plant, fridge and air conditioner",
+    "obeys the law he wrote down;",
+    "If the world drifts toward disorder, what order will you keep?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1888",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Bonn",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Every engine",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "obeys his law",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If the world drifts toward disorder,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "what order will you keep?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on January 2, we remember Rudolf Clausius.",
+     "and on January second, we remember Rudolf Clausius."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Clausius",
+    "years": "1822 – 1888"
+   }
+  }
+ ]
+}

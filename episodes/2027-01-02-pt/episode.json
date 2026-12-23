@@ -1,0 +1,347 @@
+{
+ "date": "2027-01-02",
+ "mmdd": "01.02",
+ "lang": "pt",
+ "person": "Rudolf Clausius",
+ "event": "nascimento (1822, Köslin, Prússia)",
+ "title": "Rudolf Clausius: por que o café quente sempre esfria | Há 205 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ele descobriu por que o café quente sempre esfria!",
+    [
+     "Quem mudou o mundo hoje? 2 de janeiro.",
+     "Quem mudou o mundo hoje? Dois de janeiro."
+    ],
+    [
+     "Há 205 anos, em 2 de janeiro de 1822,",
+     "Há duzentos e cinco anos, em dois de janeiro de mil oitocentos e vinte e dois,"
+    ],
+    "nascia em Köslin, na Prússia, Rudolf Clausius,",
+    "o físico que deu nome à entropia."
+   ],
+   "data": {
+    "hook": "Por que o café quente\nsempre esfria?",
+    "sub": "1822  ──  2027",
+    "sub_at": 2,
+    "name": "Clausius",
+    "name_years": "Rudolf Clausius · 1822 – 1888",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.36,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  O filho do pastor",
+   "lines": [
+    "Seu pai era pastor e tinha uma pequena escola,",
+    "e foi ali que Rudolf começou a estudar;",
+    [
+     "Em 1840, entrou na Universidade de Berlim;",
+     "Em mil oitocentos e quarenta, entrou na Universidade de Berlim;"
+    ],
+    "primeiro gostava de história, mas escolheu matemática e física;",
+    "e fez o doutorado em Halle, estudando a luz no céu."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A escola do pai, em Köslin"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1840",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Universidade de Berlim",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  O enigma do vapor",
+   "lines": [
+    "Era a época das máquinas a vapor, que moviam fábricas e trens,",
+    "e uma pergunta intrigava os cientistas:",
+    "por que nenhuma máquina aproveita todo o seu calor?",
+    [
+     "Carnot e a conservação da energia pareciam brigar;",
+     "As ideias de Carnot e a conservação da energia pareciam brigar;"
+    ],
+    [
+     "Em 1850, aos 28 anos, ele mostrou que as duas valiam,",
+     "Em mil oitocentos e cinquenta, aos vinte e oito anos, Clausius mostrou que as duas valiam ao mesmo tempo,"
+    ],
+    "e formulou as duas leis da termodinâmica."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "A era das máquinas a vapor"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1850",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "as duas leis do calor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Do quente para o frio",
+   "lines": [
+    "A regra dele, em palavras simples, é esta:",
+    "o calor passa sozinho do quente para o frio, nunca ao contrário;",
+    "o café esfria, o gelo derrete, e nunca o inverso;",
+    "para levar calor do frio ao quente, é preciso pagar com trabalho,",
+    "como a geladeira, que gasta eletricidade;",
+    "por isso, nenhum motor pode ser perfeito."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "O calor vai do quente ao frio"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Nenhum motor",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "é perfeito",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Uma palavra nova",
+   "lines": [
+    [
+     "Em 1865, já em Zurique, ele inventou uma palavra: entropia,",
+     "Em mil oitocentos e sessenta e cinco, já em Zurique, ele inventou uma palavra nova: entropia,"
+    ],
+    "que vem do grego e quer dizer transformação;",
+    "e resumiu tudo assim: a energia do universo é constante,",
+    "e a entropia do universo tende ao máximo;",
+    "ou seja, tudo caminha da ordem para a desordem."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1865",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "nasce a entropia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Entropia: da ordem à desordem"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  O professor na guerra",
+   "lines": [
+    [
+     "Em 1870, já professor em Bonn e com 48 anos,",
+     "Em mil oitocentos e setenta, já professor em Bonn e com quarenta e oito anos,"
+    ],
+    "ele organizou seus alunos num corpo de ambulâncias na guerra;",
+    "foi ferido na perna, sentiu dores pelo resto da vida,",
+    "e recebeu a Cruz de Ferro;",
+    [
+     "Em 1875, sua esposa morreu no parto,",
+     "Em mil oitocentos e setenta e cinco, sua esposa morreu no parto,"
+    ],
+    "e ele criou sozinho os seis filhos, sem deixar de ensinar."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Corpo de ambulâncias, 1870"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "6 filhos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "criados sozinho",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    [
+     "Clausius morreu em Bonn, em 24 de agosto de 1888, aos 66 anos;",
+     "Clausius morreu em Bonn, em vinte e quatro de agosto de mil oitocentos e oitenta e oito, aos sessenta e seis anos;"
+    ],
+    [
+     "hoje, motores, usinas e geladeiras seguem a sua lei;",
+     "hoje, todo motor, usina, geladeira e ar-condicionado obedece à sua lei;"
+    ],
+    "Se o universo tende à desordem, que ordem você vai manter?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Motores, geladeiras",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "seguem a sua lei",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se o universo tende à desordem,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "que ordem você vai manter?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 2 de janeiro, lembramos de Rudolf Clausius.",
+     "e neste dois de janeiro, lembramos de Rudolf Clausius."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Rudolf Clausius",
+    "years": "1822 – 1888"
+   }
+  }
+ ]
+}

@@ -74,3 +74,4 @@
 | 2026-12-30 | Rita Levi-Montalcini | morte (2012, Roma, aos 103 anos) |
 | 2026-12-31 | Thomas Edison | primeira demonstração pública da luz elétrica (1879, Menlo Park, Nova Jersey) |
 | 2027-01-01 | Pierre de Coubertin | nascimento (1863, Paris, França) |
+| 2027-01-02 | Rudolf Clausius | nascimento (1822, Köslin, Prússia) |

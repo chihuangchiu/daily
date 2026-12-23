@@ -1,0 +1,431 @@
+{
+ "date": "2027-01-03",
+ "mmdd": "01.03",
+ "lang": "de",
+ "person": "Lucretia Mott",
+ "event": "Geburtstag (1793, Nantucket)",
+ "title": "Lucretia Mott: Kein Rederecht? Dann eben selbst",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Sie durfte nicht mitreden, also berief sie ihre eigene Versammlung ein.",
+    [
+     "Wer hat heute die Welt verändert? Der 3. Januar.",
+     "Wer hat heute die Welt verändert? Der dritte Januar."
+    ],
+    [
+     "Am 3. Januar 1793 kam auf Nantucket ein Mädchen zur Welt:",
+     "Am dritten Januar siebzehnhundertdreiundneunzig kam auf der Insel Nantucket ein Mädchen zur Welt:"
+    ],
+    "Lucretia Mott, die für Sklaven und für Frauen kämpfte."
+   ],
+   "data": {
+    "hook": "Kein Rederecht?\nSie lud selbst ein!",
+    "sub": "1793  ──  2027",
+    "sub_at": 2,
+    "name": "Mott",
+    "name_years": "Lucretia Mott · 1793 – 1880",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.34,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Das Mädchen der Walfanginsel",
+   "lines": [
+    [
+     "Nantucket war eine Insel der Walfänger, sie waren Quäker;",
+     "Nantucket war eine Walfängerinsel, und ihre Familie waren Quäker;"
+    ],
+    "ihr Vater war Schiffskapitän und oft lange auf See."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Nantucket, eine Walfanginsel"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Weniger Lohn für Frauen",
+   "lines": [
+    [
+     "Mit 13 kam sie auf ein Quäker-Internat in New York;",
+     "Mit dreizehn kam sie auf ein Quäker-Internat im Staat New York;"
+    ],
+    "später unterrichtete sie dort selbst und merkte:",
+    "Lehrerinnen bekamen viel weniger Lohn als Lehrer;",
+    "Da beschloss sie, für Frauen einzufordern, was ihnen zustand;",
+    [
+     "1811 heiratete sie James Mott; mit 28 wurde sie Predigerin.",
+     "Achtzehnhundertelf heiratete sie James Mott, und mit achtundzwanzig wurde sie Predigerin der Quäker."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Die Schule Nine Partners"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Weniger Lohn",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "für Lehrerinnen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1811",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "James Mott",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Kein Zucker von Sklaven",
+   "lines": [
+    [
+     "Sie kaufte keine Baumwolle und keinen Zucker aus Sklavenarbeit;",
+     "Sie kaufte keine Baumwolle und keinen Zucker, die von Sklaven hergestellt waren;"
+    ],
+    [
+     "1833 gründete sie einen Frauenverein gegen die Sklaverei.",
+     "Achtzehnhundertdreiunddreißig gründete sie einen Frauenverein gegen die Sklaverei;"
+    ],
+    [
+     "Im Mai 1838 brannte ein Mob die neue Pennsylvania Hall nieder,",
+     "Im Mai achtzehnhundertachtunddreißig brannte ein Mob die neue Pennsylvania Hall nieder,"
+    ],
+    "nur drei Tage nach ihrer Eröffnung;",
+    [
+     "Dann zog die Menge zu ihrem Haus; sie wartete ruhig,",
+     "Dann zog die Menge weiter zu ihrem Haus; sie und James warteten ruhig,"
+    ],
+    "bis ein Freund die Menge in die falsche Richtung schickte."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Kein Zucker",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "aus Sklavenarbeit",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "1833",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Frauenverein",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Die Pennsylvania Hall brennt, 1838"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Ruhig",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "sie wartete",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Hinter dem Geländer in London",
+   "lines": [
+    [
+     "1840 reiste sie als Delegierte zum Kongress nach London;",
+     "Achtzehnhundertvierzig reiste sie als Delegierte zum Antisklaverei-Kongress nach London;"
+    ],
+    [
+     "doch Frauen durften nicht mitmachen, nur abseits sitzen;",
+     "doch die Frauen durften nicht mitmachen und mussten abseits sitzen;"
+    ],
+    "Dort lernte sie die junge Elizabeth Cady Stanton kennen."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "London 1840: Frauen abseits"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Stanton",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "eine neue Freundin",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Seneca Falls",
+   "lines": [
+    [
+     "Im Juli 1848 luden Mott, Stanton und andere nach Seneca Falls ein,",
+     "Im Juli achtzehnhundertachtundvierzig luden Mott, Stanton und andere nach Seneca Falls ein,"
+    ],
+    "zur ersten Versammlung für Frauenrechte in Amerika.",
+    "Ihre Erklärung sagte: Alle Männer und Frauen sind gleich geschaffen;",
+    [
+     "Sie forderte gleiche Rechte, sogar das Wahlrecht, vielen zu radikal;",
+     "Sie forderte gleiche Rechte, sogar das Wahlrecht, für viele damals zu radikal;"
+    ],
+    [
+     "100 Menschen unterschrieben: 68 Frauen und 32 Männer.",
+     "Hundert Menschen unterschrieben: achtundsechzig Frauen und zweiunddreißig Männer."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Seneca Falls, Juli 1848"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Gleich",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Männer und Frauen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "100",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "68 Frauen, 32 Männer",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Ihr Vermächtnis",
+   "lines": [
+    [
+     "1866 wurde sie erste Präsidentin eines Gleichheitsvereins;",
+     "Achtzehnhundertsechsundsechzig wurde sie die erste Präsidentin der Amerikanischen Vereinigung für Gleichberechtigung;"
+    ],
+    [
+     "Lucretia Mott starb 1880, mit 87 Jahren;",
+     "Lucretia Mott starb achtzehnhundertachtzig, mit siebenundachtzig Jahren;"
+    ],
+    [
+     "Erst 1920, 72 Jahre nach Seneca Falls, wählten Frauen in den USA.",
+     "Erst neunzehnhundertzwanzig, zweiundsiebzig Jahre nach Seneca Falls, durften Amerikanerinnen wählen."
+    ],
+    "Wenn Regeln dich ausschließen, was tust du dann?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1866",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "erste Präsidentin",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1920",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Wahlrecht für Frauen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Wenn Regeln dich ausschließen,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "was tust du dann?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 3. Januar erinnern wir an Lucretia Mott.",
+     "und am dritten Januar erinnern wir an Lucretia Mott."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Mott",
+    "years": "1793 – 1880"
+   }
+  }
+ ]
+}

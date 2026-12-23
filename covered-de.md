@@ -75,3 +75,4 @@
 | 2026-12-31 | Thomas Edison | erste öffentliche Vorführung seines elektrischen Lichts (1879, Menlo Park, New Jersey) |
 | 2027-01-01 | Pierre de Coubertin | Geburtstag (1863, Paris) |
 | 2027-01-02 | Rudolf Clausius | Geburtstag (1822, Köslin, Pommern) |
+| 2027-01-03 | Lucretia Mott | Geburtstag (1793, Nantucket, Massachusetts) |

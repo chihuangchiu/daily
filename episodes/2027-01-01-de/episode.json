@@ -1,0 +1,444 @@
+{
+ "date": "2027-01-01",
+ "mmdd": "01.01",
+ "lang": "de",
+ "person": "Pierre de Coubertin",
+ "event": "Geburtstag (1863, Paris)",
+ "title": "Pierre de Coubertin: Ausgelacht – dann kam Olympia",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Sie lachten über seine Idee, und daraus wurde Olympia.",
+    [
+     "Wer hat heute die Welt verändert? Der 1. Januar.",
+     "Wer hat heute die Welt verändert? Der erste Januar."
+    ],
+    [
+     "Am 1. Januar 1863 wurde in Paris ein Mann geboren:",
+     "Am ersten Januar achtzehnhundertdreiundsechzig wurde in Paris ein Mann geboren:"
+    ],
+    [
+     "Pierre de Coubertin, der Olympia zurückbrachte.",
+     "Pierre de Coubertin, der die Olympischen Spiele zurückbrachte."
+    ]
+   ],
+   "data": {
+    "hook": "Ausgelacht –\ndann kam Olympia",
+    "sub": "1863  ──  2027",
+    "sub_at": 2,
+    "name": "Coubertin",
+    "name_years": "Pierre de Coubertin · 1863 – 1937",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.39,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Der Junge und die Ruinen",
+   "lines": [
+    "Pierre stammte aus einer adligen Familie;",
+    "als er sieben war, verlor Frankreich den Krieg gegen Preußen.",
+    [
+     "Damals gruben Deutsche das antike Olympia aus.",
+     "Zur selben Zeit gruben deutsche Archäologen das antike Olympia aus."
+    ],
+    [
+     "Olympia, sagte er später, fesselte ihn am meisten.",
+     "Nichts aus der Antike, sagte er später, beschäftigte ihn so sehr wie Olympia."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1863",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Paris",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "1870",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Krieg gegen Preußen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Die Ruinen des antiken Olympia"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Der Sportplatz in England",
+   "lines": [
+    [
+     "1883 reiste Coubertin zum ersten Mal nach England.",
+     "Achtzehnhundertdreiundachtzig reiste Coubertin zum ersten Mal nach England;"
+    ],
+    "dort besuchte er Schulen wie die Rugby School,",
+    "wo Thomas Arnold den Sport zur Erziehung nutzte;",
+    [
+     "Sein Schluss: Jugend braucht Bücher und Sport.",
+     "sein Schluss: Junge Menschen brauchen nicht nur Bücher, sondern auch Sport."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Rugby auf einem englischen Schulplatz"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Bücher + Sport",
+        "style": "huge",
+        "color": "red",
+        "size": 80
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Die ausgelachte Rede",
+   "lines": [
+    [
+     "Im November 1892 sprach er an der Sorbonne in Paris",
+     "Im November achtzehnhundertzweiundneunzig sprach er an der Sorbonne in Paris"
+    ],
+    "und schlug vor, die Olympischen Spiele wiederzubeleben;",
+    "doch das Publikum lachte, niemand nahm ihn ernst.",
+    [
+     "Im Juni 1894 lud er zu einem Kongress an die Sorbonne,",
+     "Im Juni achtzehnhundertvierundneunzig lud er zu einem Kongress an die Sorbonne."
+    ],
+    [
+     "Am 23. Juni beschlossen alle, die Spiele wiederzubeleben,",
+     "Am dreiundzwanzigsten Juni beschlossen alle, die Spiele wiederzubeleben,"
+    ],
+    "und gründeten das Internationale Olympische Komitee."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1892",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Sorbonne, Paris",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Gelächter",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "Juni 1894",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "der Kongress",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Die Abstimmung, Juni 1894"
+       },
+       {
+        "text": "IOC gegründet",
+        "style": "mid"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Athen 1896",
+   "lines": [
+    [
+     "Im April 1896 begannen in Athen die ersten modernen Spiele.",
+     "Im April achtzehnhundertsechsundneunzig begannen in Athen die ersten modernen Olympischen Spiele;"
+    ],
+    "den Marathon gewann der Grieche Spyridon Louis;",
+    [
+     "Coubertin führte das Komitee fast dreißig Jahre, bis 1925.",
+     "Coubertin führte das Komitee fast dreißig Jahre lang, bis neunzehnhundertfünfundzwanzig."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Athen 1896: die ersten modernen Spiele"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1896–1925",
+        "style": "huge",
+        "color": "red",
+        "size": 100
+       },
+       {
+        "text": "Präsident des IOC",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Fünf Ringe",
+   "lines": [
+    [
+     "1912 gewann er selbst olympisches Gold, für ein Gedicht:",
+     "Neunzehnhundertzwölf gewann er selbst eine olympische Goldmedaille, für ein Gedicht:"
+    ],
+    "Seine Ode an den Sport reichte er unter falschem Namen ein.",
+    [
+     "1913 zeichnete er fünf ineinander verschlungene Ringe.",
+     "Neunzehnhundertdreizehn zeichnete er fünf ineinander verschlungene Ringe;"
+    ],
+    "sie stehen für fünf vereinte Kontinente;",
+    "mit dem weißen Grund ergeben ihre Farben jede Nationalflagge."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Gold",
+        "style": "huge",
+        "color": "red",
+        "size": 130
+       },
+       {
+        "text": "für ein Gedicht, 1912",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "1913: die fünf Ringe entstehen"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Sein Vermächtnis",
+   "lines": [
+    [
+     "Coubertin starb am 2. September 1937 in Genf.",
+     "Coubertin starb am zweiten September neunzehnhundertsiebenunddreißig in Genf;"
+    ],
+    [
+     "Sein Herz ruht, wie er es wollte, in Olympia.",
+     "sein Herz wurde, wie er es wünschte, im antiken Olympia beigesetzt."
+    ],
+    "Heute treten Sportler aus aller Welt unter seinen fünf Ringen an,",
+    "und alles begann mit einer Idee, über die man lachte.",
+    [
+     "Wenn alle lachen, machst du trotzdem weiter?",
+     "Wenn alle über deinen Traum lachen, machst du trotzdem weiter?"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1937",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Genf",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "Olympia",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "sein Herz ruht dort",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Die ganze Welt",
+        "style": "huge",
+        "color": "red",
+        "size": 80
+       },
+       {
+        "text": "unter fünf Ringen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Wenn alle lachen,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "machst du trotzdem weiter?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 1. Januar erinnern wir an Pierre de Coubertin.",
+     "und am ersten Januar erinnern wir an Pierre de Coubertin."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Coubertin",
+    "years": "1863 – 1937"
+   }
+  }
+ ]
+}

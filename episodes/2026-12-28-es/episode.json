@@ -1,0 +1,534 @@
+{
+ "date": "2026-12-28",
+ "mmdd": "12.28",
+ "lang": "es",
+ "person": "Auguste y Louis Lumière",
+ "event": "primera proyección pública de pago (1895, Gran Café, París)",
+ "title": "Los hermanos Lumière: la noche en que nació el cine | Hace 131 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Treinta personas pagaron un franco, y nació el cine.",
+    [
+     "¿Quién cambió el mundo hoy? 28 de diciembre.",
+     "¿Quién cambió el mundo hoy? Veintiocho de diciembre."
+    ],
+    [
+     "Hace 131 años, en un café de París,",
+     "Hace ciento treinta y un años, en un café de París,"
+    ],
+    "los hermanos Auguste y Louis Lumière encendieron su máquina,",
+    "y por primera vez, el público pagó por ver cine."
+   ],
+   "data": {
+    "hook": "Un franco, 30 personas\ny nació el cine",
+    "sub": "1895  ──  2026",
+    "sub_at": 2,
+    "name": "Lumière",
+    "name_years": "Auguste y Louis Lumière",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.3,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Hijos de un fotógrafo",
+   "lines": [
+    [
+     "Auguste nació en 1862 y Louis en 1864, en Besanzón,",
+     "Auguste nació en mil ochocientos sesenta y dos, y Louis en mil ochocientos sesenta y cuatro, en Besanzón,"
+    ],
+    "su padre, Antoine, fotógrafo, llevó a la familia a Lyon.",
+    [
+     "A los 17 años, Louis mejoró las placas fotográficas secas,",
+     "A los diecisiete años, Louis mejoró las placas fotográficas secas,"
+    ],
+    [
+     "y en 1894 la fábrica hacía 15 millones de placas al año.",
+     "y en mil ochocientos noventa y cuatro, la fábrica hacía quince millones de placas al año."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Besanzón",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "1862 · 1864",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "El taller familiar de placas, Lyon"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "15 millones",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "de placas al año",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Una caja para uno",
+   "lines": [
+    [
+     "En 1894, Antoine vio en París el quinetoscopio de Edison,",
+     "En mil ochocientos noventa y cuatro, Antoine vio en París el quinetoscopio de Edison,"
+    ],
+    "una caja de madera donde solo una persona podía mirar.",
+    "Retó a sus hijos a hacerlo mejor:",
+    "que muchas personas vieran la misma imagen a la vez."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Edison",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "El quinetoscopio",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "1894: un solo espectador"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Para todos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Una pantalla, mucha gente",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Una máquina de coser",
+   "lines": [
+    [
+     "Louis ideó un mecanismo que movía la película a saltos,",
+     "Louis ideó un mecanismo que movía la película a pequeños saltos,"
+    ],
+    "como la aguja de una máquina de coser,",
+    [
+     "y en una caja unió cámara y proyector: el cinematógrafo.",
+     "y en una sola caja ligera unió cámara y proyector: el cinematógrafo."
+    ],
+    [
+     "El 13 de febrero de 1895 pidieron la patente,",
+     "El trece de febrero de mil ochocientos noventa y cinco pidieron la patente,"
+    ],
+    "y en marzo mostraron su primera película:",
+    "los obreros saliendo de la fábrica Lumière."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Como una máquina de coser"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Cinematógrafo",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Cámara y proyector",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1895",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "La patente",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "La salida",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Su primera película",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  El sótano del Gran Café",
+   "lines": [
+    [
+     "El 28 de diciembre de 1895, en el Gran Café de París,",
+     "El veintiocho de diciembre de mil ochocientos noventa y cinco, en el Gran Café de París,"
+    ],
+    "unas treinta personas pagaron un franco,",
+    "y vieron diez películas de menos de un minuto.",
+    "En la sala estaba un mago, Georges Méliès,",
+    "quiso comprar la máquina, pero los Lumière se negaron.",
+    "Dicen que, al ver llegar un tren,",
+    "algunos se echaron atrás, aunque quizá se exageró,",
+    "y en pocas semanas, miles de personas hacían fila."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "28.12.1895",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Gran Café, París",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "París, 28 de diciembre de 1895"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Méliès",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Un mago en la sala",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "El tren",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "¿Una leyenda?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 7
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "Miles",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "haciendo fila",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Filmar el mundo",
+   "lines": [
+    [
+     "En 1896 llegaron a Londres, Bruselas y Nueva York,",
+     "En mil ochocientos noventa y seis, llegaron a Londres, Bruselas y Nueva York,"
+    ],
+    [
+     "y en diez años filmaron más de 1.400 películas.",
+     "y en diez años filmaron más de mil cuatrocientas películas."
+    ],
+    [
+     "En 1905 dejaron el cine y volvieron a la fotografía,",
+     "En mil novecientos cinco volvieron a la fotografía,"
+    ],
+    [
+     "y en 1907 lanzaron el autocromo,",
+     "y en mil novecientos siete lanzaron el autocromo,"
+    ],
+    "la primera fotografía en color práctica."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1896",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Londres · Bruselas · Nueva York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "1.400",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "películas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1905",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "De vuelta a la foto",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Autocromo",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Fotos en color · 1907",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Su legado",
+   "lines": [
+    [
+     "Louis murió en 1948, y Auguste en 1954,",
+     "Louis murió en mil novecientos cuarenta y ocho, y Auguste en mil novecientos cincuenta y cuatro,"
+    ],
+    "pero cada sala de cine y cada video en tu teléfono,",
+    "nació de aquel sótano de París.",
+    "Si dijeran que tu invento no tiene futuro, ¿seguirías?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1948 · 1954",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Louis y Auguste",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Cada sala de cine de hoy"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si dijeran que tu invento",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "no tiene futuro, ¿seguirías?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 28 de diciembre, recordamos a los Lumière.",
+     "y este veintiocho de diciembre, recordamos a los hermanos Lumière."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Lumière",
+    "years": "1862 – 1954"
+   }
+  }
+ ]
+}

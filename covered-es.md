@@ -69,3 +69,4 @@
 | 2026-12-25 | Clara Barton | nacimiento (1821, North Oxford, Massachusetts) — fundadora de la Cruz Roja Americana |
 | 2026-12-26 | Charles Babbage | nacimiento (1791, Londres) — pionero de la computación |
 | 2026-12-27 | Johannes Kepler | nacimiento (1571, Weil der Stadt, Alemania) — leyes del movimiento planetario |
+| 2026-12-28 | Auguste y Louis Lumière | primera proyección pública de pago (1895, Gran Café, París) — nacimiento del cine |

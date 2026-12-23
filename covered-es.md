@@ -73,3 +73,4 @@
 | 2026-12-29 | Pablo Casals | nacimiento (1876, El Vendrell, Cataluña) — las suites de Bach y la paz |
 | 2026-12-30 | Rita Levi-Montalcini | muerte (2012, Roma, a los 103 años) — el factor de crecimiento nervioso |
 | 2026-12-31 | Thomas Edison | primera demostración pública de su luz eléctrica (1879, Menlo Park, Nueva Jersey) |
+| 2027-01-01 | Pierre de Coubertin | nacimiento (1863, París) — renovador de los Juegos Olímpicos |

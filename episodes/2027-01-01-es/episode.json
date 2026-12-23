@@ -1,0 +1,396 @@
+{
+ "date": "2027-01-01",
+ "mmdd": "01.01",
+ "lang": "es",
+ "person": "Pierre de Coubertin",
+ "event": "nacimiento (1863, París)",
+ "title": "Pierre de Coubertin: se rieron de su idea y nacieron los Juegos Olímpicos | Hace 164 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Se rieron de su idea, y se convirtió en los Juegos Olímpicos.",
+    [
+     "¿Quién cambió el mundo hoy? 1 de enero.",
+     "¿Quién cambió el mundo hoy? Primero de enero."
+    ],
+    [
+     "Hace 164 años, el 1 de enero de 1863, nació en París",
+     "Hace ciento sesenta y cuatro años, el primero de enero de mil ochocientos sesenta y tres, nació en París"
+    ],
+    [
+     "Pierre de Coubertin, quien hizo renacer los Juegos Olímpicos.",
+     "Pierre de Coubertin, el hombre que hizo renacer los Juegos Olímpicos."
+    ]
+   ],
+   "data": {
+    "hook": "Se rieron de su idea…\ny nacieron los Juegos",
+    "sub": "1863  ──  2027",
+    "sub_at": 2,
+    "name": "Coubertin",
+    "name_years": "Pierre de Coubertin · 1863 – 1937",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.39,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  El niño de la derrota",
+   "lines": [
+    "Nació en una familia aristocrática,",
+    "y cuando tenía siete años, Francia perdió la guerra contra Prusia,",
+    [
+     "y entonces, unos arqueólogos desenterraban la antigua Olimpia,",
+     "y mientras tanto, arqueólogos alemanes desenterraban la antigua Olimpia,"
+    ],
+    "y aquellas ruinas lo fascinaron."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1870",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Francia pierde la guerra",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Las ruinas de la antigua Olimpia"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Los campos de Inglaterra",
+   "lines": [
+    [
+     "En 1883 viajó por primera vez a Inglaterra,",
+     "En mil ochocientos ochenta y tres viajó por primera vez a Inglaterra,"
+    ],
+    "y visitó escuelas donde el deporte era parte de la educación,",
+    [
+     "como Rugby, donde el deporte formaba el carácter.",
+     "como Rugby, donde Thomas Arnold usaba el deporte para formar el carácter."
+    ],
+    [
+     "Volvió convencido: la escuela debe formar cuerpo y mente.",
+     "Volvió convencido de que la escuela debía formar el cuerpo y la mente a la vez."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Rugby en una escuela inglesa"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Cuerpo y mente",
+        "style": "huge",
+        "size": 86,
+        "color": "red"
+       },
+       {
+        "text": "la educación por el deporte",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Una idea que hizo reír",
+   "lines": [
+    [
+     "En noviembre de 1892, en la Sorbona de París,",
+     "En noviembre de mil ochocientos noventa y dos, en la Sorbona de París,"
+    ],
+    "propuso en público resucitar los Juegos Olímpicos,",
+    "pero nadie lo tomó en serio, y algunos incluso se rieron.",
+    [
+     "No se rindió: en junio de 1894 reunió un congreso en la Sorbona.",
+     "Él no se rindió, y en junio de mil ochocientos noventa y cuatro reunió un gran congreso en la Sorbona."
+    ],
+    [
+     "El 23 de junio, todos votaron a favor de revivir los Juegos,",
+     "El veintitrés de junio, todos votaron a favor de revivir los Juegos,"
+    ],
+    "y así nació el Comité Olímpico Internacional."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1892",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "se rieron de él",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "La votación en la Sorbona, 1894"
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "23·VI·1894",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "nace el COI",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Atenas, 1896",
+   "lines": [
+    [
+     "En abril de 1896, Atenas abrió los primeros Juegos modernos,",
+     "En abril de mil ochocientos noventa y seis, Atenas abrió los primeros Juegos Olímpicos modernos,"
+    ],
+    "con más de doscientos atletas y cuarenta y tres pruebas,",
+    "y el maratón lo ganó un griego, Spyridon Louis.",
+    [
+     "Coubertin presidió el Comité Olímpico de 1896 a 1925.",
+     "Coubertin presidió el Comité Olímpico desde mil ochocientos noventa y seis hasta mil novecientos veinticinco."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Atenas 1896: los primeros Juegos"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1896–1925",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "presidente del COI",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Los cinco anillos",
+   "lines": [
+    [
+     "En 1912, en Estocolmo, ganó la medalla de oro de literatura",
+     "En mil novecientos doce, en Estocolmo, ganó la medalla de oro de literatura"
+    ],
+    "con su Oda al deporte, firmada con nombres falsos.",
+    [
+     "Y en 1913 dibujó cinco anillos entrelazados,",
+     "Y en mil novecientos trece dibujó cinco anillos entrelazados,"
+    ],
+    "uno por cada continente, unidos por el espíritu olímpico,",
+    [
+     "y con sus colores y el blanco se forma cualquier bandera.",
+     "y con sus colores y el fondo blanco se puede formar la bandera de cualquier país."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1912",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "oro en literatura",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "1913: nacen los cinco anillos"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Su legado",
+   "lines": [
+    [
+     "Murió en Ginebra el 2 de septiembre de 1937,",
+     "Murió en Ginebra el dos de septiembre de mil novecientos treinta y siete,"
+    ],
+    "y, como él quiso, su corazón descansa en la antigua Olimpia.",
+    "Hoy, atletas de todo el mundo compiten bajo sus cinco anillos.",
+    "Si todos se rieran de tu sueño, ¿seguirías adelante?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Olimpia",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "allí descansa su corazón",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "5 anillos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "todo el mundo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si todos se rieran de tu sueño,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "¿seguirías adelante?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 1 de enero, recordamos a Pierre de Coubertin.",
+     "y este primero de enero, recordamos a Pierre de Coubertin."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Coubertin",
+    "years": "1863 – 1937"
+   }
+  }
+ ]
+}

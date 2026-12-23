@@ -72,3 +72,4 @@
 | 2026-12-28 | Auguste und Louis Lumière | erste öffentliche Filmvorführung (1895, Grand Café, Paris) |
 | 2026-12-29 | Pablo Casals | Geburtstag (1876, El Vendrell, Katalonien) |
 | 2026-12-30 | Rita Levi-Montalcini | Todestag (2012, Rom) |
+| 2026-12-31 | Thomas Edison | erste öffentliche Vorführung seines elektrischen Lichts (1879, Menlo Park, New Jersey) |

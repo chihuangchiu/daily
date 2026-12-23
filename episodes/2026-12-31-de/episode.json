@@ -1,0 +1,452 @@
+{
+ "date": "2026-12-31",
+ "mmdd": "12.31",
+ "lang": "de",
+ "person": "Thomas Edison",
+ "event": "Erste öffentliche Vorführung seines elektrischen Lichts (1879, Menlo Park, New Jersey)",
+ "title": "Thomas Edison: Mit dem Zug zur Glühbirne",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Die Leute nahmen den Zug, nur um eine Glühbirne zu sehen.",
+    [
+     "Wer hat heute die Welt verändert? Der 31. Dezember.",
+     "Wer hat heute die Welt verändert? Der einunddreißigste Dezember."
+    ],
+    [
+     "An Silvester 1879, in Menlo Park, New Jersey,",
+     "An Silvester achtzehnhundertneunundsiebzig, in Menlo Park, New Jersey,"
+    ],
+    [
+     "zeigte Edison der Welt erstmals sein elektrisches Licht.",
+     "zeigte Thomas Edison der Welt zum ersten Mal sein elektrisches Licht."
+    ]
+   ],
+   "data": {
+    "hook": "Mit dem Zug,\nnur für eine Glühbirne",
+    "sub": "1879  ──  2026",
+    "sub_at": 2,
+    "name": "Edison",
+    "name_years": "Thomas Alva Edison · 1847 – 1931",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.25,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Der junge Telegrafist",
+   "lines": [
+    [
+     "1847 in Ohio geboren, ging Edison kaum zur Schule;",
+     "Achtzehnhundertsiebenundvierzig in Ohio geboren, ging Edison kaum zur Schule;"
+    ],
+    "seine Mutter unterrichtete ihn zu Hause.",
+    [
+     "Mit zwölf arbeitete er bei der Eisenbahn und wurde Telegrafist.",
+     "Mit zwölf arbeitete er bei der Eisenbahn und wurde Telegrafist;"
+    ],
+    [
+     "1870: Börsenticker verbessert, vom Geld die erste Werkstatt.",
+     "Achtzehnhundertsiebzig verbesserte er den Börsenticker und baute vom Geld seine erste Werkstatt."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1847",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Ohio",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Ein junger Telegrafist"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1870",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "die erste Werkstatt",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Die Erfindungsfabrik",
+   "lines": [
+    [
+     "1876 gründete er in Menlo Park eine Erfindungsfabrik,",
+     "Achtzehnhundertsechsundsiebzig gründete er in Menlo Park eine Erfindungsfabrik,"
+    ],
+    "mit Tüftlern aus vielen Ländern.",
+    [
+     "1877 erfand Edison den Phonographen,",
+     "Achtzehnhundertsiebenundsiebzig erfand Edison den Phonographen,"
+    ],
+    "die erste Maschine, die Töne aufnehmen und abspielen konnte."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Das Labor in Menlo Park, 1876"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1877",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "der Phonograph",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Nicht die erste Glühbirne",
+   "lines": [
+    [
+     "Erfunden hat Edison die Glühbirne nicht als Erster.",
+     "Erfunden hat Edison die Glühbirne nicht als Erster;"
+    ],
+    [
+     "Andere waren vor ihm, etwa Joseph Swan in England;",
+     "Andere waren vor ihm da, etwa Joseph Swan in England;"
+    ],
+    "doch ihre Lampen brannten schnell durch.",
+    "Edison wollte eine billige Lampe, die lange hält,",
+    [
+     "und dazu ein ganzes Stromnetz.",
+     "und dazu ein ganzes Stromnetz;"
+    ],
+    [
+     "Am 22. Oktober 1879 glühte ein verkohlter Baumwollfaden",
+     "Am zweiundzwanzigsten Oktober achtzehnhundertneunundsiebzig glühte ein verkohlter Baumwollfaden"
+    ],
+    "mehr als dreizehn Stunden lang."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "Nicht der Erste",
+        "style": "huge",
+        "color": "red",
+        "size": 80
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "billig",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "langlebig · mit Stromnetz",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Ein verkohlter Baumwollfaden"
+       },
+       {
+        "text": "über 13 Stunden",
+        "style": "mid"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Das Licht an Silvester",
+   "lines": [
+    [
+     "Zuvor druckte der New York Herald eine ganze Seite darüber.",
+     "Zuvor druckte der New York Herald eine ganze Seite darüber;"
+    ],
+    "An Silvester öffnete Edison sein Labor für alle.",
+    "Trotz Sturm fuhren extra Züge nach Menlo Park,",
+    [
+     "und Hunderte Besucher kamen.",
+     "und Hunderte Besucher kamen;"
+    ],
+    [
+     "Labor, Büro und die Straße zum Bahnhof leuchteten.",
+     "Labor, Büro und die Straße zum Bahnhof leuchteten;"
+    ],
+    [
+     "Im Januar 1880 erhielt er das Patent.",
+     "Im Januar achtzehnhundertachtzig erhielt er das Patent."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Dezember 1879",
+        "style": "huge",
+        "color": "red",
+        "size": 90
+       },
+       {
+        "text": "New York Herald",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Silvester 1879: die Besucher kommen"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Patent",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "Januar 1880",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Eine Stadt geht ans Netz",
+   "lines": [
+    [
+     "4. September 1882: Kraftwerk Pearl Street in Manhattan,",
+     "Am vierten September achtzehnhundertzweiundachtzig ging in Manhattan das Kraftwerk Pearl Street in Betrieb,"
+    ],
+    "das erste feste Kraftwerk, das Strom an Kunden verkaufte.",
+    [
+     "Erst ein paar Dutzend Kunden, bald schon mehr als fünfhundert.",
+     "Erst ein paar Dutzend Kunden, bald schon mehr als fünfhundert;"
+    ],
+    "Später gründete er mit Swan sogar eine gemeinsame Firma."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Kraftwerk Pearl Street, 1882"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "500+",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Kunden",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Edison & Swan",
+        "style": "huge",
+        "color": "red",
+        "size": 80
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Sein Vermächtnis",
+   "lines": [
+    [
+     "Edison erhielt über 1000 amerikanische Patente.",
+     "Edison erhielt mehr als tausend amerikanische Patente;"
+    ],
+    "Heute drücken wir einen Schalter, ohne nachzudenken,",
+    "doch dieses Licht begann in jener Silvesternacht.",
+    "Wenn es schon jemand gemacht hat, würdest du es besser machen?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1093",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Patente",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Klick",
+        "style": "huge",
+        "color": "red",
+        "size": 130
+       },
+       {
+        "text": "und es wird hell",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Wenn es schon jemand gemacht hat,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "würdest du es besser machen?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 31. Dezember erinnern wir an Thomas Edison.",
+     "und am einunddreißigsten Dezember erinnern wir an Thomas Edison."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Edison",
+    "years": "1847 – 1931"
+   }
+  }
+ ]
+}

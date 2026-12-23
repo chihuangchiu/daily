@@ -1,0 +1,375 @@
+{
+ "date": "2027-01-01",
+ "mmdd": "01.01",
+ "lang": "pt",
+ "person": "Pierre de Coubertin",
+ "event": "nascimento (1863, Paris, França)",
+ "title": "Pierre de Coubertin: riram da ideia, e nasceram as Olimpíadas | Há 164 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Riram da ideia dele, e ela virou as Olimpíadas!",
+    [
+     "Quem mudou o mundo hoje? 1º de janeiro.",
+     "Quem mudou o mundo hoje? Primeiro de janeiro."
+    ],
+    [
+     "Há 164 anos, em 1º de janeiro de 1863,",
+     "Há cento e sessenta e quatro anos, em primeiro de janeiro de mil oitocentos e sessenta e três,"
+    ],
+    "nascia em Paris Pierre de Coubertin,",
+    "o homem que trouxe de volta os Jogos Olímpicos."
+   ],
+   "data": {
+    "hook": "Riram da ideia dele…\nvirou as Olimpíadas!",
+    "sub": "1863  ──  2027",
+    "sub_at": 2,
+    "name": "Coubertin",
+    "name_years": "Pierre de Coubertin · 1863 – 1937",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.39,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  O menino da derrota",
+   "lines": [
+    "Pierre nasceu numa família aristocrática de Paris;",
+    [
+     "aos 7 anos, viu a França perder a guerra para a Prússia;",
+     "aos sete anos, viu a França perder a guerra para a Prússia;"
+    ],
+    [
+     "Nos anos 1870, escavavam a antiga Olímpia,",
+     "Nos anos mil oitocentos e setenta, arqueólogos alemães escavavam a antiga Olímpia, na Grécia,"
+    ],
+    [
+     "e nada o fez pensar tanto quanto aquelas ruínas.",
+     "e nada na história antiga o fez pensar tanto quanto aquelas ruínas."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1870",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "a França derrotada",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "As ruínas da antiga Olímpia"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Os campos da Inglaterra",
+   "lines": [
+    [
+     "Em 1883, aos 20 anos, ele viajou pela primeira vez à Inglaterra;",
+     "Em mil oitocentos e oitenta e três, aos vinte anos, ele viajou pela primeira vez à Inglaterra;"
+    ],
+    [
+     "em escolas como Rugby, o esporte era parte da educação;",
+     "nas escolas inglesas, como a de Rugby, o esporte fazia parte da educação;"
+    ],
+    "e voltou convencido: educar também é cuidar do corpo."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Rúgbi numa escola inglesa"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Educar pelo esporte",
+        "style": "big",
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  A ideia que fez rir",
+   "lines": [
+    [
+     "Em novembro de 1892, na Sorbonne, em Paris,",
+     "Em novembro de mil oitocentos e noventa e dois, na Sorbonne, em Paris,"
+    ],
+    "ele propôs em público reviver os Jogos Olímpicos;",
+    "a plateia riu, e ninguém apoiou a ideia;",
+    [
+     "Em junho de 1894, reuniu um congresso ali mesmo;",
+     "Dois anos depois, em junho de mil oitocentos e noventa e quatro, ele reuniu um congresso ali mesmo;"
+    ],
+    [
+     "Em 23 de junho, todos votaram a favor: os Jogos iam voltar!",
+     "Em vinte e três de junho, todos votaram a favor: os Jogos iam voltar!"
+    ],
+    [
+     "Nascia o COI, e Atenas teria os primeiros Jogos.",
+     "Nascia o Comitê Olímpico Internacional, e Atenas receberia os primeiros Jogos."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1892",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "a plateia riu",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "A votação na Sorbonne, 1894"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Atenas, 1896",
+   "lines": [
+    [
+     "Em abril de 1896, Atenas abriu os primeiros Jogos modernos;",
+     "Em abril de mil oitocentos e noventa e seis, Atenas abriu os primeiros Jogos modernos;"
+    ],
+    [
+     "foram 43 provas, com mais de duzentos atletas,",
+     "foram quarenta e três provas, com mais de duzentos atletas,"
+    ],
+    "e na maratona o vencedor foi um grego, Spyridon Louis;",
+    [
+     "Coubertin presidiu o Comitê Olímpico de 1896 a 1925.",
+     "Coubertin presidiu o Comitê Olímpico de mil oitocentos e noventa e seis a mil novecentos e vinte e cinco."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Atenas, 1896: os primeiros Jogos"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1896–1925",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "presidente do COI",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Os cinco anéis",
+   "lines": [
+    [
+     "Em 1912, ele mesmo ganhou o ouro olímpico de literatura,",
+     "Em mil novecentos e doze, ele mesmo ganhou o ouro olímpico de literatura,"
+    ],
+    "com uma Ode ao Esporte, assinada com pseudônimos;",
+    [
+     "Em 1913, desenhou os cinco anéis entrelaçados;",
+     "Em mil novecentos e treze, desenhou os cinco anéis entrelaçados;"
+    ],
+    "eles representam os cinco continentes unidos pelos Jogos,",
+    "e as seis cores juntas formam a bandeira de qualquer país."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1912",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "ouro em literatura",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "1913: nascem os cinco anéis"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    [
+     "Ele morreu em Genebra, em 1937, aos 74 anos,",
+     "Ele morreu em Genebra, em mil novecentos e trinta e sete, aos setenta e quatro anos,"
+    ],
+    "e, a seu pedido, seu coração repousa em Olímpia, na Grécia;",
+    "hoje, atletas do mundo inteiro competem sob os seus cinco anéis;",
+    "Se todos rissem do seu sonho, você continuaria?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Olímpia",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "onde repousa seu coração",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Cinco anéis",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "o mundo inteiro",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se todos rissem do seu sonho,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "você continuaria?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 1º de janeiro, lembramos de Pierre de Coubertin.",
+     "e neste primeiro de janeiro, lembramos de Pierre de Coubertin."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Pierre de Coubertin",
+    "years": "1863 – 1937"
+   }
+  }
+ ]
+}

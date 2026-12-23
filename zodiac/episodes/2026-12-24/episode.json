@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-24",
+ "weather": {
+  "city": "台北",
+  "summary": "多雲時晴，19至24度，降雨機率百分之二十，明天起強烈冷氣團或寒流南下"
+ },
+ "sky": "月亮在巨蟹座滿月，水星與獅子座木星三分相，金星在天蠍座",
+ "opening": "大家週四早安，我是卡卡夫人！今天是平安夜，也是滿月，晚上抬頭看看月亮吧。明天冷氣團報到，記得多帶件外套。聖誕節你想和誰一起過？留言告訴我！今天月亮在巨蟹座，十二星座運勢，從第十二名倒數！",
+ "open_scene": "胸前的桌面上擺著一小盆聖誕紅，雙手輕放在兩旁，微笑看著鏡頭",
+ "outfit": "墨綠色高領針織毛衣，戴金色小星星項鍊，不戴帽子",
+ "signs": [
+  {"rank": 12, "key": "aries", "love": 2, "work": 1, "money": 2, "color": "酒紅色", "hex": "#8b1e3f", "num": "9",
+   "tip": "節奏有點卡，先把手邊事做好。", "say": "穩住腳步，別心急。"},
+  {"rank": 11, "key": "libra", "love": 2, "work": 2, "money": 2, "color": "粉藍色", "hex": "#9ec9e8", "num": "6",
+   "tip": "情緒起伏大，給自己一點空間。", "say": "深呼吸，給自己空間。"},
+  {"rank": 10, "key": "aquarius", "love": 2, "work": 3, "money": 2, "color": "冰藍色", "hex": "#a8dcf0", "num": "22",
+   "tip": "別把自己逼太緊，早點休息。", "say": "早點休息，充好電。"},
+  {"rank": 9, "key": "sagittarius", "love": 2, "work": 2, "money": 4, "color": "薰衣草紫", "hex": "#b497d6", "num": "3",
+   "tip": "財運有小驚喜，記得留意優惠！", "say": "留意優惠，小驚喜！"},
+  {"rank": 8, "key": "capricorn", "love": 3, "work": 4, "money": 2, "color": "墨綠色", "hex": "#2f5d50", "num": "10",
+   "tip": "工作有進展，也要留時間陪自己。", "say": "工作之餘，寵自己。"},
+  {"rank": 7, "key": "leo", "love": 3, "work": 3, "money": 4, "color": "金黃色", "hex": "#f2b705", "num": "19",
+   "tip": "財運不錯，交換禮物有好運！", "say": "交換禮物，有好運！"},
+  {"rank": 6, "key": "gemini", "love": 4, "work": 3, "money": 4, "color": "薄荷綠", "hex": "#7fd8be", "num": "12",
+   "tip": "愛情加溫，傳個訊息問聲好。", "say": "傳個訊息，問聲好。"},
+  {"rank": 5, "key": "taurus", "love": 3, "work": 5, "money": 4, "color": "奶油白", "hex": "#f8f1dc", "num": "15",
+   "tip": "工作很順手，效率高到被稱讚！", "say": "效率高，被稱讚！"},
+  {"rank": 4, "key": "virgo", "love": 4, "work": 5, "money": 4, "color": "橄欖綠", "hex": "#708238", "num": "4",
+   "tip": "貴人在身邊，主動開口就有幫助。", "say": "主動開口，貴人來！"},
+  {"rank": 3, "key": "cancer", "love": 5, "work": 4, "money": 5, "color": "銀白色", "hex": "#dfe3e8", "num": "2",
+   "tip": "滿月在本座，許個心願特別靈！", "say": "滿月許願，特別靈！"},
+  {"rank": 2, "key": "pisces", "love": 5, "work": 5, "money": 4, "color": "星空藍", "hex": "#2a3d8f", "num": "18",
+   "tip": "浪漫滿分，平安夜適合約會！", "say": "平安夜，約會去！"},
+  {"rank": 1, "key": "scorpio", "love": 5, "work": 5, "money": 5, "color": "聖誕紅", "hex": "#c8102e", "num": "25",
+   "tip": "魅力全開，好事一件接一件！", "say": "魅力全開，好事多！"}
+ ],
+ "bonus": [
+  {
+   "chip": "今日開運美食",
+   "title": "巧克力樹幹蛋糕",
+   "lines": ["滿月在巨蟹，甜點帶來溫暖", "和家人分享，幸福加倍"],
+   "say": "最後是卡卡夫人的開運推薦！巨蟹座滿月，和家人分一塊巧克力樹幹蛋糕，溫暖又甜蜜！",
+   "img_prompt": "a chocolate Yule log cake (buche de Noel) with bark-like frosting on a festive round plate, dusted with powdered sugar snow, decorated with small red berries, green holly leaves and a tiny meringue mushroom, on a cozy wooden table with a warm glowing candle, a big bright full moon visible through the window behind. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  },
+  {
+   "chip": "今日開運穿搭",
+   "title": "紅色針織毛衣",
+   "lines": ["金星在天蠍，紅色提升魅力", "明天變冷，厚外套先備好"],
+   "say": "今日開運穿搭，是紅色針織毛衣！應景又顯氣色，平安夜穿出好心情！",
+   "img_prompt": "a cozy plain red cable-knit sweater hanging on a wooden hanger on a coat rack, a soft cream scarf draped beside it, next to a small decorated Christmas tree with warm fairy lights and a few plain wrapped gift boxes, a big full moon glowing through the window of a cozy room. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "date": "2027-01-01",
+ "mmdd": "01.01",
+ "lang": "en",
+ "person": "Pierre de Coubertin",
+ "event": "born (1863, Paris, France)",
+ "title": "Pierre de Coubertin: The Laughed-At Idea That Became the Olympics | 164 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "They laughed at his idea. It became the Olympics.",
+    [
+     "Who changed the world today? January 1.",
+     "Who changed the world today? January first."
+    ],
+    [
+     "164 years ago today, on January 1, 1863,",
+     "One hundred and sixty-four years ago today, on January first, eighteen sixty-three,"
+    ],
+    "a boy was born in Paris who would bring back",
+    "the Olympic Games after fifteen centuries:",
+    "Pierre de Coubertin."
+   ],
+   "data": {
+    "hook": "A laughed-at idea\nbecame the Olympics",
+    "sub": "1863  ──  2027",
+    "sub_at": 2,
+    "name": "Coubertin",
+    "name_years": "Pierre de Coubertin · 1863 – 1937",
+    "name_at": 5,
+    "image": "opening.png",
+    "image_shift": 0.39,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A defeated boy",
+   "lines": [
+    "He was born a baron, into an old aristocratic family;",
+    "When he was seven, France lost the Franco-Prussian War;",
+    [
+     "German archaeologists were digging up ancient Olympia,",
+     "Meanwhile, German archaeologists were digging up ancient Olympia,"
+    ],
+    "and the boy was fascinated by the ruins of the old Games."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1870",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "France is defeated",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "The ruins of ancient Olympia"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  English playing fields",
+   "lines": [
+    [
+     "In 1883, at twenty, he made his first trip to England;",
+     "In eighteen eighty-three, at twenty, he made his first trip to England;"
+    ],
+    "At Rugby School, the famous headmaster Thomas Arnold",
+    "had once made games a part of education;",
+    "Coubertin became convinced that sport builds character."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Rugby on an English school field"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Sport",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "builds character",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  The idea they laughed at",
+   "lines": [
+    [
+     "In November 1892, at the Sorbonne in Paris,",
+     "In November eighteen ninety-two, at the Sorbonne in Paris,"
+    ],
+    "he proposed bringing back the Olympic Games;",
+    "Nobody took it seriously; some people even laughed;",
+    [
+     "He did not give up; in June 1894 he held a congress there;",
+     "He did not give up; in June eighteen ninety-four, he held a congress there;"
+    ],
+    [
+     "On June 23, they voted unanimously to revive the Games,",
+     "On June twenty-third, they voted unanimously to revive the Games,"
+    ],
+    "and founded the International Olympic Committee;",
+    [
+     "The first Games would be held in Athens, in 1896.",
+     "The first Games would be held in Athens, in eighteen ninety-six."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1892",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "The Sorbonne",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Nobody",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "took it seriously",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "The Sorbonne vote, June 1894"
+       },
+       {
+        "text": "Unanimous",
+        "style": "mid",
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "Athens",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "1896",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Athens, 1896",
+   "lines": [
+    [
+     "In April 1896, the first modern Olympic Games opened in Athens,",
+     "In April eighteen ninety-six, the first modern Olympic Games opened in Athens,"
+    ],
+    "with more than two hundred athletes;",
+    "The most famous race was the marathon,",
+    "and a Greek runner, Spyridon Louis, won it for the host nation;",
+    [
+     "Coubertin led the Olympic Committee until 1925.",
+     "Coubertin led the Olympic Committee until nineteen twenty-five."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Athens 1896: the first modern Games"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Marathon",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Spyridon Louis",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1896–1925",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "IOC president",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Five rings",
+   "lines": [
+    [
+     "At the 1912 Games in Stockholm, he even won a gold medal",
+     "At the nineteen twelve Games in Stockholm, he even won a gold medal"
+    ],
+    "in literature, for his Ode to Sport, written under a false name;",
+    [
+     "In 1913, he designed the five interlocking rings,",
+     "In nineteen thirteen, he designed the five interlocking rings,"
+    ],
+    "standing for the five continents joined together;",
+    [
+     "The Olympic flag first flew at the Antwerp Games in 1920.",
+     "The Olympic flag first flew at the Antwerp Games in nineteen twenty."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1912",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Gold for literature",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "1913: the five rings are drawn"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1920",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Antwerp",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  His legacy",
+   "lines": [
+    [
+     "Coubertin died in Geneva in 1937, at the age of seventy-four;",
+     "Coubertin died in Geneva in nineteen thirty-seven, at the age of seventy-four;"
+    ],
+    "By his wish, his heart was laid to rest at ancient Olympia;",
+    "Today, athletes from all over the world meet under his five rings,",
+    "all because of one idea that people once laughed at;",
+    "If they laughed at your dream, would you keep going?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Olympia",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "His heart rests here",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Five rings",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "One world",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If they laughed at your dream,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "would you keep going?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on January 1, we remember Pierre de Coubertin.",
+     "and on January first, we remember Pierre de Coubertin."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Coubertin",
+    "years": "1863 – 1937"
+   }
+  }
+ ]
+}

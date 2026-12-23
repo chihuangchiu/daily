@@ -73,3 +73,4 @@
 | 2026-12-29 | Pablo Casals | born (1876, El Vendrell, Catalonia, Spain) | yes |
 | 2026-12-30 | Rita Levi-Montalcini | died (2012, Rome, Italy) | no (zh: 濱野彌四郎) |
 | 2026-12-31 | Thomas Edison | first public demonstration of his electric light (1879, Menlo Park, New Jersey) | yes |
+| 2027-01-01 | Pierre de Coubertin | born (1863, Paris, France) | yes |

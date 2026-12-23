@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-29",
+ "mmdd": "12.29",
+ "lang": "en",
+ "person": "Pablo Casals",
+ "event": "born (1876, El Vendrell, Catalonia, Spain)",
+ "title": "Pablo Casals: The Cellist Who Said No | 150 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "He found Bach's forgotten masterpiece in a dusty shop.",
+    [
+     "Who changed the world today? December 29.",
+     "Who changed the world today? December twenty-ninth."
+    ],
+    [
+     "150 years ago today, on December 29, 1876,",
+     "One hundred and fifty years ago today, on December twenty-ninth, eighteen seventy-six,"
+    ],
+    "in the Catalan town of El Vendrell, a baby boy was born",
+    "who would make the cello sing, and refuse to play for injustice:",
+    "Pablo Casals."
+   ],
+   "data": {
+    "hook": "Bach's forgotten\nmasterpiece",
+    "sub": "1876  ──  2026",
+    "sub_at": 2,
+    "name": "Casals",
+    "name_years": "Pablo Casals · 1876 – 1973",
+    "name_at": 5,
+    "image": "opening.png",
+    "image_shift": 0.32,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  The organist's son",
+   "lines": [
+    "His father, the church organist, gave him his first music lessons;",
+    "At eleven, he heard a cello and fell in love with its voice;",
+    [
+     "In 1888, his mother took him to study music in Barcelona.",
+     "In eighteen eighty-eight, his mother took him to study music in Barcelona."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "His father's church organ"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Barcelona",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "1888",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  A treasure in a dusty shop",
+   "lines": [
+    [
+     "In 1890, at 13, he walked into a music shop by the harbour,",
+     "In eighteen ninety, at thirteen, he walked into an old music shop near the harbour,"
+    ],
+    "and found Bach's six suites for cello alone;",
+    "Pablo practised them every day for twelve years",
+    "before he dared to play them in public;",
+    "Later, he recorded the complete set."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "A Barcelona music shop, 1890"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "12 years",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "of daily practice",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1936–1939",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "The complete suites",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Music for everyone",
+   "lines": [
+    "At twenty-three he triumphed in Paris and toured the world;",
+    [
+     "But in 1920, his own orchestra gave its first concert in Barcelona;",
+     "But in nineteen twenty, his own orchestra gave its first concert in Barcelona;"
+    ],
+    "He also founded concerts for working people,",
+    "so factory workers could hear great music for a tiny fee."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Paris",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "At twenty-three",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Concerts for working people"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  The silent cello",
+   "lines": [
+    [
+     "After the Spanish Civil War, in 1939, he went into exile",
+     "After the Spanish Civil War, in nineteen thirty-nine, he went into exile"
+    ],
+    "in Prades, a French village at the foot of the Pyrenees;",
+    "He vowed not to go home while Franco ruled,",
+    "and refused to play in countries that recognised the regime;",
+    [
+     "From 1946, he stopped giving public concerts altogether;",
+     "From nineteen forty-six, he stopped giving public concerts altogether;"
+    ],
+    [
+     "But in 1950, for the 200th anniversary of Bach's death,",
+     "But in nineteen fifty, for the two hundredth anniversary of Bach's death,"
+    ],
+    "musicians came from all over the world to play with him there."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Exile in Prades"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "Silence",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "A cello that said no",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1950",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Bach festival in Prades",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  The Song of the Birds",
+   "lines": [
+    [
+     "On October 24, 1971, at 94, he stood before the UN;",
+     "On October twenty-fourth, nineteen seventy-one, at ninety-four, he stood before the United Nations;"
+    ],
+    "He conducted his own Hymn to the United Nations,",
+    "and received the UN Peace Medal;",
+    "Then he said, I am a Catalan,",
+    "and played a folk song from home, The Song of the Birds, for peace."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "The United Nations, 1971"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "The Song of the Birds",
+        "style": "huge",
+        "size": 64,
+        "color": "red"
+       },
+       {
+        "text": "A song for peace",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  His legacy",
+   "lines": [
+    [
+     "Pablo Casals died in Puerto Rico in 1973, at ninety-six;",
+     "Pablo Casals died in Puerto Rico in nineteen seventy-three, at ninety-six;"
+    ],
+    "Today, cellists everywhere play the Bach suites he brought back to life;",
+    "If saying no cost you everything, would you still say it?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "96",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "1876 – 1973",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If saying no cost you everything,",
+        "style": "head",
+        "size": 30,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "would you still say it?",
+        "style": "head",
+        "size": 30,
+        "color": "red",
+        "at": 2
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 29, we remember Pablo Casals.",
+     "and on December twenty-ninth, we remember Pablo Casals."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Casals",
+    "years": "1876 – 1973"
+   }
+  }
+ ]
+}

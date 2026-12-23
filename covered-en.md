@@ -70,3 +70,4 @@
 | 2026-12-26 | Charles Babbage | born (1791, London, England) | yes |
 | 2026-12-27 | Johannes Kepler | born (1571, Weil der Stadt, Germany) | yes |
 | 2026-12-28 | Auguste and Louis Lumière | first public paid film screening (1895, Grand Café, Paris) | yes |
+| 2026-12-29 | Pablo Casals | born (1876, El Vendrell, Catalonia, Spain) | yes |

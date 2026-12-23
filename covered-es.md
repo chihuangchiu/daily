@@ -75,3 +75,4 @@
 | 2026-12-31 | Thomas Edison | primera demostración pública de su luz eléctrica (1879, Menlo Park, Nueva Jersey) |
 | 2027-01-01 | Pierre de Coubertin | nacimiento (1863, París) — renovador de los Juegos Olímpicos |
 | 2027-01-02 | Rudolf Clausius | nacimiento (1822, Köslin, Prusia) — segunda ley de la termodinámica, entropía |
+| 2027-01-03 | Lucretia Mott | nacimiento (1793, Nantucket, Massachusetts) — abolicionista y pionera de los derechos de la mujer |

@@ -1,0 +1,481 @@
+{
+ "date": "2027-01-03",
+ "mmdd": "01.03",
+ "lang": "en",
+ "person": "Lucretia Mott",
+ "event": "born (1793, Nantucket, Massachusetts)",
+ "title": "Lucretia Mott: Shut Out, She Started Her Own Convention | 234 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Barred from speaking, she started her own convention.",
+    [
+     "Who changed the world today? January 3.",
+     "Who changed the world today? January third."
+    ],
+    [
+     "234 years ago today, on January 3, 1793,",
+     "Two hundred and thirty-four years ago today, on January third, seventeen ninety-three,"
+    ],
+    "a Quaker girl was born on the island of Nantucket,",
+    "who would fight for enslaved people and for women:",
+    "Lucretia Mott."
+   ],
+   "data": {
+    "hook": "Shut out, she started\nher own convention",
+    "sub": "1793  ──  2027",
+    "sub_at": 2,
+    "name": "Mott",
+    "name_years": "Lucretia Mott · 1793 – 1880",
+    "name_at": 5,
+    "image": "opening.png",
+    "image_shift": 0.34,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A whaling island",
+   "lines": [
+    "Nantucket was a whaling island, and her father was a sea captain,",
+    "often away for months at sea;",
+    [
+     "At ten, she moved to Boston, then Philadelphia.",
+     "When she was about ten, the family moved to Boston, then Philadelphia."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Nantucket, a whaling island"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Boston → Philadelphia",
+        "style": "title",
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  Unequal pay",
+   "lines": [
+    "At thirteen, she went to a Quaker boarding school;",
+    [
+     "She taught there; women earned far less than men;",
+     "Later she taught there, and women teachers earned much less than men;"
+    ],
+    "She resolved to claim for women all they were owed;",
+    [
+     "In 1811, she married James Mott,",
+     "In eighteen eleven, she married James Mott,"
+    ],
+    [
+     "and in 1821, she became a Quaker minister.",
+     "and in eighteen twenty-one, she became a Quaker minister."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Nine Partners School"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Equal pay?",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "1811",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Married James Mott",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1821",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Quaker minister",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  The burning hall",
+   "lines": [
+    "She refused cotton or sugar made by enslaved people;",
+    [
+     "In 1833, she co-founded a women's anti-slavery society,",
+     "In eighteen thirty-three, she helped found the Philadelphia Female Anti-Slavery Society,"
+    ],
+    "where black and white women worked side by side;",
+    [
+     "In May 1838, a new hall for their cause opened;",
+     "In May eighteen thirty-eight, a new hall for their cause opened;"
+    ],
+    "Three days later, a mob burned it to the ground,",
+    "then headed for the Motts' house;",
+    "They waited calmly, and a friend sent the mob the wrong way."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "No slave-made goods",
+        "style": "title",
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "1833",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Anti-Slavery Society",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Pennsylvania Hall burns, 1838"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Calm",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "She waited at home",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  London, 1840",
+   "lines": [
+    [
+     "In June 1840, she sailed to an anti-slavery congress in London;",
+     "In June eighteen forty, she sailed to London for the World Anti-Slavery Convention;"
+    ],
+    "She was a delegate, but the women were refused seats,",
+    "and had to sit apart in silence;",
+    "There she met Elizabeth Cady Stanton;",
+    [
+     "Together they dreamed of a women's rights convention.",
+     "Together they dreamed of a convention for the rights of women."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "London, 1840: women kept apart"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Elizabeth Cady Stanton",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "a new ally",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Seneca Falls",
+   "lines": [
+    [
+     "Eight years later, on July 19, 1848,",
+     "Eight years later, on July nineteenth, eighteen forty-eight,"
+    ],
+    "they opened the first women's rights convention, in Seneca Falls;",
+    [
+     "Their declaration: all men and women are created equal;",
+     "Their Declaration of Sentiments said: all men and women are created equal;"
+    ],
+    "It demanded property rights, and even the right to vote;",
+    [
+     "In the end, 100 people signed it: 68 women and 32 men.",
+     "In the end, one hundred people signed it: sixty-eight women and thirty-two men."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Seneca Falls, July 1848"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "All men and women",
+        "style": "head",
+        "color": "red"
+       },
+       {
+        "text": "are created equal",
+        "style": "head",
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "The vote",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "for women",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "100",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "68 women · 32 men",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Her legacy",
+   "lines": [
+    [
+     "After 1850, her home became a stop on the Underground Railroad;",
+     "After eighteen fifty, her home became a stop on the Underground Railroad;"
+    ],
+    [
+     "In 1866, she led the new American Equal Rights Association;",
+     "In eighteen sixty-six, she became the first president of the American Equal Rights Association;"
+    ],
+    [
+     "She died in 1880, at the age of eighty-seven;",
+     "She died in eighteen eighty, at the age of eighty-seven;"
+    ],
+    [
+     "American women won the vote in 1920, 72 years later;",
+     "American women won the vote in nineteen twenty, seventy-two years after Seneca Falls;"
+    ],
+    "If the rules shut you out, what would you do?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Underground Railroad",
+        "style": "title",
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "1866",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Equal Rights Association",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "1920",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Women win the vote",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If the rules shut you out,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "what would you do?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on January 3, we remember Lucretia Mott.",
+     "and on January third, we remember Lucretia Mott."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Mott",
+    "years": "1793 – 1880"
+   }
+  }
+ ]
+}

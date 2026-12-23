@@ -1,0 +1,398 @@
+{
+ "date": "2026-12-31",
+ "mmdd": "12.31",
+ "lang": "pt",
+ "person": "Thomas Edison",
+ "event": "primeira demonstração pública da luz elétrica (1879, Menlo Park, Nova Jersey)",
+ "title": "Thomas Edison: trens lotados para ver uma lâmpada | Há 147 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Pessoas pegaram trens só para ver uma lâmpada acesa.",
+    [
+     "Quem mudou o mundo hoje? 31 de dezembro.",
+     "Quem mudou o mundo hoje? Trinta e um de dezembro."
+    ],
+    [
+     "Há 147 anos, na véspera do Ano-Novo de 1879,",
+     "Há cento e quarenta e sete anos, na véspera do Ano-Novo de mil oitocentos e setenta e nove,"
+    ],
+    [
+     "um laboratório em Menlo Park abriu as portas ao público,",
+     "um laboratório em Menlo Park, Nova Jersey, abriu as portas ao público,"
+    ],
+    "e mostrou a luz elétrica de Thomas Edison."
+   ],
+   "data": {
+    "hook": "Trens lotados para ver\numa lâmpada",
+    "sub": "1879  ──  2026",
+    "sub_at": 2,
+    "name": "Edison",
+    "name_years": "Thomas Alva Edison · 1847 – 1931",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.25,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  O menino do telégrafo",
+   "lines": [
+    [
+     "Edison nasceu em 1847, em Milan, Ohio, e foi pouco à escola;",
+     "Edison nasceu em mil oitocentos e quarenta e sete, em Milan, no Ohio, e foi pouco à escola;"
+    ],
+    [
+     "Aos 12 anos, na ferrovia, aprendeu o telégrafo;",
+     "Aos doze anos, já trabalhava na ferrovia, onde aprendeu o telégrafo;"
+    ],
+    [
+     "Em 1870, um teletipo da Bolsa pagou seu laboratório.",
+     "Em mil oitocentos e setenta, um teletipo da Bolsa melhorado lhe pagou o próprio laboratório."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Um jovem telegrafista"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1870",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "o próprio laboratório",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  A fábrica de invenções",
+   "lines": [
+    [
+     "Em 1876, ele montou em Menlo Park uma fábrica de invenções;",
+     "Em mil oitocentos e setenta e seis, ele montou em Menlo Park uma fábrica de invenções;"
+    ],
+    [
+     "Em 1877, nasceu ali o fonógrafo,",
+     "Em mil oitocentos e setenta e sete, nasceu ali o fonógrafo,"
+    ],
+    "a primeira máquina que gravava e reproduzia sons,",
+    "e o nome de Edison correu o mundo."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Laboratório de Menlo Park, 1876"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1877",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "o fonógrafo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Não foi a primeira lâmpada",
+   "lines": [
+    [
+     "Já havia lâmpadas, mas queimavam rápido e eram caras;",
+     "Lâmpadas elétricas já existiam, mas queimavam rápido e custavam caro;"
+    ],
+    [
+     "na Inglaterra, Swan também fazia lâmpadas;",
+     "na Inglaterra, Joseph Swan também fazia lâmpadas de carbono;"
+    ],
+    "Edison queria uma luz barata e durável,",
+    "e um sistema inteiro para levá-la até as casas;",
+    [
+     "Testaram muitos materiais, até 22 de outubro de 1879,",
+     "A equipe testou muitos materiais, até que, em vinte e dois de outubro de mil oitocentos e setenta e nove,"
+    ],
+    [
+     "um fio de algodão carbonizado brilhou por mais de 13 horas.",
+     "um fio de algodão carbonizado brilhou por mais de treze horas."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Swan",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Inglaterra, 1879",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Barata e durável",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "e um sistema inteiro",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Um fio de algodão carbonizado"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  A luz do Ano-Novo",
+   "lines": [
+    [
+     "Na noite de 31 de dezembro de 1879, o tempo estava ruim;",
+     "Na noite de trinta e um de dezembro de mil oitocentos e setenta e nove, o tempo estava ruim;"
+    ],
+    "mesmo assim, trens extras trouxeram centenas de visitantes;",
+    [
+     "lâmpadas iluminavam o laboratório e a estrada;",
+     "dezenas de lâmpadas iluminavam o laboratório e a estrada até a estação;"
+    ],
+    [
+     "Em janeiro de 1880, Edison recebeu a patente da sua lâmpada.",
+     "Em janeiro de mil oitocentos e oitenta, Edison recebeu a patente da sua lâmpada."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Véspera de Ano-Novo, 1879"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1880",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "a patente",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Uma cidade acesa",
+   "lines": [
+    [
+     "Em 4 de setembro de 1882, abriu a usina de Pearl Street,",
+     "Em quatro de setembro de mil oitocentos e oitenta e dois, abriu em Nova York a usina de Pearl Street,"
+    ],
+    "a primeira usina elétrica comercial permanente;",
+    "dínamos e cabos subterrâneos levavam luz a dezenas de clientes;",
+    [
+     "Em 1883, as empresas de Edison e de Swan se uniram.",
+     "Em mil oitocentos e oitenta e três, as empresas de Edison e de Swan se uniram na Inglaterra."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Pearl Street Station, 1882"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Edison + Swan",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "1883",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    "Edison registrou mais de mil patentes nos Estados Unidos,",
+    [
+     "e morreu em 1931, aos 84 anos;",
+     "e morreu em mil novecentos e trinta e um, aos oitenta e quatro anos;"
+    ],
+    "hoje, basta apertar um interruptor, e a noite se acende;",
+    "Se alguém já fez antes, você tentaria fazer melhor?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "+1.000",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "patentes",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Um interruptor",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "e a noite se acende",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se alguém já fez antes,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "você tentaria fazer melhor?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 31 de dezembro, lembramos de Thomas Edison.",
+     "e neste trinta e um de dezembro, lembramos de Thomas Edison."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Thomas Edison",
+    "years": "1847 – 1931"
+   }
+  }
+ ]
+}

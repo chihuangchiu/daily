@@ -72,3 +72,4 @@
 | 2026-12-28 | Auguste e Louis Lumière | primeira sessão pública e paga de cinema (1895, Grand Café, Paris) |
 | 2026-12-29 | Pablo Casals | nascimento (1876, El Vendrell, Catalunha) |
 | 2026-12-30 | Rita Levi-Montalcini | morte (2012, Roma, aos 103 anos) |
+| 2026-12-31 | Thomas Edison | primeira demonstração pública da luz elétrica (1879, Menlo Park, Nova Jersey) |

@@ -1,0 +1,434 @@
+{
+ "date": "2026-12-29",
+ "mmdd": "12.29",
+ "lang": "de",
+ "person": "Pablo Casals",
+ "event": "Geburtstag (1876, El Vendrell, Katalonien)",
+ "title": "Pablo Casals: Bachs vergessener Schatz",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Er fand Bachs vergessenen Schatz in einem staubigen Laden.",
+    [
+     "Wer hat heute die Welt verändert? Der 29. Dezember.",
+     "Wer hat heute die Welt verändert? Der neunundzwanzigste Dezember."
+    ],
+    [
+     "Vor 150 Jahren kam in El Vendrell in Katalonien ein Junge zur Welt:",
+     "Heute vor hundertfünfzig Jahren kam in El Vendrell, in Katalonien, ein Junge zur Welt:"
+    ],
+    "Pablo Casals, der Cellist, der die Welt Bach neu hören ließ."
+   ],
+   "data": {
+    "hook": "Bachs vergessener Schatz\nim staubigen Laden",
+    "sub": "1876  ──  2026",
+    "sub_at": 2,
+    "name": "Casals",
+    "name_years": "Pablo Casals · 1876 – 1973",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.32,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Der Sohn des Organisten",
+   "lines": [
+    "Sein Vater Carles war Organist und Chorleiter der Dorfkirche,",
+    [
+     "und gab ihm den ersten Musikunterricht.",
+     "und gab ihm den ersten Musikunterricht;"
+    ],
+    "Mit elf hörte er in einem Konzert zum ersten Mal ein Cello,",
+    [
+     "und von da an wollte er nichts anderes mehr spielen.",
+     "und von da an wollte er nichts anderes mehr spielen;"
+    ],
+    [
+     "1888: mit der Mutter nach Barcelona, an die Musikschule.",
+     "Achtzehnhundertachtundachtzig ging er mit seiner Mutter nach Barcelona, an die Musikschule."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Die Kirchenorgel seines Vaters"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "11",
+        "style": "huge",
+        "color": "red",
+        "size": 150
+       },
+       {
+        "text": "das erste Cello",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1888",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Barcelona",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Der Fund im Notenladen",
+   "lines": [
+    [
+     "1890 stöberte er mit dem Vater in einem Notenladen am Hafen.",
+     "Achtzehnhundertneunzig stöberte er mit seinem Vater in einem alten Notenladen am Hafen;"
+    ],
+    [
+     "Dort fand der Dreizehnjährige Bachs sechs Suiten für Cello allein.",
+     "Dort fand der Dreizehnjährige Bachs sechs Suiten für Cello allein;"
+    ],
+    [
+     "Damals hielt man sie für bloße Übungsstücke.",
+     "Damals hielt man sie für bloße Übungsstücke;"
+    ],
+    "Pablo aber übte sie jeden Tag, zwölf Jahre lang,",
+    "bevor er sie zum ersten Mal öffentlich spielte."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Ein Notenladen in Barcelona, 1890"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Übungen?",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "so dachte man damals",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "12 Jahre",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "jeden Tag geübt",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Konzerte für Arbeiter",
+   "lines": [
+    [
+     "1920 gab sein eigenes Orchester in Barcelona das erste Konzert.",
+     "Neunzehnhundertzwanzig gab sein eigenes Orchester in Barcelona das erste Konzert;"
+    ],
+    "Dazu gründete er einen Konzertverein für Arbeiter:",
+    "Für einen winzigen Beitrag hörten sie die große Musik."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1920",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "sein eigenes Orchester",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Konzerte für Arbeiter"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Das schweigende Cello",
+   "lines": [
+    [
+     "1939, nach dem Bürgerkrieg, ging er ins Exil nach Prades,",
+     "Neunzehnhundertneununddreißig, nach dem Bürgerkrieg, ging er ins Exil nach Prades,"
+    ],
+    [
+     "einem französischen Dorf am Fuß der Pyrenäen.",
+     "einem französischen Dorf am Fuß der Pyrenäen;"
+    ],
+    "Solange Franco Spanien regierte, wollte er nicht zurückkehren.",
+    "Er spielte nicht in Ländern, die Francos Regierung anerkannten,",
+    [
+     "und ab 1946 gab er keine öffentlichen Konzerte mehr.",
+     "und ab neunzehnhundertsechsundvierzig gab er keine öffentlichen Konzerte mehr;"
+    ],
+    [
+     "1950, zu Bachs 200. Todestag, kamen Musiker nach Prades.",
+     "Neunzehnhundertfünfzig, zu Bachs zweihundertstem Todestag, kamen die Musiker zu ihm nach Prades."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Exil in Prades"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Nein",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "kein Konzert seit 1946",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1950",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Festival in Prades",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Das Lied der Vögel",
+   "lines": [
+    [
+     "Im Oktober 1971 stand er vor den Vereinten Nationen in New York.",
+     "Im Oktober neunzehnhunderteinundsiebzig stand er vor den Vereinten Nationen in New York;"
+    ],
+    "Mit vierundneunzig dirigierte er seine Hymne für die UNO",
+    [
+     "und erhielt die Friedensmedaille der Vereinten Nationen.",
+     "und erhielt die Friedensmedaille der Vereinten Nationen;"
+    ],
+    "Dann sagte er: Ich bin Katalane,",
+    [
+     "und spielte das katalanische Lied der Vögel.",
+     "und spielte auf dem Cello ein katalanisches Volkslied: das Lied der Vögel."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Die Vereinten Nationen, 1971"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Das Lied",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "der Vögel",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Sein Vermächtnis",
+   "lines": [
+    [
+     "Pablo Casals starb 1973, mit sechsundneunzig Jahren.",
+     "Pablo Casals starb neunzehnhundertdreiundsiebzig, mit sechsundneunzig Jahren;"
+    ],
+    "Heute spielt jeder Cellist Bachs Suiten,",
+    "die ein Dreizehnjähriger einst zwischen alten Noten fand.",
+    "Würdest du Nein sagen, auch wenn es dich alles kostet?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "96",
+        "style": "huge",
+        "color": "red",
+        "size": 150
+       },
+       {
+        "text": "1876 – 1973",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Bach",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "für jeden Cellisten",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Würdest du Nein sagen,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "auch wenn es dich alles kostet?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 29. Dezember erinnern wir an Pablo Casals.",
+     "und am neunundzwanzigsten Dezember erinnern wir an Pablo Casals."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Casals",
+    "years": "1876 – 1973"
+   }
+  }
+ ]
+}

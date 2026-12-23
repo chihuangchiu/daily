@@ -1,0 +1,427 @@
+{
+ "date": "2026-12-31",
+ "mmdd": "12.31",
+ "lang": "en",
+ "person": "Thomas Edison",
+ "event": "first public demonstration of his electric light (1879, Menlo Park, New Jersey)",
+ "title": "Edison: The Night People Took Trains to See a Light | 147 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "People took trains just to see a light bulb.",
+    [
+     "Who changed the world today? December 31.",
+     "Who changed the world today? December thirty-first."
+    ],
+    [
+     "147 years ago tonight, on New Year's Eve 1879,",
+     "One hundred and forty-seven years ago tonight, on New Year's Eve, eighteen seventy-nine,"
+    ],
+    "crowds poured into a New Jersey village called Menlo Park,",
+    "to see a light that burned with no flame,",
+    "made by Thomas Edison."
+   ],
+   "data": {
+    "hook": "People took trains\nto see a light bulb",
+    "sub": "1879  ──  2026",
+    "sub_at": 2,
+    "name": "Edison",
+    "name_years": "Thomas Alva Edison · 1847 – 1931",
+    "name_at": 5,
+    "image": "opening.png",
+    "image_shift": 0.25,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  The telegraph boy",
+   "lines": [
+    [
+     "Edison was born in Milan, Ohio, on February 11, 1847;",
+     "Edison was born in Milan, Ohio, on February eleventh, eighteen forty-seven;"
+    ],
+    [
+     "He had little schooling; his mother taught him at home;",
+     "He had little schooling, so his mother taught him at home;"
+    ],
+    "At twelve he worked on the railroad,",
+    "and as a teenager he became a telegraph operator;",
+    [
+     "In 1870, a better stock ticker paid for his own workshop.",
+     "In eighteen seventy, an improved stock ticker earned him enough to open his own workshop."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A teenage telegraph operator"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1870",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "The stock ticker",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  The invention factory",
+   "lines": [
+    [
+     "In 1876 he built a laboratory in quiet Menlo Park,",
+     "In eighteen seventy-six, he built a laboratory in quiet Menlo Park,"
+    ],
+    "an invention factory with workers from many countries;",
+    [
+     "In 1877, his phonograph recorded a voice and played it back,",
+     "In eighteen seventy-seven, his phonograph recorded a voice and played it back,"
+    ],
+    "and newspapers called him the Wizard of Menlo Park."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Menlo Park lab, 1876"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1877",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "The phonograph",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Wizard",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "of Menlo Park",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Not the first bulb",
+   "lines": [
+    "Edison did not invent the first electric bulb;",
+    "Others, like Joseph Swan in England, came before him;",
+    "But early lamps burned out fast;",
+    "Edison's team wanted a bulb that was cheap and lasted long,",
+    "and a whole system to power it: generators, wires and meters;",
+    [
+     "On October 22, 1879, a carbonized cotton thread",
+     "On October twenty-second, eighteen seventy-nine, a carbonized cotton thread"
+    ],
+    "glowed for more than thirteen hours."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Joseph Swan",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Lamps before Edison",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "A system",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Generators · wires · meters",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "A carbonized cotton thread"
+       },
+       {
+        "text": "13+ hours",
+        "style": "mid",
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  New Year's Eve, 1879",
+   "lines": [
+    "On New Year's Eve, Edison opened Menlo Park to the public;",
+    "Extra trains brought visitors through stormy weather;",
+    "Dozens of lamps glowed in the lab, the office,",
+    "and along the road to the station;",
+    [
+     "His patent was granted a few weeks later, in January 1880.",
+     "His patent was granted a few weeks later, in January eighteen eighty."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "New Year's Eve crowds, 1879"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Dozens",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "of electric lamps",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1880",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "The patent",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Lighting a city",
+   "lines": [
+    [
+     "On September 4, 1882, Edison switched on Pearl Street Station",
+     "On September fourth, eighteen eighty-two, Edison switched on Pearl Street Station"
+    ],
+    ["in lower Manhattan, the first permanent power plant;", "in lower Manhattan, the first permanent commercial power station;"],
+    "Cables under the streets carried power to a few dozen customers;",
+    "Within a couple of years, there were more than five hundred;"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Pearl Street Station, 1882"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "500+",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "customers",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  His legacy",
+   "lines": [
+    [
+     "Edison received 1,093 American patents in his lifetime;",
+     "Edison received one thousand and ninety-three American patents in his lifetime;"
+    ],
+    [
+     "He died in 1931, at the age of eighty-four;",
+     "He died in nineteen thirty-one, at the age of eighty-four;"
+    ],
+    "Every flip of a switch today began on that stormy New Year's Eve;",
+    "If it's been done before, would you do it better?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1,093",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "patents",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "One switch",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "147 years later",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If it's been done before,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "would you do it better?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 31, we remember Thomas Edison.",
+     "and on December thirty-first, we remember Thomas Edison."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Edison",
+    "years": "1847 – 1931"
+   }
+  }
+ ]
+}

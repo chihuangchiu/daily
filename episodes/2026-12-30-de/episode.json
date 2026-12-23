@@ -1,0 +1,481 @@
+{
+ "date": "2026-12-30",
+ "mmdd": "12.30",
+ "lang": "de",
+ "person": "Rita Levi-Montalcini",
+ "event": "Todestag (2012, Rom)",
+ "title": "Rita Levi-Montalcini: Das Nobelpreis-Labor im Schlafzimmer",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Aus der Forschung verbannt, baute sie ein Labor im Schlafzimmer.",
+    [
+     "Wer hat heute die Welt verändert? Der 30. Dezember.",
+     "Wer hat heute die Welt verändert? Der dreißigste Dezember."
+    ],
+    [
+     "Vor 14 Jahren starb in Rom, mit 103, eine große Forscherin:",
+     "Heute vor vierzehn Jahren starb in Rom, mit hundertdrei Jahren, eine große Forscherin:"
+    ],
+    "Rita Levi-Montalcini, die Frau, die entdeckte, wie Nerven wachsen."
+   ],
+   "data": {
+    "hook": "Ein Nobelpreis-Labor\nim Schlafzimmer",
+    "sub": "2012  ──  2026",
+    "sub_at": 2,
+    "name": "Levi-Montalcini",
+    "name_years": "Rita Levi-Montalcini · 1909 – 2012",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.38,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Das Nein des Vaters",
+   "lines": [
+    [
+     "1909 kam sie in Turin zur Welt.",
+     "Neunzehnhundertneun kam sie in Turin zur Welt;"
+    ],
+    [
+     "Ihr Vater fand, ein Beruf passe nicht zu einer Frau,",
+     "Ihr Vater fand, ein Beruf passe nicht zu einer Frau,"
+    ],
+    [
+     "und seine Töchter sollten nicht studieren.",
+     "und seine Töchter sollten nicht studieren;"
+    ],
+    "Mit zwanzig bat Rita ihn trotzdem um Erlaubnis,",
+    "holte in acht Monaten Latein, Griechisch und Mathematik nach",
+    [
+     "und studierte in Turin Medizin, bei Giuseppe Levi.",
+     "und studierte in Turin Medizin, bei Giuseppe Levi;"
+    ],
+    [
+     "1936 schloss sie mit Auszeichnung ab.",
+     "Neunzehnhundertsechsunddreißig schloss sie mit Auszeichnung ab."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Die Bitte an den Vater, Turin"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "8 Monate",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "Latein, Griechisch, Mathe",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1936",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Ärztin, mit Auszeichnung",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Das Labor im Schlafzimmer",
+   "lines": [
+    [
+     "Doch 1938 kamen Mussolinis Rassengesetze:",
+     "Doch neunzehnhundertachtunddreißig kamen Mussolinis Rassengesetze:"
+    ],
+    [
+     "Als Jüdin durfte sie nicht mehr an der Universität arbeiten.",
+     "Als Jüdin durfte sie nicht mehr an der Universität arbeiten;"
+    ],
+    [
+     "1940 baute sie in ihrem Schlafzimmer ein kleines Labor.",
+     "Also baute sie neunzehnhundertvierzig in ihrem Schlafzimmer in Turin ein kleines Labor;"
+    ],
+    [
+     "Ihr Bruder Gino baute einen Brutkasten,",
+     "Ihr Bruder Gino baute einen Brutkasten,"
+    ],
+    [
+     "eine Nähnadel wurde ihr Skalpell,",
+     "eine Nähnadel wurde ihr Skalpell,"
+    ],
+    [
+     "und bei Bauern kaufte sie Eier, angeblich für ihre Babys.",
+     "und bei den Bauern kaufte sie Hühnereier, angeblich für ihre Babys;"
+    ],
+    [
+     "In Küken-Embryonen verfolgte sie, wie Nervenfasern wachsen.",
+     "In den Embryonen der Küken verfolgte sie, wie Nervenfasern wachsen."
+    ],
+    [
+     "1943 musste sich die Familie in Florenz verstecken.",
+     "Neunzehnhundertdreiundvierzig musste sich die Familie in Florenz verstecken."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1938",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "die Rassengesetze",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 7,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Ihr geheimes Labor, 1940er"
+       }
+      ]
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "Florenz",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "im Versteck, 1943",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Ein Jahr, das dreißig wurde",
+   "lines": [
+    [
+     "1947 lud Viktor Hamburger sie nach St. Louis ein,",
+     "Neunzehnhundertsiebenundvierzig lud Viktor Hamburger sie nach Saint Louis ein,"
+    ],
+    [
+     "an die Washington University, für etwa ein Jahr.",
+     "an die Washington University, für etwa ein Jahr;"
+    ],
+    "Sie blieb dreißig Jahre."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1 Jahr?",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "so war es geplant",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "30 Jahre",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "in St. Louis",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Der Strahlenkranz",
+   "lines": [
+    [
+     "Anfang der 1950er: Ein Mäusetumor ließ Nerven wuchern.",
+     "Anfang der Fünfzigerjahre ließ ein Tumor aus einer Maus die Nervenfasern wild wachsen;"
+    ],
+    [
+     "In Brasilien legte sie ein Stück davon neben Nervengewebe,",
+     "In Brasilien legte sie ein Stück davon neben Nervengewebe,"
+    ],
+    [
+     "und die Fasern wuchsen ringsum wie ein Strahlenkranz.",
+     "und die Fasern wuchsen ringsum wie ein Strahlenkranz;"
+    ],
+    ["Ein unbekannter Stoff: der Nervenwachstumsfaktor.", "Der Tumor gab einen unbekannten Stoff ab: den Nervenwachstumsfaktor."],
+    [
+     "1953 kam der Biochemiker Stanley Cohen dazu",
+     "Neunzehnhundertdreiundfünfzig kam der Biochemiker Stanley Cohen dazu"
+    ],
+    "und half, den Stoff zu isolieren."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1950er",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "ein Mäusetumor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Ein Strahlenkranz aus Nerven"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "NGF",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Nervenwachstumsfaktor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "St. Louis, mit Stanley Cohen"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Stockholm",
+   "lines": [
+    [
+     "1986 erhielten sie und Cohen gemeinsam den Nobelpreis",
+     "Neunzehnhundertsechsundachtzig erhielten sie und Cohen gemeinsam den Nobelpreis"
+    ],
+    [
+     "für Physiologie oder Medizin,",
+     "für Physiologie oder Medizin,"
+    ],
+    [
+     "für die Entdeckung der Wachstumsfaktoren.",
+     "für die Entdeckung der Wachstumsfaktoren;"
+    ],
+    "Sie war siebenundsiebzig Jahre alt."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Nobelpreis, Stockholm 1986"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "77",
+        "style": "huge",
+        "color": "red",
+        "size": 150
+       },
+       {
+        "text": "Jahre alt",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Ihr Vermächtnis",
+   "lines": [
+    [
+     "2001 wurde sie in Italien Senatorin auf Lebenszeit,",
+     "Zweitausendeins wurde sie in Italien Senatorin auf Lebenszeit,"
+    ],
+    [
+     "und ihre Stiftung half Frauen in Afrika beim Studium.",
+     "und mit einer Stiftung half sie Frauen in Afrika, zu studieren."
+    ],
+    "Wenn man dir die Tür verschließt, was würdest du zu Hause bauen?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "2001",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Senatorin auf Lebenszeit",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "Afrika",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "Bildung für Frauen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Wenn man dir die Tür verschließt,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "was würdest du zu Hause bauen?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 30. Dezember erinnern wir an Rita Levi-Montalcini.",
+     "und am dreißigsten Dezember erinnern wir an Rita Levi-Montalcini."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Levi-Montalcini",
+    "years": "1909 – 2012"
+   }
+  }
+ ]
+}

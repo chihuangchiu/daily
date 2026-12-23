@@ -71,3 +71,4 @@
 | 2026-12-27 | Johannes Kepler | Geburtstag (1571, Weil der Stadt) |
 | 2026-12-28 | Auguste und Louis Lumière | erste öffentliche Filmvorführung (1895, Grand Café, Paris) |
 | 2026-12-29 | Pablo Casals | Geburtstag (1876, El Vendrell, Katalonien) |
+| 2026-12-30 | Rita Levi-Montalcini | Todestag (2012, Rom) |

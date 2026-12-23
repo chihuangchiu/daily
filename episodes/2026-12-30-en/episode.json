@@ -1,0 +1,409 @@
+{
+ "date": "2026-12-30",
+ "mmdd": "12.30",
+ "lang": "en",
+ "person": "Rita Levi-Montalcini",
+ "event": "died (2012, Rome, Italy)",
+ "title": "Rita Levi-Montalcini: A Nobel Prize Born in a Bedroom | 14 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Banned from science, she built a lab in her bedroom.",
+    [
+     "Who changed the world today? December 30.",
+     "Who changed the world today? December thirtieth."
+    ],
+    [
+     "14 years ago today, on December 30, 2012,",
+     "Fourteen years ago today, on December thirtieth, twenty twelve,"
+    ],
+    [
+     "a scientist died at her home in Rome, at 103;",
+     "a scientist died at her home in Rome, at one hundred and three;"
+    ],
+    "She had found the secret of how our nerves grow:",
+    "Rita Levi-Montalcini."
+   ],
+   "data": {
+    "hook": "A Nobel lab\nin her bedroom",
+    "sub": "1909  ──  2012",
+    "sub_at": 2,
+    "name": "Levi-Montalcini",
+    "name_years": "Rita Levi-Montalcini · 1909 – 2012",
+    "name_at": 5,
+    "image": "opening.png",
+    "image_shift": 0.38,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A father's no",
+   "lines": [
+    [
+     "She was born in Turin in 1909, with a twin sister;",
+     "She was born in Turin in nineteen oh nine, with a twin sister;"
+    ],
+    "Her father believed a career did not suit a wife and mother,",
+    "so his daughters were not meant to go to university;",
+    "At twenty, Rita asked him for permission anyway;",
+    "In just eight months she caught up on Latin, Greek and maths,",
+    [
+     "and entered medical school; top honours in 1936.",
+     "and entered medical school in Turin, graduating with top honours in nineteen thirty-six."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Asking her father, Turin"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "8 months",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "Latin, Greek and maths",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1936",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Doctor of medicine",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  The bedroom lab",
+   "lines": [
+    [
+     "In 1938, Mussolini's racial laws barred Jews from universities,",
+     "In nineteen thirty-eight, Mussolini's racial laws barred Jews from universities,"
+    ],
+    "and Rita, who was Jewish, lost her job;",
+    [
+     "So in 1940, she turned her bedroom into a laboratory;",
+     "So in nineteen forty, she turned her bedroom into a laboratory;"
+    ],
+    "She bought eggs from farmers, saying they were for her babies,",
+    [
+     "her brother built an incubator; a sewing needle was her scalpel;",
+     "her brother built an incubator, and a sewing needle became her scalpel;"
+    ],
+    "Inside chick embryos, she watched how nerves grow,",
+    "even as bombs drove her to the countryside, and then into hiding."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1938",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Banned for being Jewish",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Her secret bedroom lab, 1940s"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "A sewing needle",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "and a basket of eggs",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  One year became thirty",
+   "lines": [
+    [
+     "After the war, in 1947, an American scientist, Viktor Hamburger,",
+     "After the war, in nineteen forty-seven, an American scientist, Viktor Hamburger,"
+    ],
+    "invited her to Washington University in St. Louis;",
+    "She planned to stay for about a year;",
+    "She stayed for thirty."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "St. Louis",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "1947",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1 year → 30 years",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  The halo",
+   "lines": [
+    [
+     "In the early 1950s, a mouse tumour made nerves grow wildly;",
+     "In the early nineteen fifties, a mouse tumour made nerves grow wildly;"
+    ],
+    [
+     "In a glass dish, nerve fibres grew around the tumour like a halo;",
+     "In a glass dish, nerve fibres grew around a piece of tumour like a halo;"
+    ],
+    "Something invisible was telling nerves to grow;",
+    "She called it Nerve Growth Factor;",
+    [
+     "In 1953, Stanley Cohen joined her; together they isolated it.",
+     "In nineteen fifty-three, the biochemist Stanley Cohen joined her, and together they isolated it."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "A halo of growing nerves"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "NGF",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Nerve Growth Factor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "St. Louis, with Stanley Cohen"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Stockholm",
+   "lines": [
+    [
+     "Then, in 1986, at the age of seventy-seven,",
+     "Then, in nineteen eighty-six, at the age of seventy-seven,"
+    ],
+    [
+     "she shared the Nobel Prize in Medicine with Cohen,",
+     "she shared the Nobel Prize in Physiology or Medicine with Cohen,"
+    ],
+    "for discovering growth factors."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Nobel Prize, Stockholm 1986"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  Her legacy",
+   "lines": [
+    [
+     "Back in Italy, she led research; in 2001, a senator for life;",
+     "Back in Italy, she led research in Rome, and in two thousand one she became a senator for life;"
+    ],
+    "She set up a foundation to help girls and women in Africa study,",
+    "and kept working past her hundredth birthday;",
+    "If they shut you out, what would you build at home?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Senator for life",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "2001",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "100+",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Still working",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If they shut you out,",
+        "style": "head",
+        "size": 30,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "what would you build at home?",
+        "style": "head",
+        "size": 30,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on December 30, we remember Rita Levi-Montalcini.",
+     "and on December thirtieth, we remember Rita Levi-Montalcini."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Levi-Montalcini",
+    "years": "1909 – 2012"
+   }
+  }
+ ]
+}

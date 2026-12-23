@@ -71,3 +71,4 @@
 | 2026-12-27 | Johannes Kepler | born (1571, Weil der Stadt, Germany) | yes |
 | 2026-12-28 | Auguste and Louis Lumière | first public paid film screening (1895, Grand Café, Paris) | yes |
 | 2026-12-29 | Pablo Casals | born (1876, El Vendrell, Catalonia, Spain) | yes |
+| 2026-12-30 | Rita Levi-Montalcini | died (2012, Rome, Italy) | no (zh: 濱野彌四郎) |

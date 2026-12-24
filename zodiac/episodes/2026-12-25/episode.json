@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-25",
+ "weather": {
+  "city": "台北",
+  "summary": "陰短暫雨，13至19度，降雨機率百分之八十，寒流南下氣溫下降"
+ },
+ "sky": "月亮在巨蟹座與天蠍座金星三分相，水星和獅子座木星三分相",
+ "opening": "大家週五早安，我是卡卡夫人！聖誕節快樂！今天寒流報到，又濕又冷，出門記得穿暖帶傘。今年收到什麼聖誕禮物？留言告訴我！今天月亮在巨蟹座，十二星座運勢，從第十二名倒數！",
+ "open_scene": "雙手輕輕交疊放在桌上，說到聖誕節時開心地微笑點頭",
+ "outfit": "正紅色圓領針織毛衣，戴珍珠項鍊，不戴帽子",
+ "signs": [
+  {"rank": 12, "key": "libra", "love": 2, "work": 1, "money": 2, "color": "玫瑰粉", "hex": "#e8a0b4", "num": "7",
+   "tip": "心情容易搖擺，先做最重要的事。", "say": "抓重點，一件一件來。"},
+  {"rank": 11, "key": "aries", "love": 1, "work": 2, "money": 2, "color": "珊瑚紅", "hex": "#ff6f61", "num": "1",
+   "tip": "天冷別硬撐，慢下來反而更順。", "say": "慢下來，反而更順。"},
+  {"rank": 10, "key": "sagittarius", "love": 2, "work": 2, "money": 3, "color": "天空藍", "hex": "#6ec6f0", "num": "33",
+   "tip": "想說的話很多，先聽完再開口。", "say": "先聽完，再開口。"},
+  {"rank": 9, "key": "aquarius", "love": 2, "work": 3, "money": 2, "color": "湖水綠", "hex": "#3fbfb0", "num": "11",
+   "tip": "計畫可能有變，多留一點彈性。", "say": "多留彈性，不慌張。"},
+  {"rank": 8, "key": "gemini", "love": 2, "work": 3, "money": 3, "color": "檸檬黃", "hex": "#f7e15a", "num": "5",
+   "tip": "聚會邀約多，量力而為就好。", "say": "量力而為，就很好。"},
+  {"rank": 7, "key": "leo", "love": 3, "work": 3, "money": 4, "color": "亮橘色", "hex": "#ff8c1a", "num": "8",
+   "tip": "人緣不錯，主動送上祝福吧！", "say": "送上祝福，好運來！"},
+  {"rank": 6, "key": "capricorn", "love": 3, "work": 4, "money": 3, "color": "可可色", "hex": "#6b4423", "num": "28",
+   "tip": "工作穩穩前進，下班記得放鬆。", "say": "下班後，好好放鬆。"},
+  {"rank": 5, "key": "taurus", "love": 3, "work": 5, "money": 3, "color": "森林綠", "hex": "#2e6b3a", "num": "6",
+   "tip": "做事效率高，難題一下就解開！", "say": "效率高，難題解開！"},
+  {"rank": 4, "key": "cancer", "love": 5, "work": 4, "money": 4, "color": "珍珠白", "hex": "#f2efe6", "num": "16",
+   "tip": "月亮在本座，家人相聚最溫暖。", "say": "陪陪家人，最溫暖。"},
+  {"rank": 3, "key": "virgo", "love": 4, "work": 5, "money": 5, "color": "淺灰色", "hex": "#c8ccd0", "num": "14",
+   "tip": "思路很清楚，安排行程特別順！", "say": "思路清楚，好安排！"},
+  {"rank": 2, "key": "scorpio", "love": 5, "work": 4, "money": 5, "color": "酒紅色", "hex": "#8b1e3f", "num": "13",
+   "tip": "金星在本座，魅力自然散發！", "say": "魅力滿分，人氣旺！"},
+  {"rank": 1, "key": "pisces", "love": 5, "work": 5, "money": 5, "color": "薰衣草紫", "hex": "#b497d6", "num": "25",
+   "tip": "好運滿滿，聖誕快樂加倍！", "say": "聖誕快樂，好運滿滿！"}
+ ],
+ "bonus": [
+  {
+   "chip": "今日開運美食",
+   "title": "暖呼呼火鍋",
+   "lines": ["月亮在巨蟹，圍爐最溫暖", "寒流來襲，吃點熱的暖身"],
+   "say": "最後是卡卡夫人的開運推薦！寒流來了，月亮在巨蟹，和家人圍著火鍋，暖身又暖心！",
+   "img_prompt": "a bubbling hot pot in a round clay pot on a small portable stove, filled with napa cabbage, tofu, mushrooms, fish balls, corn and thin sliced meat, gentle steam rising, small bowls and chopsticks around it on a cozy wooden table, a small decorated Christmas tree with warm fairy lights beside the table and raindrops on the window behind. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  },
+  {
+   "chip": "週末開運去處",
+   "title": "美術館看展",
+   "lines": ["水星拱木星，靈感滿滿", "下雨天，室內看展最舒服"],
+   "say": "週末開運去處，是美術館！下雨天到室內看展，靈感滿滿，心情也放鬆！",
+   "img_prompt": "a bright, calm modern art museum gallery interior with large framed abstract paintings of stars, moons and swirling galaxies on the walls, a soft padded bench in the middle, warm gallery spotlights, polished wooden floor, and a tall window showing a gentle rainy evening with raindrops. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  }
+ ]
+}

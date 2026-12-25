@@ -72,7 +72,7 @@ Nathan 2026-11-19 設定。排程任務每天台北時間 04:49 開始，做好�
 
 ## 4. 開場對嘴影片（Calywood）
 open 那段一好就先送出（要 5–10 分鐘），等待時去做其他旁白和圖片：
-- generate_video_multimodal：model `seedance`，portrait_asset_ids `["asset-20261119101855-dz79b"]`（真人素材庫「卡卡夫人」），audio_urls `[open 的 url]`，duration = open.wav 秒數無條件進位（最多 30），aspect_ratio `9:16`，resolution `720p`，prompt 用這個範本，把 {outfit}、{open_scene} 換成 episode.json 的 `outfit`、`open_scene`，其餘一字不改：
+- generate_video_multimodal：model `seedance-flash`，portrait_asset_ids `["asset-20261119101855-dz79b"]`（真人素材庫「卡卡夫人」），audio_urls `[open 的 url]`，duration = open.wav 秒數無條件進位（最多 30），aspect_ratio `9:16`，resolution `720p`，prompt 用這個範本，把 {outfit}、{open_scene} 換成 episode.json 的 `outfit`、`open_scene`，其餘一字不改：
   「[Asset 1] 穿著{outfit}，坐在溫馨的占星工作室裡，正面對著鏡頭，{open_scene}，像親切的主持人一樣笑著跟觀眾聊天說早安。她說話的嘴型與 [Audio 1] 的語音完全同步，表情自然生動，有自然的眨眼、微笑和輕微點頭，偶爾頭稍微側一下。雙手放鬆、手指形狀自然，手的動作少而輕柔緩慢，不遮住臉和嘴。鏡頭固定不動，中景構圖，人物保持在畫面中央，背景的燭光和小燈泡微微閃爍。寫實影像風格，柔和光線。」
 - 約每 60 秒 get_task 一次；完成後 `curl -sSf -o EP/open.mp4 "<影片連結>"`。失敗就同樣參數重送一次。到台北 05:40 仍沒有可用的影片，就不等了：不放 open.mp4，build 會自動改用卡卡夫人照片的備案開場（字幕一樣），照常發布，並在通知裡註明。
 - 費用約 NT$3.3/秒（20 秒約 NT$65）。不要用 minimax（音訊上限 15 秒，也不支援真人素材庫）。

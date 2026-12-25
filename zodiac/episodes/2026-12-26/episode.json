@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-26",
+ "weather": {
+  "city": "台北",
+  "summary": "陰短暫雨，10至12度，降雨機率百分之八十，寒流影響最冷的一天"
+ },
+ "sky": "月亮在獅子座與牡羊座土星三分相，太陽和水星在摩羯座合相",
+ "opening": "大家週六早安，我是卡卡夫人！寒流今天最冷，台北只有十到十二度，還會下雨，圍巾手套帶起來。這個週末你想怎麼過？留言告訴我！今天月亮在獅子座，十二星座運勢，從第十二名倒數！",
+ "open_scene": "雙手放鬆擺在桌上，說到天冷時微微縮一下肩膀，親切地笑",
+ "outfit": "寶藍色圓領毛衣，圍著米白色柔軟圍巾，不戴帽子",
+ "signs": [
+  {"rank": 12, "key": "aquarius", "love": 1, "work": 2, "money": 2, "color": "銀灰色", "hex": "#a8b0b8", "num": "3",
+   "tip": "想法容易卡住，換個角度就通了。", "say": "換個角度，就想通了。"},
+  {"rank": 11, "key": "taurus", "love": 2, "work": 3, "money": 1, "color": "奶茶色", "hex": "#c8a27c", "num": "15",
+   "tip": "天冷想賴床，給自己多一點時間。", "say": "慢慢來，不用急。"},
+  {"rank": 10, "key": "scorpio", "love": 3, "work": 2, "money": 2, "color": "深紫色", "hex": "#5b2a86", "num": "27",
+   "tip": "情緒容易起伏，溫柔說話最加分。", "say": "溫柔說話，最加分。"},
+  {"rank": 9, "key": "pisces", "love": 4, "work": 3, "money": 2, "color": "海水藍", "hex": "#2f8fd8", "num": "19",
+   "tip": "感情有甜蜜感，主動傳個訊息吧！", "say": "傳個訊息，暖暖的。"},
+  {"rank": 8, "key": "cancer", "love": 4, "work": 2, "money": 4, "color": "淡金色", "hex": "#e6c97a", "num": "2",
+   "tip": "宅在家最舒服，泡杯熱茶暖暖身。", "say": "在家窩著，最舒服。"},
+  {"rank": 7, "key": "libra", "love": 4, "work": 3, "money": 3, "color": "蜜桃粉", "hex": "#ffb38a", "num": "12",
+   "tip": "週末邀約多，選最喜歡的就好。", "say": "選最喜歡的，就好。"},
+  {"rank": 6, "key": "capricorn", "love": 3, "work": 4, "money": 4, "color": "墨綠色", "hex": "#2f4f3a", "num": "10",
+   "tip": "太陽在本座，做事有條理又踏實。", "say": "腳踏實地，很穩！"},
+  {"rank": 5, "key": "gemini", "love": 4, "work": 4, "money": 3, "color": "薄荷綠", "hex": "#98e0c0", "num": "23",
+   "tip": "聊天特別投緣，好消息會傳來！", "say": "多聊聊，好消息來！"},
+  {"rank": 4, "key": "virgo", "love": 4, "work": 4, "money": 4, "color": "卡其色", "hex": "#c3b091", "num": "18",
+   "tip": "火星在本座，計畫推進特別快！", "say": "行動力強，進度快！"},
+  {"rank": 3, "key": "aries", "love": 4, "work": 5, "money": 4, "color": "朱紅色", "hex": "#e34234", "num": "21",
+   "tip": "月亮來幫忙，想做的事放手做！", "say": "放手去做，會順利！"},
+  {"rank": 2, "key": "sagittarius", "love": 5, "work": 4, "money": 5, "color": "靛藍色", "hex": "#3f51b5", "num": "9",
+   "tip": "心情很開朗，笑容帶來好運氣！", "say": "笑一笑，運氣更旺！"},
+  {"rank": 1, "key": "leo", "love": 5, "work": 5, "money": 5, "color": "金黃色", "hex": "#f5b700", "num": "88",
+   "tip": "月亮在本座，自信滿滿最耀眼！", "say": "自信滿滿，最耀眼！"}
+ ],
+ "bonus": [
+  {
+   "chip": "今日開運美食",
+   "title": "暖暖燒仙草",
+   "lines": ["月亮在獅子，暖心又熱情", "寒流最冷天，來碗熱甜湯"],
+   "say": "最後是卡卡夫人的開運推薦！月亮在獅子，來碗熱呼呼的燒仙草，從手暖到心！",
+   "img_prompt": "a steaming bowl of hot grass jelly dessert with glossy dark jelly, chewy taro balls, red beans and peanuts on top, in a round ceramic bowl with a spoon, gentle steam rising, on a cozy wooden table beside a window with raindrops, a soft warm lamp glowing nearby. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  },
+  {
+   "chip": "今日開運活動",
+   "title": "看一場電影",
+   "lines": ["月亮在獅子，盡情享受娛樂", "寒冷週末，暖暖窩著看"],
+   "say": "今日開運活動，看一場電影！月亮在獅子，好好享受娛樂，週末超放鬆！",
+   "img_prompt": "a cozy movie theater interior with rows of plush red velvet seats, a large glowing screen showing a dreamy starry night sky with a crescent moon, a striped bucket of popcorn and a warm drink resting on an armrest in the foreground, soft golden aisle lights. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  }
+ ]
+}

@@ -74,8 +74,9 @@ Nathan 2026-11-19 設定。排程任務每天台北時間 04:49 開始，做好�
 open 那段一好就先送出（要 5–10 分鐘），等待時去做其他旁白和圖片：
 - generate_video_multimodal：model `seedance-flash`，portrait_asset_ids `["asset-20261119101855-dz79b"]`（真人素材庫「卡卡夫人」），audio_urls `[open 的 url]`，duration = open.wav 秒數無條件進位（最多 30），aspect_ratio `9:16`，resolution `720p`，prompt 用這個範本，把 {outfit}、{open_scene} 換成 episode.json 的 `outfit`、`open_scene`，其餘一字不改：
   「[Asset 1] 穿著{outfit}，坐在溫馨的占星工作室裡，正面對著鏡頭，{open_scene}，像親切的主持人一樣笑著跟觀眾聊天說早安。她說話的嘴型與 [Audio 1] 的語音完全同步，表情自然生動，有自然的眨眼、微笑和輕微點頭，偶爾頭稍微側一下。雙手放鬆、手指形狀自然，手的動作少而輕柔緩慢，不遮住臉和嘴。鏡頭固定不動，中景構圖，人物保持在畫面中央，背景的燭光和小燈泡微微閃爍。寫實影像風格，柔和光線。」
-- 約每 60 秒 get_task 一次；完成後 `curl -sSf -o EP/open.mp4 "<影片連結>"`。失敗就同樣參數重送一次。到台北 05:40 仍沒有可用的影片，就不等了：不放 open.mp4，build 會自動改用卡卡夫人照片的備案開場（字幕一樣），照常發布，並在通知裡註明。
-- 費用約 NT$3.5/秒（Seedance 2.6 Flash 720p，20 秒約 NT$70，依實際用量計費，約 ±15%）。不要用 minimax（音訊上限 15 秒，也不支援真人素材庫）。
+- 約每 60 秒 get_task 一次；完成後 `curl -sSf -o EP/open.mp4 "<影片連結>"`。
+- seedance-flash 不行就改用 HappyWan（Nathan 2026-12-26 指示）：送出時就報錯（例如 2026-12-26 的 `ModelNotOpen`，帳號沒開通 Flash 模型）或任務失敗，都不再重送 flash，直接用同樣的參數和 prompt 再送一次，只把 model 改成 `happywan`。HappyWan 失敗就同樣參數重送一次。到台北 05:40 仍沒有可用的影片，就不等了：不放 open.mp4，build 會自動改用卡卡夫人照片的備案開場（字幕一樣），照常發布，並在通知裡註明。
+- 費用：seedance-flash 約 NT$3.5/秒（Seedance 2.6 Flash 720p，20 秒約 NT$70，依實際用量計費，約 ±15%）；happywan 720p 約 NT$4/秒（21 秒 NT$83.2，送出時鎖定，失敗不收費）。`seedance`（Seedance 2.6 一般版）21 秒約 NT$214，太貴，不在備案順序裡。不要用 minimax（音訊上限 15 秒，也不支援真人素材庫）。
 
 ## 5. 開運推薦圖片（Image MCP）
 create-image 兩張：prompt 用 img_prompt，size 1024x1024，quality high，background opaque，下載成 EP/bonus1.png、EP/bonus2.png。用 Read 看過：主題對、沒有文字或人物。不合格重做一次。
@@ -121,6 +122,6 @@ M/D（週X）卡卡夫人今日星座運勢 🔮
 
 ## 9. 記錄與回報
 1. 把 EP/episode.json、EP/post.txt、EP/sky.json commit 到 main（先 git pull --rebase；其他產物都被 .gitignore 排除），訊息「Zodiac D」，push。
-2. 一切順利（發布成功、開場是 Calywood 對嘴影片）：不發任何通知，直接結束。
+2. 一切順利（發布成功、開場是 Calywood 對嘴影片，seedance-flash 或 HappyWan 做的都算）：不發任何通知，直接結束。
 3. 用了備案開場、重發過，或任何一步失敗：用 PushNotification 通知 Nathan，內容用 <routine_summary> 包起來，第一句寫明今天影片發了沒、幾點、哪裡出問題與確切錯誤。影片做好但沒能發布時，用 SendUserFile（status proactive）傳 EP/video.mp4，並用 SendUserMessage 附上 post.txt 全文，讓他手動發。需要他處理的（例如到 Customize → Connectors 對 Calywood、Gemini TTS 或 My Postiz 按 Reconnect、Calywood 儲值）要寫清楚。
 4. 絕不發布沒檢查過或不完整的影片。

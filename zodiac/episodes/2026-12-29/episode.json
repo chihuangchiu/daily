@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-29",
+ "weather": {
+  "city": "台北",
+  "summary": "陰時多雲短暫雨，17至21度，降雨機率百分之八十，水氣增多早晚偏涼"
+ },
+ "sky": "月亮在處女座與火星同行，摩羯座的太陽和火星三分相",
+ "opening": "大家週二早安，我是卡卡夫人！台北今天有雨，十七到二十一度，記得帶傘。快跨年了，今年最開心的事是什麼？留言跟我分享！今天月亮在處女座，十二星座運勢，從第十二名倒數！",
+ "open_scene": "雙手輕輕交疊放在桌上，微笑著身體稍微前傾，說到下雨時輕輕點頭",
+ "outfit": "墨綠色絲絨上衣，戴珍珠項鍊，不戴帽子",
+ "signs": [
+  {"rank": 12, "key": "sagittarius", "love": 1, "work": 2, "money": 2, "color": "葡萄紫", "hex": "#6f2da8", "num": "33",
+   "tip": "心情容易急，雨天放慢腳步。", "say": "放慢腳步，不著急。"},
+  {"rank": 11, "key": "gemini", "love": 2, "work": 2, "money": 2, "color": "檸檬黃", "hex": "#fff44f", "num": "5",
+   "tip": "事情一多就亂，先列好清單。", "say": "先列清單，不慌亂。"},
+  {"rank": 10, "key": "aries", "love": 2, "work": 2, "money": 3, "color": "珊瑚紅", "hex": "#ff6f61", "num": "21",
+   "tip": "小錢有進帳，別衝動花掉。", "say": "有小進帳，別亂花。"},
+  {"rank": 9, "key": "aquarius", "love": 2, "work": 3, "money": 2, "color": "天空藍", "hex": "#87ceeb", "num": "11",
+   "tip": "步調平平穩穩，按計畫走就好。", "say": "照計畫走，最安心。"},
+  {"rank": 8, "key": "libra", "love": 3, "work": 3, "money": 3, "color": "玫瑰粉", "hex": "#f4a6b8", "num": "24",
+   "tip": "年底聚會多，記得留時間休息。", "say": "聚會多，記得休息。"},
+  {"rank": 7, "key": "pisces", "love": 4, "work": 3, "money": 3, "color": "湖水綠", "hex": "#4fc3b0", "num": "7",
+   "tip": "感情有暖意，貼心話多說幾句。", "say": "貼心話，多說幾句。"},
+  {"rank": 6, "key": "leo", "love": 3, "work": 3, "money": 4, "color": "橘黃色", "hex": "#ffa62b", "num": "1",
+   "tip": "財運穩穩來，適合整理帳目。", "say": "整理帳目，心踏實。"},
+  {"rank": 5, "key": "cancer", "love": 5, "work": 3, "money": 4, "color": "銀白色", "hex": "#e6e8ec", "num": "16",
+   "tip": "人緣很不錯，約朋友聊聊天。", "say": "約朋友，聊聊天！"},
+  {"rank": 4, "key": "taurus", "love": 4, "work": 4, "money": 4, "color": "蘋果綠", "hex": "#8bc34a", "num": "6",
+   "tip": "做事有效率，年底待辦一次清。", "say": "待辦事項，一次清！"},
+  {"rank": 3, "key": "scorpio", "love": 5, "work": 4, "money": 4, "color": "酒紅色", "hex": "#8b1e3f", "num": "13",
+   "tip": "直覺很準確，跟著感覺做決定！", "say": "相信直覺，做決定！"},
+  {"rank": 2, "key": "virgo", "love": 5, "work": 5, "money": 4, "color": "卡其色", "hex": "#c3b091", "num": "25",
+   "tip": "月亮在本座，想做的事放手做！", "say": "放手去做，會順利！"},
+  {"rank": 1, "key": "capricorn", "love": 5, "work": 5, "money": 5, "color": "咖啡色", "hex": "#6f4e37", "num": "4",
+   "tip": "太陽月亮都挺你，努力被看見！", "say": "努力付出，被看見！"}
+ ],
+ "bonus": [
+  {
+   "chip": "今日開運美食",
+   "title": "暖暖南瓜濃湯",
+   "lines": ["月亮在處女，土象食物加分", "下雨天喝一碗，暖胃又暖心"],
+   "say": "最後是卡卡夫人的開運推薦！月亮在處女座，下雨天來碗南瓜濃湯，暖胃又暖心！",
+   "img_prompt": "a bowl of creamy golden pumpkin soup with a swirl of cream and a few toasted pumpkin seeds on top, gentle steam rising, a small whole orange pumpkin and a wooden spoon beside the bowl, on a cozy wooden table by a rain-streaked window with soft warm lamp light. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  },
+  {
+   "chip": "今日開運小習慣",
+   "title": "整理一個抽屜",
+   "lines": ["月亮在處女，整理運最旺", "年底清一清，新年好運來"],
+   "say": "今日開運小習慣，整理一個抽屜！月亮在處女座，清掉舊東西，迎接新年好運！",
+   "img_prompt": "a neatly organized open wooden desk drawer with tidy small boxes, rolled ribbons and plain blank notebooks, a little potted succulent and a small glass jar of tiny star-shaped charms on the desk beside it, a cozy room on a rainy day with a window showing gentle rain and soft warm lamp light. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  }
+ ]
+}

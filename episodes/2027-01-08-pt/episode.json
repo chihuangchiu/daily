@@ -1,0 +1,481 @@
+{
+ "date": "2027-01-08",
+ "mmdd": "01.08",
+ "lang": "pt",
+ "person": "Alfred Russel Wallace",
+ "event": "nascimento (1823, Usk, País de Gales)",
+ "title": "Alfred Russel Wallace: com febre, ele desvendou a evolução | Há 204 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Tremendo de febre, ele desvendou o segredo da evolução!",
+    [
+     "Quem mudou o mundo hoje? 8 de janeiro.",
+     "Quem mudou o mundo hoje? Oito de janeiro."
+    ],
+    [
+     "Há 204 anos, em 8 de janeiro de 1823,",
+     "Há duzentos e quatro anos, em oito de janeiro de mil oitocentos e vinte e três,"
+    ],
+    "nascia Alfred Russel Wallace, em Usk, no País de Gales:",
+    "um naturalista que chegou à seleção natural junto com Darwin."
+   ],
+   "data": {
+    "hook": "Tremendo de febre,\ndesvendou a evolução",
+    "sub": "1823  ──  2027",
+    "sub_at": 2,
+    "name": "Wallace",
+    "name_years": "Alfred Russel Wallace · 1823 – 1913",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.3,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  O jovem agrimensor",
+   "lines": [
+    "Ele deixou a escola muito cedo;",
+    [
+     "com o irmão, virou agrimensor em Gales;",
+     "aprendeu a medir terras com o irmão, e virou agrimensor em Gales;"
+    ],
+    [
+     "em 1844, virou professor em Leicester,",
+     "em mil oitocentos e quarenta e quatro, virou professor em Leicester,"
+    ],
+    "e lá conheceu Henry Bates, um jovem caçador de besouros."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Jovem agrimensor em Gales"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Leicester, 1844",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "o amigo Henry Bates",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Quatro anos na Amazônia",
+   "lines": [
+    [
+     "Em 1848, os dois amigos partiram juntos para o Brasil;",
+     "Em mil oitocentos e quarenta e oito, os dois amigos partiram juntos para o Brasil;"
+    ],
+    "e entraram na Amazônia atrás de insetos, aves e plantas;",
+    "vendiam os exemplares na Inglaterra, para pagar a viagem;",
+    "Wallace ficou quatro anos na floresta."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "No rio Amazonas, 1848"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Coletar e vender",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "para pagar a viagem",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "4 anos",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "na floresta amazônica",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Fogo no mar",
+   "lines": [
+    [
+     "Em julho de 1852, ele embarcou de volta para casa;",
+     "Em julho de mil oitocentos e cinquenta e dois, ele embarcou de volta para casa;"
+    ],
+    [
+     "em 6 de agosto, no meio do Atlântico, o navio pegou fogo,",
+     "em seis de agosto, no meio do Atlântico, o navio pegou fogo,"
+    ],
+    "e quase toda a coleção afundou com ele;",
+    "salvou só alguns desenhos;",
+    "foram dez dias em botes salva-vidas, até o resgate;",
+    "qualquer um desistiria, mas ele partiu de novo!"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Fogo no Atlântico, 1852"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "10 dias",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "em botes salva-vidas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "De novo!",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "ele não desistiu",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  O Arquipélago Malaio",
+   "lines": [
+    [
+     "Em 1854, chegou ao Arquipélago Malaio, onde passou oito anos;",
+     "Em mil oitocentos e cinquenta e quatro, chegou ao Arquipélago Malaio, onde passou oito anos;"
+    ],
+    [
+     "e juntou mais de 125 mil exemplares;",
+     "e juntou mais de cento e vinte e cinco mil exemplares;"
+    ],
+    "e notou algo entre Bali e Lombok, duas ilhas vizinhas:",
+    "de um lado, os animais lembravam os da Ásia,",
+    "e do outro, os da Austrália;",
+    "essa fronteira invisível hoje se chama Linha de Wallace."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Floresta do Arquipélago Malaio"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Bali e Lombok",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "Ásia de um lado, Austrália do outro",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Linha de Wallace",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "a fronteira invisível",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Uma carta para Darwin",
+   "lines": [
+    [
+     "Em fevereiro de 1858, em Ternate, com malária,",
+     "Em fevereiro de mil oitocentos e cinquenta e oito, em Ternate, com malária,"
+    ],
+    "ele entendeu: os mais adaptados sobrevivem, e as espécies mudam;",
+    "e mandou um ensaio para Charles Darwin;",
+    "meses depois, Darwin levou um susto:",
+    "era a ideia em que ele trabalhava havia vinte anos;",
+    "em julho, os dois textos foram lidos juntos em Londres,",
+    "e Wallace nem sabia;",
+    "no ano seguinte, Darwin publicou A Origem das Espécies."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Ternate, 1858",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "febre de malária",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Seleção natural",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "as espécies mudam",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Charles Darwin",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "a mesma ideia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Sociedade Lineana, Londres, 1858"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    "Wallace nunca brigou com Darwin pelo crédito;",
+    [
+     "em 1869, publicou O Arquipélago Malaio,",
+     "em mil oitocentos e sessenta e nove, publicou O Arquipélago Malaio,"
+    ],
+    [
+     "e morreu em 1913, aos noventa anos;",
+     "e morreu em mil novecentos e treze, aos noventa anos;"
+    ],
+    "e a Linha de Wallace continua nos mapas até hoje.",
+    "Se alguém chegasse antes de você, você ainda o aplaudiria?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Sem rivalidade",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "Wallace e Darwin",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "1869",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "O Arquipélago Malaio",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1913",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "aos 90 anos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Linha de Wallace",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "nos mapas até hoje",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se alguém chegasse antes de você,",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "você ainda o aplaudiria?",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 8 de janeiro, lembramos de Alfred Russel Wallace.",
+     "e neste oito de janeiro, lembramos de Alfred Russel Wallace."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Alfred Russel Wallace",
+    "years": "1823 – 1913"
+   }
+  }
+ ]
+}

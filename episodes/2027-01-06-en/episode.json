@@ -1,0 +1,426 @@
+{
+ "date": "2027-01-06",
+ "mmdd": "01.06",
+ "lang": "en",
+ "person": "Samuel Morse",
+ "event": "first successful demonstration of his electric telegraph (1838, Speedwell Ironworks, Morristown, New Jersey)",
+ "title": "Samuel Morse: The Painter Who Made Messages Fly | 189 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "A painter made messages outrun every horse and ship.",
+    [
+     "Who changed the world today? January 6.",
+     "Who changed the world today? January sixth."
+    ],
+    [
+     "189 years ago today, on January 6, 1838,",
+     "One hundred eighty-nine years ago today, on January sixth, eighteen thirty-eight,"
+    ],
+    "at an ironworks in Morristown, New Jersey,",
+    "a message raced through two miles of wire,",
+    "and a painter's dream came true:",
+    "Samuel Morse."
+   ],
+   "data": {
+    "hook": "A painter made\nmessages fly",
+    "sub": "1791  ──  1872",
+    "sub_at": 2,
+    "name": "Morse",
+    "name_years": "Samuel F. B. Morse · 1791 – 1872",
+    "name_at": 6,
+    "image": "opening.png",
+    "image_shift": 0.34,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  The painter",
+   "lines": [
+    [
+     "Morse was born in 1791, in Charlestown, Massachusetts;",
+     "Morse was born in seventeen ninety-one, in Charlestown, Massachusetts;"
+    ],
+    [
+     "After Yale, he sailed to London to study painting;",
+     "After Yale, he sailed to London to study painting;"
+    ],
+    "Back home, he became a successful portrait painter;",
+    [
+     "In 1825, he was in Washington,",
+     "In eighteen twenty-five, he was in Washington,"
+    ],
+    "painting the Marquis de Lafayette."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Morse, the portrait painter"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1825",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Painting Lafayette",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  A letter too slow",
+   "lines": [
+    "Then a letter came from his father:",
+    "his young wife, Lucretia, had died in New Haven;",
+    "By the time Morse got home, she was already buried;",
+    [
+     "In 1832, sailing home from Europe,",
+     "In eighteen thirty-two, sailing home from Europe,"
+    ],
+    "he heard talk of the electromagnet,",
+    "and an idea struck him: send messages along a wire."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "Too late",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "She was already buried",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Sailing home from Europe, 1832"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Winter at Speedwell",
+   "lines": [
+    [
+     "In 1837, young Alfred Vail saw his machine in New York,",
+     "In eighteen thirty-seven, a young man named Alfred Vail saw his machine in New York,"
+    ],
+    "and his family's ironworks joined in;",
+    [
+     "On January 6, 1838, they ran two miles of wire around the building;",
+     "On January sixth, they ran two miles of wire around the building;"
+    ],
+    "Vail's father, the judge, wrote a message:",
+    "A patient waiter is no loser;",
+    "Alfred sent it, and at the other end, Morse wrote it down."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Alfred Vail",
+        "style": "huge",
+        "color": "red",
+        "size": 90
+       },
+       {
+        "text": "his young partner",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Speedwell Ironworks, New Jersey"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "“A patient waiter",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "is no loser”",
+        "style": "title",
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Dots and dashes",
+   "lines": [
+    "With Vail, Morse turned letters into short and long signals,",
+    "the dots and dashes we now call Morse code;",
+    [
+     "In February 1838, they showed it in Washington,",
+     "In February eighteen thirty-eight, they showed it in Washington,"
+    ],
+    "to Congress and President Martin Van Buren;",
+    "But Congress waited five years;",
+    [
+     "On March 3, 1843, it granted thirty thousand dollars,",
+     "On March third, eighteen forty-three, it granted thirty thousand dollars,"
+    ],
+    "for a test line from Washington to Baltimore."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "A code of dots and dashes"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "1838",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "Shown to the President",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "$30,000",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "for a test line",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  What hath God wrought",
+   "lines": [
+    [
+     "On May 24, 1844, Morse sat at the key in the U.S. Capitol;",
+     "On May twenty-fourth, eighteen forty-four, Morse sat at the key in the U.S. Capitol;"
+    ],
+    "In Baltimore, sixty kilometers away, Vail was waiting;",
+    "Morse tapped out four words from the Bible:",
+    "What hath God wrought;",
+    "And Vail sent the same words back."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "60 km",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "Washington to Baltimore",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "“What hath",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "God wrought”",
+        "style": "title",
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  His legacy",
+   "lines": [
+    "Soon telegraph lines spread across America,",
+    "and in his lifetime, a cable under the sea reached Europe;",
+    [
+     "Morse died in New York in 1872, at the age of eighty;",
+     "Morse died in New York in eighteen seventy-two, at the age of eighty;"
+    ],
+    "Even today, SOS can be tapped out in dots and dashes;",
+    "If a message arrived instantly, who would you tell first?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Telegraph lines across the land"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "1872",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "Died at 80",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "••• — — — •••",
+        "style": "huge",
+        "color": "red",
+        "size": 80
+       },
+       {
+        "text": "SOS",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If a message arrived instantly,",
+        "style": "head",
+        "color": "red",
+        "size": 34,
+        "at": 4
+       },
+       {
+        "text": "who would you tell first?",
+        "style": "head",
+        "color": "red",
+        "size": 34,
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on January 6, we remember Samuel Morse.",
+     "and on January sixth, we remember Samuel Morse."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Morse",
+    "years": "1791 – 1872"
+   }
+  }
+ ]
+}

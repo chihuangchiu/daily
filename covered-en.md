@@ -78,3 +78,4 @@
 | 2027-01-03 | Lucretia Mott | born (1793, Nantucket, Massachusetts) | yes |
 | 2027-01-04 | Louis Braille | born (1809, Coupvray, France) | yes |
 | 2027-01-05 | George Washington Carver | died (1943, Tuskegee, Alabama) | yes |
+| 2027-01-06 | Samuel Morse | first successful demonstration of his electric telegraph (1838, Speedwell Ironworks, Morristown, New Jersey) | yes |

@@ -335,6 +335,17 @@ same time as the Japanese YouTube post (Tokyo 07:00; slots.py lists it as "ja YT
   Whisper base misheard spoken four-digit counts ("mil noventa y tres", "tausenddreiundneunzig", 千九十三 → 1993/1399/1930): say
   "more than a thousand" and keep the exact figure on screen. ja 「一月ついたち」 was heard as 1月2日; 「一月一日」 was heard right.
   Reusing the already-checked subscribe-line chunk from the previous day of the same language worked every day.
+- **2026-12-30 weekly run, 01/04–01/10 (Braille, Carver, Morse, Galileo, Wallace, Karel Čapek, Paine; 42 videos, ALL Gemini, 7 MiniMax
+  clips all first try with aspect_ratio 9:16, NT$8.4 each = NT$58.8 — MiniMax now quotes NT$8.4 per 5 s 720p clip).** Same orchestration:
+  7 parallel asset forks (~13–21 min), then one day = 6 video forks per round (~30–36 min). Helpers recreated in /tmp/claude-0/s
+  (asr1.py, post.py, lock.sh, media_upload.sh, media_remove.sh, ASSET_FORK.md, VIDEO_FORK.md; merge_plan.py EP HOOKSTYLE BODYSTYLE joins
+  plan chunks per scene). Whisper model downloaded fresh. A foreground build that waits on the build lock can hit the 10-min tool timeout:
+  run build.sh under nohup while holding the lock, then poll.
+  Measured (scene-joined chunks, short styles; zh fast body style): zh 727–762 spoken chars → 161.5–169.9 s; en 2104–2231 → 163.0–170.4 s;
+  es 2187–2305 → 161.9–170.2 s; pt 2100–2241 → 159.1–170.9 s (2137 → 159.1 once, 2140 → 169.7 once: spread is large, aim ~2180);
+  ja 1014–1036 (incl. punct.) → 162.0–170.8 s (aim ~1010); de 2173–2247 → 162.9–169.4 s.
+  Fonts lack Č/š/ň: show "Capek" on screen/subtitles, keep "Čapek" in post titles. German „“ quotes render with a gap: leave them out of
+  subtitles. Whisper base heard de "Der neunte Januar" as 19. Januar (retake with "Ruhig, warm, zügig." fixed it); ja 一月八日 → 1月4日 again.
 - A subtitle-only fix (spoken text unchanged) can be patched in both episode.json and timeline.json without
   re-running narrate.py.
 

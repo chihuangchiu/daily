@@ -1,0 +1,369 @@
+{
+ "date": "2027-01-05",
+ "mmdd": "01.05",
+ "lang": "es",
+ "person": "George Washington Carver",
+ "event": "muerte (1943, Tuskegee, Alabama)",
+ "title": "George Washington Carver: más de 300 usos para el cacahuate | Hace 84 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "¡Encontró más de trescientos usos para el cacahuate!",
+    [
+     "¿Quién cambió el mundo hoy? 5 de enero.",
+     "¿Quién cambió el mundo hoy? Cinco de enero."
+    ],
+    [
+     "Hace 84 años, el 5 de enero de 1943, en Tuskegee, Alabama,",
+     "Hace ochenta y cuatro años, el cinco de enero de mil novecientos cuarenta y tres, en Tuskegee, Alabama,"
+    ],
+    [
+     "murió Carver, el hombre que salvó la tierra del Sur.",
+     "murió George Washington Carver, el hombre que enseñó al Sur a salvar su tierra."
+    ]
+   ],
+   "data": {
+    "hook": "Más de 300 usos\npara el cacahuate",
+    "sub": "1943  ──  2027",
+    "sub_at": 2,
+    "name": "Carver",
+    "name_years": "George Washington Carver · c. 1864 – 1943",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.29,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Cambiado por un caballo",
+   "lines": [
+    [
+     "Nació esclavo hacia 1864, en una granja de Misuri.",
+     "Nació esclavo hacia mil ochocientos sesenta y cuatro, en una granja de Misuri."
+    ],
+    "Siendo un bebé, unos asaltantes lo secuestraron junto a su madre.",
+    "Su dueño, Moses Carver, entregó un caballo para recuperarlo,",
+    "pero a su madre nunca la encontraron.",
+    "Moses y Susan Carver lo criaron, y él creció amando las plantas."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Una pequeña granja en Misuri"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Un caballo",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "a cambio de un bebé",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Rechazado",
+   "lines": [
+    "Con unos once años, se fue solo a una escuela para niños negros.",
+    "Más tarde, una universidad de Kansas lo rechazó por ser negro.",
+    [
+     "En Iowa estudió arte y piano, y luego botánica.",
+     "Estudió arte y piano en Iowa, hasta que una profesora lo animó a estudiar botánica."
+    ],
+    [
+     "En la universidad estatal de Iowa fue el primer estudiante negro,",
+     "En la universidad estatal de Iowa fue el primer estudiante negro,"
+    ],
+    [
+     "y se graduó en 1894, con una maestría en 1896.",
+     "y se graduó en mil ochocientos noventa y cuatro, con una maestría en mil ochocientos noventa y seis."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Rechazado",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "por el color de su piel",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Un invernadero en Iowa State"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  La tierra cansada",
+   "lines": [
+    [
+     "En 1896, Booker T. Washington lo invitó a Tuskegee, en Alabama.",
+     "En mil ochocientos noventa y seis, Booker T. Washington lo invitó a Tuskegee, en Alabama."
+    ],
+    "Allí se quedó cuarenta y siete años, el resto de su vida.",
+    "El algodón, año tras año, había agotado la tierra del Sur.",
+    "Carver enseñó a alternar con cacahuate, camote y soya,",
+    "y la tierra revivió: el algodón volvió a crecer."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "47 años",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "en Tuskegee",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Tierra agotada y surcos de cacahuate"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Una escuela con ruedas",
+   "lines": [
+    "Muchos granjeros pobres no podían ir a la escuela.",
+    [
+     "Así que, en mayo de 1906, la escuela fue hacia ellos:",
+     "Así que, en mayo de mil novecientos seis, la escuela fue hacia ellos:"
+    ],
+    "un carro tirado por caballos que iba de granja en granja."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1906",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "una escuela con ruedas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "La escuela con ruedas de 1906"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  El hombre del cacahuate",
+   "lines": [
+    "Pronto sobraban cacahuates, y Carver buscó qué hacer con ellos.",
+    "Encontró más de trescientos usos: leche, tinta, pintura, harina.",
+    "Y del camote sacó unos cien productos más.",
+    [
+     "En enero de 1921 habló ante el Congreso en Washington.",
+     "En enero de mil novecientos veintiuno habló ante el Congreso en Washington."
+    ],
+    "Convenció a los congresistas, y lo llamaron el hombre del cacahuate."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "300+",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "usos del cacahuate",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Ante el Congreso, 1921"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Su legado",
+   "lines": [
+    [
+     "Murió el 5 de enero de 1943, y fue enterrado en Tuskegee,",
+     "Murió el cinco de enero de mil novecientos cuarenta y tres, y fue enterrado en Tuskegee,"
+    ],
+    "junto a Booker T. Washington.",
+    "Dejó sus ahorros para la investigación agrícola.",
+    [
+     "Ese julio, Roosevelt creó un monumento donde nació,",
+     "Ese julio, Roosevelt creó un monumento nacional donde nació,"
+    ],
+    "el primero dedicado a un afroamericano.",
+    "¿Qué cosa sencilla a tu alrededor esconde cien usos?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1943",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Tuskegee, Alabama",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Monumento nacional",
+        "style": "huge",
+        "size": 64,
+        "color": "red"
+       },
+       {
+        "text": "el primero para un afroamericano",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "¿Qué cosa sencilla a tu alrededor",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       },
+       {
+        "text": "esconde cien usos?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 5 de enero, recordamos a George Washington Carver.",
+     "y este cinco de enero, recordamos a George Washington Carver."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Carver",
+    "years": "c. 1864 – 1943"
+   }
+  }
+ ]
+}

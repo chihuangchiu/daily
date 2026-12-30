@@ -81,3 +81,4 @@
 | 2027-01-06 | Samuel Morse | erste erfolgreiche Vorführung seines Telegrafen (1838, Speedwell, Morristown, New Jersey) |
 | 2027-01-07 | Galileo Galilei | entdeckt die Jupitermonde (1610, Padua) |
 | 2027-01-08 | Alfred Russel Wallace | Geburtstag (1823, Usk, Wales) |
+| 2027-01-09 | Karel Čapek | Geburtstag (1890, Malé Svatoňovice, Böhmen) |

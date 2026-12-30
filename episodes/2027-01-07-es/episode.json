@@ -1,0 +1,425 @@
+{
+ "date": "2027-01-07",
+ "mmdd": "01.07",
+ "lang": "es",
+ "person": "Galileo Galilei",
+ "event": "descubre las lunas de Júpiter (1610, Padua)",
+ "title": "Galileo: tres estrellitas que pusieron el cielo patas arriba | Hace 417 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "¡Tres estrellitas pusieron patas arriba todo el cielo!",
+    [
+     "¿Quién cambió el mundo hoy? 7 de enero.",
+     "¿Quién cambió el mundo hoy? Siete de enero."
+    ],
+    [
+     "Hace 417 años, la noche del 7 de enero de 1610, en Padua,",
+     "Hace cuatrocientos diecisiete años, la noche del siete de enero de mil seiscientos diez, en Padua,"
+    ],
+    "Galileo Galilei apuntó su telescopio hacia Júpiter."
+   ],
+   "data": {
+    "hook": "Tres estrellitas\nvoltearon el cielo",
+    "sub": "1610  ──  2027",
+    "sub_at": 2,
+    "name": "Galileo",
+    "name_years": "Galileo Galilei · 1564 – 1642",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.27,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Medicina o matemáticas",
+   "lines": [
+    [
+     "Galileo nació en Pisa, Italia, en 1564.",
+     "Galileo nació en Pisa, Italia, en mil quinientos sesenta y cuatro."
+    ],
+    "Lo enviaron a la universidad a estudiar medicina,",
+    "pero se enamoró de las matemáticas y dejó la carrera.",
+    [
+     "En 1589 ya era profesor de matemáticas en Pisa,",
+     "En mil quinientos ochenta y nueve ya era profesor de matemáticas en Pisa,"
+    ],
+    [
+     "y en 1592 se fue a Padua, donde enseñó unos dieciocho años.",
+     "y en mil quinientos noventa y dos se fue a Padua, donde enseñó unos dieciocho años."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Pisa en el siglo XVI"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Padua",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "18 años de profesor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  El catalejo",
+   "lines": [
+    [
+     "En 1609 oyó hablar de un catalejo inventado en Holanda,",
+     "En mil seiscientos nueve oyó hablar de un catalejo inventado en Holanda,"
+    ],
+    "y enseguida construyó el suyo.",
+    "En agosto se lo mostró a los gobernantes de Venecia.",
+    "Le duplicaron el sueldo y le dieron un puesto de por vida.",
+    "Luego construyó uno de veinte aumentos,",
+    "y vio que la Luna tenía montañas y cráteres."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Venecia, 1609"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Sueldo × 2",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "y un puesto de por vida",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "La Luna",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "con montañas y cráteres",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Tres estrellitas",
+   "lines": [
+    [
+     "La noche del 7 de enero, miró hacia Júpiter.",
+     "La noche del siete de enero, miró hacia Júpiter."
+    ],
+    "A su lado vio tres puntitos de luz, en línea recta.",
+    "Pensó que eran estrellas lejanas, y los dibujó.",
+    "A la noche siguiente, los tres estaban al este del planeta.",
+    "Días después apareció un cuarto punto.",
+    "Y lo comprendió: no eran estrellas,",
+    "eran lunas que daban vueltas alrededor de Júpiter."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Tres estrellitas junto a Júpiter"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Se movían",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "noche tras noche",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "4 lunas",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "alrededor de Júpiter",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  El mensajero sideral",
+   "lines": [
+    [
+     "En marzo de 1610 publicó en Venecia El mensajero sideral.",
+     "En marzo de mil seiscientos diez publicó en Venecia El mensajero sideral."
+    ],
+    "Contaba las montañas de la Luna, miles de estrellas nuevas",
+    "y las cuatro lunas de Júpiter.",
+    [
+     "El gran duque Cosimo II lo llevó a Florencia como su matemático.",
+     "El gran duque Cosimo segundo lo llevó a Florencia como su matemático."
+    ],
+    "Si algo giraba alrededor de Júpiter,",
+    "entonces no todo giraba alrededor de la Tierra.",
+    "Era un punto a favor de Copérnico."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "El mensajero sideral, en imprenta"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Florencia",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "matemático de los Médici",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "No todo",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "gira alrededor de la Tierra",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  El juicio",
+   "lines": [
+    [
+     "En 1632 publicó el Diálogo sobre los dos sistemas del mundo.",
+     "En mil seiscientos treinta y dos publicó el Diálogo sobre los dos sistemas del mundo."
+    ],
+    "Al año siguiente, la Inquisición de Roma lo juzgó",
+    "y lo obligó a retractarse.",
+    "Pasó sus últimos años bajo arresto en su casa de Arcetri.",
+    [
+     "Murió allí el 8 de enero de 1642.",
+     "Murió allí el ocho de enero de mil seiscientos cuarenta y dos."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1633",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "juzgado en Roma",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Sus últimos años en Arcetri"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Su legado",
+   "lines": [
+    [
+     "En 1992, el papa Juan Pablo II reconoció",
+     "En mil novecientos noventa y dos, el papa Juan Pablo segundo reconoció"
+    ],
+    "que la Iglesia se había equivocado con él.",
+    "Hoy, esas cuatro lunas se llaman los satélites galileanos.",
+    "Si nadie creyera lo que viste, ¿lo dirías de todos modos?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1992",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "la Iglesia admitió su error",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Galileanos",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Ío, Europa, Ganimedes, Calisto",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si nadie creyera lo que viste,",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "¿lo dirías de todos modos?",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 7 de enero, recordamos a Galileo Galilei.",
+     "y este siete de enero, recordamos a Galileo Galilei."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Galileo",
+    "years": "1564 – 1642"
+   }
+  }
+ ]
+}

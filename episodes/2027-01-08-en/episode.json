@@ -1,0 +1,405 @@
+{
+ "date": "2027-01-08",
+ "mmdd": "01.08",
+ "lang": "en",
+ "person": "Alfred Russel Wallace",
+ "event": "born (1823, Usk, Wales)",
+ "title": "Alfred Russel Wallace: The Letter That Stunned Darwin | 204 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Shaking with fever, he figured out how evolution works.",
+    [
+     "Who changed the world today? January 8.",
+     "Who changed the world today? January eighth."
+    ],
+    [
+     "204 years ago today, on January 8, 1823,",
+     "Two hundred and four years ago today, on January eighth, eighteen twenty-three,"
+    ],
+    "a boy was born in the small Welsh town of Usk.",
+    "His name was Alfred Russel Wallace."
+   ],
+   "data": {
+    "hook": "Shaking with fever,\nhe cracked evolution",
+    "sub": "1823  ──  1913",
+    "sub_at": 2,
+    "name": "Wallace",
+    "name_years": "Alfred Russel Wallace · 1823 – 1913",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.3,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  The young surveyor",
+   "lines": [
+    "His family had little money, and he left school at about fourteen;",
+    "He learned surveying from his older brother William,",
+    [
+     "and mapped the hills, falling in love with plants and beetles;",
+     "and spent years mapping the hills, falling in love with plants and beetles;"
+    ],
+    [
+     "In 1844, while teaching at a school in Leicester,",
+     "In eighteen forty-four, while teaching at a school in Leicester,"
+    ],
+    "he met Henry Walter Bates, a young beetle collector."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A young surveyor in Wales"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1844",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Meeting Henry Bates",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  Four years on the Amazon",
+   "lines": [
+    [
+     "In 1848, the two friends sailed to Brazil,",
+     "In eighteen forty-eight, the two friends sailed to Brazil,"
+    ],
+    "to collect animals along the Amazon River;",
+    [
+     "Four years in the rainforest, selling specimens to pay his way.",
+     "Wallace spent four years in the rainforest, selling specimens to pay his way."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "On the Amazon, 1848"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "4 years",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "in the rainforest",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Fire at sea",
+   "lines": [
+    [
+     "In July 1852, he finally sailed for home;",
+     "In July eighteen fifty-two, he finally sailed for home;"
+    ],
+    "But in the middle of the Atlantic, his ship caught fire and sank;",
+    "Almost all his specimens and notes were lost;",
+    "He drifted ten days in leaking lifeboats before he was rescued;",
+    [
+     "Yet in 1854, he set out again.",
+     "Yet in eighteen fifty-four, he set out again."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Fire at sea, 1852"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "10 days",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "in a leaking lifeboat",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Eight years among the islands",
+   "lines": [
+    "This time he spent about eight years in the Malay Archipelago,",
+    [
+     "and collected more than 125,000 specimens;",
+     "and collected more than a hundred and twenty-five thousand specimens;"
+    ],
+    [
+     "Something was strange between Bali and Lombok:",
+     "He noticed something strange between two neighboring islands, Bali and Lombok:"
+    ],
+    "the animals were different, as if Asia ended and Australia began;",
+    "That invisible boundary is still called the Wallace Line."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Rainforest of the Malay Archipelago"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Bali | Lombok",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Asia meets Australia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "The Wallace Line",
+        "style": "title",
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  A letter to Darwin",
+   "lines": [
+    [
+     "In February 1858, on the island of Ternate,",
+     "In February eighteen fifty-eight, on the island of Ternate,"
+    ],
+    "he lay shaking with malaria fever;",
+    "Suddenly an idea struck him: in nature, only the fittest survive,",
+    "and over time, species slowly change;",
+    "He wrote it down and mailed it to Charles Darwin;",
+    [
+     "Darwin was stunned: he'd had the same idea for 20 years;",
+     "Months later, Darwin was stunned: he had been working on the same idea for twenty years;"
+    ],
+    [
+     "On July 1, 1858, both papers were read in London,",
+     "On July first, eighteen fifty-eight, both papers were read in London,"
+    ],
+    "while Wallace, far away, did not even know."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 4,
+      "items": [
+       {
+        "text": "1858",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Fever on Ternate",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "text": "Natural selection",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "The same idea as Darwin",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Linnean Society, London, 1858"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  His legacy",
+   "lines": [
+    "A year later, Darwin published On the Origin of Species;",
+    "Wallace never fought for credit;",
+    [
+     "He died in 1913, at the age of ninety;",
+     "He died in nineteen thirteen, at the age of ninety;"
+    ],
+    "Today, the Wallace Line is still on the map;",
+    "If someone beat you to it, would you still cheer for them?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1859",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "On the Origin of Species",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "90",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Wallace, 1823 – 1913",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If someone beat you to it,",
+        "style": "head",
+        "color": "red",
+        "size": 32,
+        "at": 4
+       },
+       {
+        "text": "would you still cheer for them?",
+        "style": "head",
+        "color": "red",
+        "size": 32,
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on January 8, we remember Alfred Russel Wallace.",
+     "and on January eighth, we remember Alfred Russel Wallace."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Wallace",
+    "years": "1823 – 1913"
+   }
+  }
+ ]
+}

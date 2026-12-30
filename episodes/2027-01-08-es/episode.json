@@ -1,0 +1,461 @@
+{
+ "date": "2027-01-08",
+ "mmdd": "01.08",
+ "lang": "es",
+ "person": "Alfred Russel Wallace",
+ "event": "nacimiento (1823, Usk, Gales)",
+ "title": "Alfred Russel Wallace: con fiebre, descubrió la evolución | Hace 204 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "¡Temblando de fiebre, descubrió cómo funciona la evolución!",
+    [
+     "¿Quién cambió el mundo hoy? 8 de enero.",
+     "¿Quién cambió el mundo hoy? Ocho de enero."
+    ],
+    [
+     "Hace 204 años, el 8 de enero de 1823, en Usk, Gales,",
+     "Hace doscientos cuatro años, el ocho de enero de mil ochocientos veintitrés, en Usk, Gales,"
+    ],
+    "nació Alfred Russel Wallace, explorador y naturalista."
+   ],
+   "data": {
+    "hook": "Con fiebre, descubrió\nla evolución",
+    "sub": "1823  ──  2027",
+    "sub_at": 2,
+    "name": "Wallace",
+    "name_years": "Alfred Russel Wallace · 1823 – 1913",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.3,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  El joven agrimensor",
+   "lines": [
+    "Dejó la escuela siendo apenas un adolescente,",
+    "y con su hermano William midió tierras por los montes de Gales.",
+    [
+     "En 1844 fue maestro en Leicester.",
+     "En mil ochocientos cuarenta y cuatro fue maestro en Leicester."
+    ],
+    [
+     "Allí conoció a Bates, que coleccionaba escarabajos.",
+     "Allí conoció a Henry Bates, un joven que coleccionaba escarabajos."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Un joven agrimensor en Gales"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Leicester",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "conoce a Henry Bates",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Cuatro años en el Amazonas",
+   "lines": [
+    [
+     "En 1848, Wallace y Bates zarparon rumbo a Brasil.",
+     "En mil ochocientos cuarenta y ocho, Wallace y Bates zarparon rumbo a Brasil."
+    ],
+    [
+     "Pagaban el viaje vendiendo ejemplares en Inglaterra.",
+     "Pagaban el viaje vendiendo ejemplares a coleccionistas de Inglaterra."
+    ],
+    "Wallace pasó cuatro años recorriendo la selva y sus ríos."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "En el Amazonas, 1848"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "4 años",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "en la selva amazónica",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Fuego en el mar",
+   "lines": [
+    [
+     "En julio de 1852 emprendió el regreso a casa.",
+     "En julio de mil ochocientos cincuenta y dos emprendió el regreso a casa."
+    ],
+    [
+     "El 6 de agosto, en pleno Atlántico, su barco se incendió.",
+     "El seis de agosto, en pleno Atlántico, su barco se incendió."
+    ],
+    "Casi todos sus ejemplares y sus notas se hundieron con él.",
+    "Pasó diez días en botes salvavidas,",
+    "hasta que lo rescató un barco que pasaba.",
+    "Lo había perdido casi todo, pero no se rindió."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Fuego en alta mar, 1852"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "10 días",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "en botes salvavidas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "No se rindió",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  El archipiélago malayo",
+   "lines": [
+    [
+     "En 1854 zarpó de nuevo, esta vez hacia Singapur.",
+     "En mil ochocientos cincuenta y cuatro zarpó de nuevo, esta vez hacia Singapur."
+    ],
+    "Durante unos ocho años recorrió las islas del archipiélago malayo.",
+    [
+     "Reunió más de 125.000 ejemplares.",
+     "Reunió más de ciento veinticinco mil ejemplares."
+    ],
+    "Y notó algo extraño: los animales de Bali eran de tipo asiático,",
+    "pero en la vecina Lombok se parecían a los de Australia.",
+    "Esa frontera invisible hoy se llama la línea de Wallace."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "La selva del archipiélago malayo"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "125.000",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "ejemplares",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Bali | Lombok",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "la línea de Wallace",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Una carta para Darwin",
+   "lines": [
+    [
+     "En febrero de 1858, con malaria en la isla de Ternate,",
+     "En febrero de mil ochocientos cincuenta y ocho, con malaria en la isla de Ternate,"
+    ],
+    "temblando de fiebre, tuvo una idea:",
+    [
+     "sobreviven los más aptos, y así cambian las especies.",
+     "en la naturaleza sobreviven los mejor adaptados, y así cambian las especies."
+    ],
+    "Escribió un ensayo y se lo envió a Charles Darwin.",
+    "Darwin lo leyó asombrado:",
+    "era la idea en la que él trabajaba desde hacía años.",
+    [
+     "En julio de 1858, en la Sociedad Linneana de Londres,",
+     "En julio de mil ochocientos cincuenta y ocho, en la Sociedad Linneana de Londres,"
+    ],
+    "se leyeron juntos los trabajos de los dos.",
+    "Y Wallace, al otro lado del mundo, ni siquiera lo sabía."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Ternate, 1858",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "con fiebre de malaria",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Selección",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "natural",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "text": "La misma idea",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "que Darwin",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Sociedad Linneana, Londres, 1858"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Su legado",
+   "lines": [
+    [
+     "En 1869 publicó El archipiélago malayo, el relato de sus viajes.",
+     "En mil ochocientos sesenta y nueve publicó El archipiélago malayo, el relato de sus viajes."
+    ],
+    [
+     "Murió en 1913, a los noventa años.",
+     "Murió en mil novecientos trece, a los noventa años."
+    ],
+    "Hoy, la región al este de su línea se llama Wallacea.",
+    "Si alguien se te adelantara, ¿lo aplaudirías igual?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1869",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "El archipiélago malayo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "1823 – 1913",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "murió a los 90 años",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Wallacea",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "lleva su nombre",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si alguien se te adelantara,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "¿lo aplaudirías igual?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 8 de enero, recordamos a Alfred Russel Wallace.",
+     "y este ocho de enero, recordamos a Alfred Russel Wallace."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Wallace",
+    "years": "1823 – 1913"
+   }
+  }
+ ]
+}

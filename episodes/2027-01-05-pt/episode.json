@@ -1,0 +1,394 @@
+{
+ "date": "2027-01-05",
+ "mmdd": "01.05",
+ "lang": "pt",
+ "person": "George Washington Carver",
+ "event": "morte (1943, Tuskegee, Alabama, EUA)",
+ "title": "George Washington Carver: o homem dos 300 usos do amendoim | Há 84 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ele descobriu mais de trezentos usos para o amendoim!",
+    [
+     "Quem mudou o mundo hoje? 5 de janeiro.",
+     "Quem mudou o mundo hoje? Cinco de janeiro."
+    ],
+    [
+     "Há 84 anos, em 5 de janeiro de 1943,",
+     "Há oitenta e quatro anos, em cinco de janeiro de mil novecentos e quarenta e três,"
+    ],
+    "morria George Washington Carver, em Tuskegee, no Alabama,",
+    "o cientista que ensinou o Sul a salvar a sua terra."
+   ],
+   "data": {
+    "hook": "300 usos\npara o amendoim",
+    "sub": "1943  ──  2027",
+    "sub_at": 2,
+    "name": "Carver",
+    "name_years": "George Washington Carver · c.1864 – 1943",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.29,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Trocado por um cavalo",
+   "lines": [
+    [
+     "Ele nasceu escravizado, por volta de 1864,",
+     "Ele nasceu escravizado, por volta de mil oitocentos e sessenta e quatro,"
+    ],
+    "numa fazenda de Moses Carver, no Missouri;",
+    "ainda bebê, foi sequestrado com a mãe;",
+    "o dono trocou um cavalo para trazê-lo de volta,",
+    "mas a mãe dele nunca foi encontrada;",
+    "criado por Moses e Susan Carver, o menino amava as plantas."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Uma pequena fazenda no Missouri"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1 cavalo",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "em troca do bebê",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Recusado",
+   "lines": [
+    "Aos onze anos, saiu de casa sozinho para estudar;",
+    "uma faculdade no Kansas o aceitou,",
+    "mas o recusou ao ver que ele era negro;",
+    "ele estudou arte e piano, e depois botânica;",
+    [
+     "na Iowa State, foi o primeiro aluno negro: formou-se em 1894",
+     "na Iowa State, foi o primeiro aluno negro: formou-se em mil oitocentos e noventa e quatro"
+    ],
+    [
+     "e fez o mestrado em agricultura em 1896.",
+     "e fez o mestrado em agricultura em mil oitocentos e noventa e seis."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Recusado",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "por ser negro",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Uma estufa na Iowa State"
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "1896",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "mestre em agricultura",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Terra cansada",
+   "lines": [
+    [
+     "Em 1896, Booker T. Washington o convidou",
+     "Em mil oitocentos e noventa e seis, Booker T. Washington o convidou"
+    ],
+    "para o Instituto Tuskegee, no Alabama;",
+    "lá, o algodão tinha esgotado o solo;",
+    "Carver ensinou a rotação de culturas:",
+    "entre um algodão e outro, plantar amendoim e batata-doce,",
+    "que devolvem nitrogênio à terra; e o solo se recuperou."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Tuskegee",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "Alabama, 1896",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Terra de algodão esgotada e amendoim"
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Rotação",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "de culturas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Escola sobre rodas",
+   "lines": [
+    "Mas os mais pobres não podiam ir até a escola;",
+    [
+     "então, em maio de 1906, a escola foi até eles:",
+     "então, em maio de mil novecentos e seis, a escola foi até eles:"
+    ],
+    "uma carroça cheia de ferramentas e sementes",
+    "levava aulas até a porta das fazendas."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1906",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "maio",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "A escola sobre rodas de 1906"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  O homem do amendoim",
+   "lines": [
+    "Agora sobrava amendoim demais;",
+    "então Carver criou mais de trezentos produtos com ele:",
+    "leite, tinta, farinha, corantes, cosméticos;",
+    [
+     "em 21 de janeiro de 1921, ele falou ao Congresso americano,",
+     "em vinte e um de janeiro de mil novecentos e vinte e um, ele falou ao Congresso americano,"
+    ],
+    "e conquistou os deputados: era o Homem do Amendoim."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "300+",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "produtos do amendoim",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Diante do Congresso, 1921"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    "Ele trabalhou em Tuskegee por quarenta e sete anos,",
+    "e deixou suas economias para a pesquisa;",
+    [
+     "em julho de 1943, Roosevelt criou um monumento onde ele nasceu,",
+     "em julho de mil novecentos e quarenta e três, Roosevelt criou um monumento nacional onde ele nasceu,"
+    ],
+    "o primeiro dos Estados Unidos em homenagem a um negro.",
+    "O que há de comum ao seu redor que pode esconder cem usos?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "47",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "anos em Tuskegee",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1943",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "monumento nacional",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "O que há de comum ao seu redor",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "que pode esconder cem usos?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 5 de janeiro, lembramos de George Washington Carver.",
+     "e neste cinco de janeiro, lembramos de George Washington Carver."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "George Washington Carver",
+    "years": "c.1864 – 1943"
+   }
+  }
+ ]
+}

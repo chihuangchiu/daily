@@ -1,0 +1,428 @@
+{
+ "date": "2027-01-10",
+ "mmdd": "01.10",
+ "lang": "en",
+ "person": "Thomas Paine",
+ "event": "Common Sense published (1776, Philadelphia)",
+ "title": "Thomas Paine: The Thin Pamphlet That Sparked a Nation | 251 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "A thin pamphlet helped talk a nation into being.",
+    [
+     "Who changed the world today? January 10.",
+     "Who changed the world today? January tenth."
+    ],
+    [
+     "251 years ago today, on January 10, 1776,",
+     "Two hundred and fifty-one years ago today, on January tenth, seventeen seventy-six,"
+    ],
+    "a short pamphlet with no author's name appeared in Philadelphia.",
+    "Its title was Common Sense, and its writer was Thomas Paine."
+   ],
+   "data": {
+    "hook": "A thin pamphlet that\nsparked a nation",
+    "sub": "1737  ──  1809",
+    "sub_at": 2,
+    "name": "Paine",
+    "name_years": "Thomas Paine · 1737 – 1809",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.29,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  A life going nowhere",
+   "lines": [
+    [
+     "He was born in 1737 in Thetford, a small English town;",
+     "He was born in seventeen thirty-seven in Thetford, a small English town;"
+    ],
+    "His father made corsets, and Thomas learned the trade;",
+    "Later he became a tax officer, but he lost that job,",
+    "and his small business failed;",
+    "At thirty-seven, his life seemed to be going nowhere."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Thetford, a small English town"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "37",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "and going nowhere",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  A letter from Franklin",
+   "lines": [
+    [
+     "In London in 1774, he met Benjamin Franklin,",
+     "In London in seventeen seventy-four, he met Benjamin Franklin,"
+    ],
+    "who urged him to go to America, with a letter of introduction;",
+    [
+     "He reached Philadelphia at the end of 1774, sick with typhus;",
+     "He reached Philadelphia at the end of seventeen seventy-four, sick with typhus;"
+    ],
+    [
+     "In 1775 he edited a magazine there,",
+     "In seventeen seventy-five he edited a magazine there,"
+    ],
+    "as the colonies and Britain slid toward war."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1774",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "A letter from Franklin",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Philadelphia, end of 1774"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Common Sense",
+   "lines": [
+    "Many colonists still hoped for peace with the king;",
+    "Paine disagreed, in plain words anyone could follow;",
+    [
+     "Absurd, he wrote, for a continent to be ruled by an island;",
+     "It was absurd, he wrote, for a continent to be ruled forever by an island;"
+    ],
+    "The colonies should break away and govern themselves;",
+    [
+     "Under fifty pages long, with no author's name.",
+     "The pamphlet was under fifty pages long, with no author's name."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1776",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Peace with the king?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "A continent",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "ruled by an island?",
+        "style": "title",
+        "delay": 0.3
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Common Sense, read aloud in taverns"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Everyone was reading it",
+   "lines": [
+    "It was printed again and again, in city after city,",
+    "and read aloud in taverns, so even those who could not read heard it;",
+    [
+     "Estimates: tens of thousands to over 100,000 copies;",
+     "Estimates run from tens of thousands to over a hundred thousand copies;"
+    ],
+    "That July, the Declaration of Independence was adopted."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "100,000+",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "copies, by some estimates",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Philadelphia, July 1776"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  The hardest winter",
+   "lines": [
+    [
+     "By December 1776, the army was retreating, losing hope;",
+     "By December seventeen seventy-six, the American army was retreating and losing hope;"
+    ],
+    "Paine marched with the soldiers, and wrote again;",
+    [
+     "On December 19 came The American Crisis:",
+     "On December nineteenth came The American Crisis:"
+    ],
+    "These are the times that try men's souls;",
+    "Washington had it read aloud to his troops;",
+    [
+     "On December 26, they won at Trenton.",
+     "On December twenty-sixth, they won at Trenton."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Winter 1776: soldiers hear The Crisis"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "These are the times",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "that try men's souls",
+        "style": "title",
+        "delay": 0.3
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Trenton",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "December 26, 1776",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  His legacy",
+   "lines": [
+    [
+     "In 1791 he wrote Rights of Man;",
+     "In seventeen ninety-one he wrote Rights of Man;"
+    ],
+    "In France he was jailed for opposing the king's execution;",
+    [
+     "He died in New York in 1809, and few people noticed;",
+     "He died in New York in eighteen-oh-nine, and few people noticed;"
+    ],
+    [
+     "But his idea lives on: the people decide how they're governed;",
+     "But his idea lives on: ordinary people can decide how they are governed;"
+    ],
+    "If you could write one pamphlet, what would it say?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1791",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Rights of Man",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1809",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "New York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "The people",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "decide how they are governed",
+        "style": "head",
+        "delay": 0.3
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If you could write one pamphlet,",
+        "style": "head",
+        "color": "red",
+        "size": 30,
+        "at": 4
+       },
+       {
+        "text": "what would it say?",
+        "style": "head",
+        "color": "red",
+        "size": 30,
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on January 10, we remember Thomas Paine.",
+     "and on January tenth, we remember Thomas Paine."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Paine",
+    "years": "1737 – 1809"
+   }
+  }
+ ]
+}

@@ -1,0 +1,522 @@
+{
+ "date": "2027-01-09",
+ "mmdd": "01.09",
+ "lang": "de",
+ "person": "Karel Čapek",
+ "event": "Geburtstag (1890, Malé Svatoňovice, Böhmen)",
+ "title": "Karel Capek: Das Wort Roboter stammt aus seinem Stück",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Das Wort Roboter stammt aus seinem Theaterstück.",
+    [
+     "Wer hat heute die Welt verändert? Der 9. Januar.",
+     "Wer hat heute die Welt verändert? Der neunte Januar."
+    ],
+    [
+     "Am 9. Januar 1890 kam in einem Städtchen in Böhmen",
+     "Am neunten Januar achtzehnhundertneunzig kam in einem Städtchen in Böhmen"
+    ],
+    [
+     "Karel Capek zur Welt.",
+     "Karel Čapek zur Welt."
+    ]
+   ],
+   "data": {
+    "hook": "Das Wort Roboter\nkommt aus seinem Stück",
+    "sub": "1890  ──  2027",
+    "sub_at": 2,
+    "name": "Capek",
+    "name_years": "Karel Capek · 1890 – 1938",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.21,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Der Sohn des Landarztes",
+   "lines": [
+    "Der Ort lag nahe der polnischen Grenze.",
+    "Sein Vater war dort der Arzt.",
+    "Er wanderte durch die Bergdörfer, um seine Kranken zu besuchen.",
+    "Sein großer Bruder Josef wurde Maler und Schriftsteller."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Böhmen",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "nahe der polnischen Grenze",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Ein Landarzt in den Bergen"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Josef",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "der große Bruder",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Brüder in Paris",
+   "lines": [
+    [
+     "1909 begann er in Prag, Philosophie zu studieren.",
+     "Neunzehnhundertneun begann er an der Karls-Universität in Prag, Philosophie zu studieren."
+    ],
+    [
+     "1910 lebte er mit Josef eine Zeit lang in Paris.",
+     "Neunzehnhundertzehn lebte er mit Josef eine Zeit lang in Paris."
+    ],
+    [
+     "1915 wurde er Doktor der Philosophie.",
+     "Neunzehnhundertfünfzehn wurde er Doktor der Philosophie."
+    ],
+    "Dann wurde er Journalist, und das blieb er sein Leben lang."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Prag",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Philosophie",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Paris, 1910: die zwei Brüder"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "1915",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Doktor der Philosophie",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Journalist",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "ein Leben lang",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Ein neues Wort",
+   "lines": [
+    [
+     "1920 schrieb er ein Theaterstück über künstliche Arbeiter.",
+     "Neunzehnhundertzwanzig schrieb er ein Theaterstück über künstliche Arbeiter."
+    ],
+    "Sie werden in einer Fabrik gebaut und schuften für die Menschen.",
+    "Doch wie sollte er sie nennen? Sein Bruder Josef hatte die Idee:",
+    "Roboter, vom tschechischen Wort Robota.",
+    "Das heißt Fronarbeit, die Arbeit, die Leibeigene leisten mussten.",
+    [
+     "Das Stück hieß R.U.R., Rossum's Universal Robots.",
+     "Das Stück hieß R U R, Rossums Universal Robots."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1920",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "ein Theaterstück",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "In Josefs Atelier: ein neues Wort"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 5,
+      "items": [
+       {
+        "text": "Robota",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Fronarbeit",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "R.U.R.",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Rossum's Universal Robots",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Die Roboter rebellieren",
+   "lines": [
+    [
+     "Im Januar 1921 kam das Stück in Prag auf die Bühne.",
+     "Im Januar neunzehnhunderteinundzwanzig kam das Stück in Prag auf die Bühne."
+    ],
+    "Darin erheben sich die Roboter gegen ihre Erbauer.",
+    [
+     "1922 lief es in New York, 1923 in London.",
+     "Neunzehnhundertzweiundzwanzig lief es in New York, neunzehnhundertdreiundzwanzig in London."
+    ],
+    "Bald gab es das Stück in mehr als dreißig Sprachen."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "1921: Roboter auf der Bühne"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "New York",
+        "style": "big",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "London",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "30+",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Sprachen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Eine Feder gegen Diktatoren",
+   "lines": [
+    [
+     "1936 erschien sein Roman Der Krieg mit den Molchen.",
+     "Neunzehnhundertsechsunddreißig erschien sein Roman Der Krieg mit den Molchen."
+    ],
+    [
+     "1937 folgte Die weiße Krankheit: Seuche und Diktator.",
+     "Ein Jahr später folgte das Stück Die weiße Krankheit, über eine Seuche und einen Diktator."
+    ],
+    [
+     "Nach dem Münchner Abkommen 1938 wurde er angefeindet.",
+     "Nach dem Münchner Abkommen neunzehnhundertachtunddreißig wurde er angefeindet."
+    ],
+    [
+     "Am 25. Dezember 1938 starb er an einer Lungenentzündung.",
+     "Am fünfundzwanzigsten Dezember starb er an einer Lungenentzündung, mit nur achtundvierzig Jahren."
+    ],
+    [
+     "Im März 1939 kam die Gestapo, um ihn zu verhaften.",
+     "Im März neunzehnhundertneununddreißig kam die Gestapo, um ihn zu verhaften."
+    ],
+    "Sie wusste nicht, dass er schon tot war.",
+    [
+     "Sein Bruder Josef starb 1945 im KZ Bergen-Belsen.",
+     "Sein Bruder Josef starb neunzehnhundertfünfundvierzig im Konzentrationslager Bergen-Belsen."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1936",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Der Krieg mit den Molchen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "1937",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Die weiße Krankheit",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Prag, Herbst 1938"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "text": "1939",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "die Gestapo kam zu spät",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "Josef",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Bergen-Belsen, 1945",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Was bleibt",
+   "lines": [
+    [
+     "Heute arbeiten Roboter in Fabriken, Kliniken und im All.",
+     "Heute arbeiten Roboter in Fabriken, in Krankenhäusern und im Weltall."
+    ],
+    [
+     "Sagen wir Roboter, ist es ein Wort aus seinem Stück.",
+     "Jedes Mal, wenn wir Roboter sagen, sprechen wir ein Wort aus seinem Stück."
+    ],
+    "Wenn Maschinen all unsere Arbeit täten, was bliebe dann für uns?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Roboter",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "ein tschechisches Wort",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Wenn Maschinen all unsere Arbeit täten,",
+        "style": "head",
+        "size": 30,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "was bliebe dann für uns?",
+        "style": "head",
+        "size": 30,
+        "color": "red",
+        "at": 2
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 9. Januar erinnern wir an Karel Capek.",
+     "und am neunten Januar erinnern wir an Karel Čapek."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Capek",
+    "years": "1890 – 1938"
+   }
+  }
+ ]
+}

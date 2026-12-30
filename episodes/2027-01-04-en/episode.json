@@ -1,0 +1,433 @@
+{
+ "date": "2027-01-04",
+ "mmdd": "01.04",
+ "lang": "en",
+ "person": "Louis Braille",
+ "event": "born (1809, Coupvray, France)",
+ "title": "Louis Braille: At 15, He Gave the Blind a Way to Read | 218 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "At fifteen, he gave blind people the gift of reading.",
+    [
+     "Who changed the world today? January 4.",
+     "Who changed the world today? January fourth."
+    ],
+    [
+     "218 years ago today, on January 4, 1809,",
+     "Two hundred and eighteen years ago today, on January fourth, eighteen oh nine,"
+    ],
+    "a boy was born in Coupvray, a village east of Paris,",
+    "whose six dots would let millions read by touch:",
+    "Louis Braille."
+   ],
+   "data": {
+    "hook": "At 15, he gave the\nblind a way to read",
+    "sub": "1809  ──  2027",
+    "sub_at": 2,
+    "name": "Braille",
+    "name_years": "Louis Braille · 1809 – 1852",
+    "name_at": 5,
+    "image": "opening.png",
+    "image_shift": 0.27,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  The awl",
+   "lines": [
+    "His father was a harness-maker, with a workshop at home;",
+    "At three, Louis played with his father's sharp awl,",
+    "and it slipped and pierced his eye;",
+    "The infection spread to his other eye,",
+    "and by the age of five, he was completely blind."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "His father's harness workshop"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Age 5",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Completely blind",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  Books too heavy to hold",
+   "lines": [
+    [
+     "In 1819, at ten, he won a scholarship to a school in Paris,",
+     "In eighteen nineteen, at the age of ten, he won a scholarship to a school in Paris,"
+    ],
+    "the Royal Institute for Blind Youth;",
+    "Its books were printed with huge raised letters;",
+    "They were heavy, slow to read, and very few;",
+    "Blind students could read a little, but they could not write."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1819",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Royal Institute for Blind Youth",
+        "style": "head",
+        "size": 30,
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Huge books of raised letters"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Dots in the dark",
+   "lines": [
+    [
+     "In 1821, an army captain, Charles Barbier, visited the school;",
+     "In eighteen twenty-one, an army captain, Charles Barbier, visited the school;"
+    ],
+    "He brought night writing, raised dots for soldiers,",
+    "to read messages in the dark, without a light;",
+    "But each sign had up to twelve dots,",
+    "too big to feel with a single fingertip;",
+    "Louis, just twelve, set out to make it simpler."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Night writing for soldiers"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "12 dots",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "too big for one finger",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Age 12",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Make it simpler",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Six dots",
+   "lines": [
+    "For three years he worked at night with a stylus;",
+    [
+     "By 1824, at fifteen, his system was ready,",
+     "By eighteen twenty-four, at fifteen, his system was ready,"
+    ],
+    "just six dots, two across and three down;",
+    "One fingertip could feel a whole letter at once;",
+    [
+     "In 1829, he published his method,",
+     "In eighteen twenty-nine, he published his method,"
+    ],
+    "for writing words, and even music, with dots;"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Six dots, made at night"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "6 dots",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "2 across · 3 down",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1829",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Words and music",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  Banned",
+   "lines": [
+    [
+     "In 1840, a new director banned his dots at the school;",
+     "In eighteen forty, a new director banned his dots at the school;"
+    ],
+    "But the students kept using them in secret;",
+    [
+     "In 1844, the school finally made braille its official method;",
+     "In eighteen forty-four, the school finally made braille its official method;"
+    ],
+    "Ill with tuberculosis for many years,",
+    [
+     "he died on January 6, 1852, at just forty-three.",
+     "he died on January sixth, eighteen fifty-two, at just forty-three."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Banned",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "1840",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "1844",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Official at last",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1809 – 1852",
+        "style": "title",
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  His legacy",
+   "lines": [
+    [
+     "In 1878, a Paris congress made braille the world standard;",
+     "In eighteen seventy-eight, an international congress in Paris chose braille as the world standard;"
+    ],
+    [
+     "In 1952, he was laid to rest in the Panthéon in Paris,",
+     "In nineteen fifty-two, he was laid to rest in the Pantheon in Paris,"
+    ],
+    "but his hands stayed in his home village of Coupvray;",
+    "Today, braille is used in more than a hundred languages;",
+    "If you couldn't see, what's the first book you'd want to read?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1878",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "A world standard",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Panthéon, 1952",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "His hands stay in Coupvray",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "A book read with fingertips"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If you couldn't see, what's the",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "first book you'd want to read?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on January 4, we remember Louis Braille.",
+     "and on January fourth, we remember Louis Braille."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Braille",
+    "years": "1809 – 1852"
+   }
+  }
+ ]
+}

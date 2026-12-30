@@ -76,3 +76,4 @@
 | 2027-01-01 | Pierre de Coubertin | born (1863, Paris, France) | yes |
 | 2027-01-02 | Rudolf Clausius | born (1822, Köslin, Prussia — today Koszalin, Poland) | yes |
 | 2027-01-03 | Lucretia Mott | born (1793, Nantucket, Massachusetts) | yes |
+| 2027-01-04 | Louis Braille | born (1809, Coupvray, France) | yes |

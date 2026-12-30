@@ -82,3 +82,4 @@
 | 2027-01-07 | Galileo Galilei | descubre las lunas de Júpiter (1610, Padua, Italia) |
 | 2027-01-08 | Alfred Russel Wallace | nacimiento (1823, Usk, Gales) |
 | 2027-01-09 | Karel Čapek | nacimiento (1890, Malé Svatoňovice, Bohemia) |
+| 2027-01-10 | Thomas Paine | publicación de El sentido común (1776, Filadelfia) |

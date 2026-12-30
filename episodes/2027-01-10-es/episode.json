@@ -1,0 +1,428 @@
+{
+ "date": "2027-01-10",
+ "mmdd": "01.10",
+ "lang": "es",
+ "person": "Thomas Paine",
+ "event": "publicación de El sentido común (1776, Filadelfia)",
+ "title": "Thomas Paine: el folleto que ayudó a crear un país | Hace 251 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "¡Un folleto delgado ayudó a convencer a un país de nacer!",
+    [
+     "¿Quién cambió el mundo hoy? 10 de enero.",
+     "¿Quién cambió el mundo hoy? Diez de enero."
+    ],
+    [
+     "Hace 251 años, el 10 de enero de 1776, en Filadelfia,",
+     "Hace doscientos cincuenta y un años, el diez de enero de mil setecientos setenta y seis, en Filadelfia,"
+    ],
+    "apareció un folleto sin nombre de autor: El sentido común.",
+    [
+     "Lo escribió un inglés recién llegado: Thomas Paine.",
+     "Lo había escrito un inglés llegado hacía apenas un año: Thomas Paine."
+    ]
+   ],
+   "data": {
+    "hook": "Un folleto delgado\nque creó un país",
+    "sub": "1776  ──  2027",
+    "sub_at": 2,
+    "name": "Paine",
+    "name_years": "Thomas Paine · 1737 – 1809",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.29,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Una vida sin éxito",
+   "lines": [
+    [
+     "Nació en 1737 en Thetford, un pueblo de Inglaterra.",
+     "Nació en mil setecientos treinta y siete en Thetford, un pueblo de Inglaterra."
+    ],
+    "Su padre fabricaba corsés, y él aprendió el oficio.",
+    "Después fue recaudador de impuestos,",
+    "pero perdió el empleo, y su negocio fracasó.",
+    "A los treinta y siete años, parecía no haber logrado nada."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Thetford, un pueblo inglés"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "37",
+        "style": "huge",
+        "color": "red",
+        "size": 160
+       },
+       {
+        "text": "años, y sin éxito",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Una carta de presentación",
+   "lines": [
+    [
+     "En 1774, en Londres, conoció a Benjamin Franklin.",
+     "En mil setecientos setenta y cuatro, en Londres, conoció a Benjamín Franklin."
+    ],
+    "Franklin lo animó a ir a América y le dio una carta de presentación.",
+    "A finales de ese año llegó a Filadelfia, grave, con tifus.",
+    "Se recuperó y se hizo editor de una revista,",
+    "mientras crecía el choque con Gran Bretaña."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Franklin",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "Londres, 1774",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Filadelfia, finales de 1774"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  El sentido común",
+   "lines": [
+    "Muchos colonos todavía esperaban reconciliarse con el rey.",
+    "Paine pensaba lo contrario, y lo dijo con palabras sencillas:",
+    [
+     "era absurdo que una isla gobernara siempre un continente.",
+     "era absurdo que una isla gobernara para siempre a un continente."
+    ],
+    "Las colonias debían ser una república independiente.",
+    "Era un folleto de menos de cincuenta páginas,",
+    "y en la portada no aparecía su nombre."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "¿El rey?",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "muchos querían la paz",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Isla vs. continente",
+        "style": "huge",
+        "color": "red",
+        "size": 70
+       },
+       {
+        "text": "una idea absurda",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "< 50",
+        "style": "huge",
+        "color": "red",
+        "size": 150
+       },
+       {
+        "text": "páginas, sin autor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Un folleto en cada mano",
+   "lines": [
+    "El folleto se reimprimió una y otra vez.",
+    "Se leía en voz alta en tabernas y plazas.",
+    "Las estimaciones van de decenas de miles",
+    "a más de cien mil ejemplares vendidos.",
+    [
+     "Y en julio de 1776, las colonias declararon la independencia.",
+     "Y en julio de mil setecientos setenta y seis, las colonias declararon la independencia."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Leído en voz alta en las tabernas"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "+100 000",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "ejemplares, según algunos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Filadelfia, julio de 1776"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  El invierno más duro",
+   "lines": [
+    [
+     "En diciembre de 1776, el ejército se retiraba,",
+     "En diciembre de mil setecientos setenta y seis, el ejército se retiraba,"
+    ],
+    "y Paine marchaba con los soldados.",
+    "En el camino escribió La crisis americana.",
+    [
+     "«Estos son tiempos que prueban el alma de los hombres.»",
+     "Empezaba así: estos son los tiempos que ponen a prueba el alma de los hombres."
+    ],
+    "Washington hizo leerlo en voz alta a sus tropas.",
+    [
+     "Y el 26 de diciembre, en Trenton, el ejército logró una victoria.",
+     "Y el veintiséis de diciembre, en Trenton, el ejército logró una victoria."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Invierno de 1776: leen La crisis"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "La crisis",
+        "style": "huge",
+        "color": "red",
+        "size": 110
+       },
+       {
+        "text": "pone a prueba el alma",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Trenton",
+        "style": "huge",
+        "color": "red",
+        "size": 120
+       },
+       {
+        "text": "26 de diciembre de 1776",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Su legado",
+   "lines": [
+    [
+     "En 1791 escribió Los derechos del hombre,",
+     "En mil setecientos noventa y uno escribió Los derechos del hombre,"
+    ],
+    "y más tarde estuvo preso en París.",
+    [
+     "Murió en Nueva York el 8 de junio de 1809, casi olvidado.",
+     "Murió en Nueva York el ocho de junio de mil ochocientos nueve, casi olvidado."
+    ],
+    [
+     "Su idea sigue viva: el pueblo decide cómo se gobierna.",
+     "Pero su idea sigue viva: la gente común puede decidir cómo se gobierna."
+    ],
+    "Y nos deja una pregunta:",
+    "con un solo folleto para convencer, ¿qué escribirías tú?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1791",
+        "style": "huge",
+        "color": "red",
+        "size": 150
+       },
+       {
+        "text": "Los derechos del hombre",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "1809",
+        "style": "huge",
+        "color": "red",
+        "size": 150
+       },
+       {
+        "text": "Nueva York, casi olvidado",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Con un solo folleto para convencer,",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 5
+       },
+       {
+        "text": "¿qué escribirías tú?",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 5
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 10 de enero, recordamos a Thomas Paine.",
+     "y este diez de enero, recordamos a Thomas Paine."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Paine",
+    "years": "1737 – 1809"
+   }
+  }
+ ]
+}

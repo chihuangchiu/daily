@@ -1,0 +1,435 @@
+{
+ "date": "2027-01-09",
+ "mmdd": "01.09",
+ "lang": "pt",
+ "person": "Karel Čapek",
+ "event": "nascimento (1890, Malé Svatoňovice, Boêmia)",
+ "title": "Karel Capek: a palavra robô nasceu na peça dele | Há 137 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "A palavra robô nasceu numa peça de teatro dele!",
+    [
+     "Quem mudou o mundo hoje? 9 de janeiro.",
+     "Quem mudou o mundo hoje? Nove de janeiro."
+    ],
+    [
+     "Há 137 anos, em 9 de janeiro de 1890,",
+     "Há cento e trinta e sete anos, em nove de janeiro de mil oitocentos e noventa,"
+    ],
+    [
+     "nascia Karel Capek, numa pequena cidade da Boêmia:",
+     "nascia Karel Tchapek, numa pequena cidade da Boêmia:"
+    ],
+    "o escritor tcheco que deu ao mundo a palavra robô."
+   ],
+   "data": {
+    "hook": "A palavra robô\nnasceu na peça dele",
+    "sub": "1890  ──  2027",
+    "sub_at": 2,
+    "name": "Capek",
+    "name_years": "Karel Capek · 1890 – 1938",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.21,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  O filho do médico",
+   "lines": [
+    "A cidade ficava perto da fronteira polonesa;",
+    "o pai, Antonín, era o médico do lugar,",
+    "e visitava os doentes nas aldeias das montanhas;",
+    "Karel era o caçula de três irmãos,",
+    "e o irmão mais velho, Josef, viraria pintor."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Um médico nas colinas da Boêmia"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Karel e Josef",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "o caçula e o pintor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Os irmãos em Paris",
+   "lines": [
+    [
+     "Em 1909, foi estudar filosofia na Universidade Carolina, em Praga;",
+     "Em mil novecentos e nove, foi estudar filosofia na Universidade Carolina, em Praga;"
+    ],
+    [
+     "em 1910 e 1911, viveu em Berlim e Paris, junto com Josef;",
+     "em mil novecentos e dez e mil novecentos e onze, viveu em Berlim e em Paris, junto com Josef;"
+    ],
+    [
+     "em 1915, ele se tornou doutor em filosofia,",
+     "em mil novecentos e quinze, ele se tornou doutor em filosofia,"
+    ],
+    "e trabalhou como jornalista a vida inteira."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Paris, 1910: os dois irmãos"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "1915",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "doutor em filosofia",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Jornalista",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "a vida inteira",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Uma palavra nova",
+   "lines": [
+    [
+     "Em 1920, Karel escreveu uma peça sobre trabalhadores artificiais,",
+     "Em mil novecentos e vinte, Karel escreveu uma peça sobre trabalhadores artificiais,"
+    ],
+    "produzidos em série numa fábrica;",
+    "mas que nome dar a essas criaturas?",
+    "Foi Josef quem sugeriu: robôs;",
+    "a palavra vinha do tcheco robota, o trabalho forçado dos servos;",
+    "e a peça se chamou R.U.R., Robôs Universais de Rossum."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "No ateliê de Josef, uma palavra nova"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "robota",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "trabalho forçado",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "R.U.R.",
+        "style": "huge",
+        "color": "red",
+        "size": 130
+       },
+       {
+        "text": "1920",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Os robôs se rebelam",
+   "lines": [
+    [
+     "Em janeiro de 1921, R.U.R. estreou no Teatro Nacional de Praga;",
+     "Em janeiro de mil novecentos e vinte e um, R.U.R. estreou no Teatro Nacional de Praga;"
+    ],
+    "no palco, os robôs se revoltam contra seus criadores;",
+    "a peça correu o mundo: Nova York, Londres, Paris e Tóquio;",
+    "foi traduzida para mais de trinta línguas,",
+    "e a palavra robô entrou em quase todos os idiomas."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "1921: os robôs sobem ao palco"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Nova York · Londres",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "Paris · Tóquio",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "+30 línguas",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "a palavra robô",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Uma caneta contra ditadores",
+   "lines": [
+    [
+     "Nos anos 1930, alertou contra o fascismo:",
+     "Nos anos trinta, alertou contra o fascismo:"
+    ],
+    [
+     "em 1936, o romance A Guerra das Salamandras,",
+     "em mil novecentos e trinta e seis, o romance A Guerra das Salamandras,"
+    ],
+    [
+     "e em 1937, A Doença Branca, sobre uma peste e um ditador;",
+     "e em mil novecentos e trinta e sete, A Doença Branca, sobre uma peste e um ditador;"
+    ],
+    "foi indicado várias vezes ao Nobel de Literatura;",
+    [
+     "em dezembro de 1938, morreu de pneumonia, aos 48 anos;",
+     "em dezembro de mil novecentos e trinta e oito, morreu de pneumonia, aos quarenta e oito anos;"
+    ],
+    "meses depois, a Gestapo foi à casa dele para prendê-lo,",
+    "sem saber que ele já tinha morrido."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "Contra o fascismo",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "1936 · 1937",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "Nobel",
+        "style": "huge",
+        "color": "red",
+        "size": 130
+       },
+       {
+        "text": "várias indicações",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Praga, outono de 1938"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    "Hoje, os robôs trabalham em fábricas, hospitais e até no espaço;",
+    "e cada vez que dizemos robô, usamos a palavra da peça dele;",
+    [
+     "Karel Capek deixou um alerta: a tecnologia deve servir às pessoas.",
+     "Karel Tchapek deixou um alerta: a tecnologia deve servir às pessoas."
+    ],
+    "Se as máquinas fizessem tudo, o que sobraria para nós?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Fábricas · hospitais",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "e até o espaço",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "A tecnologia",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "deve servir às pessoas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se as máquinas fizessem tudo,",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "o que sobraria para nós?",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 9 de janeiro, lembramos de Karel Capek.",
+     "e neste nove de janeiro, lembramos de Karel Tchapek."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Karel Capek",
+    "years": "1890 – 1938"
+   }
+  }
+ ]
+}

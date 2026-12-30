@@ -81,3 +81,4 @@
 | 2027-01-06 | Samuel Morse | primeira demonstração bem-sucedida do seu telégrafo elétrico (1838, Speedwell, Morristown, Nova Jersey, EUA) |
 | 2027-01-07 | Galileu Galilei | primeira observação das luas de Júpiter (1610, Pádua, Itália) |
 | 2027-01-08 | Alfred Russel Wallace | nascimento (1823, Usk, País de Gales) |
+| 2027-01-09 | Karel Čapek | nascimento (1890, Malé Svatoňovice, Boêmia) |

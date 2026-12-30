@@ -1,0 +1,523 @@
+{
+ "date": "2027-01-08",
+ "mmdd": "01.08",
+ "lang": "de",
+ "person": "Alfred Russel Wallace",
+ "event": "Geburtstag (1823, Usk, Wales)",
+ "title": "Alfred Russel Wallace: Im Fieber fand er die Evolution",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Im Fieber erkannte er, wie die Evolution funktioniert.",
+    [
+     "Wer hat heute die Welt verändert? Der 8. Januar.",
+     "Wer hat heute die Welt verändert? Der achte Januar."
+    ],
+    [
+     "Am 8. Januar 1823 wurde in Usk, in Wales,",
+     "Am achten Januar achtzehnhundertdreiundzwanzig wurde in Usk, in Wales,"
+    ],
+    "Alfred Russel Wallace geboren."
+   ],
+   "data": {
+    "hook": "Im Fieber entdeckt:\nwie Evolution wirkt",
+    "sub": "1823  ──  2027",
+    "sub_at": 2,
+    "name": "Wallace",
+    "name_years": "Alfred Russel Wallace · 1823 – 1913",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.3,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Der junge Landvermesser",
+   "lines": [
+    "Schon als Junge musste er die Schule verlassen.",
+    "Bei seinem Bruder William lernte er, Land zu vermessen.",
+    [
+     "1844 wurde er Lehrer an einer Schule in Leicester.",
+     "Achtzehnhundertvierundvierzig wurde er Lehrer an einer Schule in Leicester."
+    ],
+    "Dort traf er Henry Walter Bates, einen jungen Käfersammler."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Usk",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Wales",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Junger Landvermesser in Wales"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Bates",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "ein junger Käfersammler",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Vier Jahre am Amazonas",
+   "lines": [
+    [
+     "1848 segelten die beiden nach Brasilien, an den Amazonas.",
+     "Achtzehnhundertachtundvierzig segelten die beiden nach Brasilien, an den Amazonas."
+    ],
+    [
+     "Sie wollten Tiere sammeln und in England verkaufen.",
+     "Sie wollten Tiere und Pflanzen sammeln und in England verkaufen."
+    ],
+    "Vier Jahre lang sammelte Wallace im Regenwald."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Auf dem Amazonas, 1848"
+       },
+       {
+        "text": "Auf nach Brasilien",
+        "style": "mid"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "4 Jahre",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "im Regenwald",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Feuer auf See",
+   "lines": [
+    [
+     "Im Juli 1852 trat er mit seinen Sammlungen die Heimreise an.",
+     "Im Juli achtzehnhundertzweiundfünfzig trat er mit seinen Sammlungen die Heimreise an."
+    ],
+    [
+     "Am 6. August fing sein Schiff mitten im Atlantik Feuer.",
+     "Am sechsten August fing sein Schiff mitten im Atlantik Feuer und sank."
+    ],
+    "Fast alle Präparate und die meisten Notizen gingen verloren.",
+    [
+     "Zehn Tage trieb er in undichten Rettungsbooten,",
+     "Zehn Tage lang trieb er in undichten Rettungsbooten,"
+    ],
+    "bis ein Schiff ihn rettete.",
+    "Doch zwei Jahre später brach er wieder auf."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Feuer auf See, 1852"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "Verloren",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Präparate und Notizen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "10 Tage",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "im Rettungsboot",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Neustart",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "zwei Jahre später",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Der Malaiische Archipel",
+   "lines": [
+    [
+     "Im April 1854 erreichte er Singapur.",
+     "Im April achtzehnhundertvierundfünfzig erreichte er Singapur."
+    ],
+    "Rund acht Jahre lang erforschte er den Malaiischen Archipel.",
+    [
+     "Er reiste mehr als 22.000 Kilometer",
+     "Er reiste mehr als zweiundzwanzigtausend Kilometer"
+    ],
+    [
+     "und sammelte über 125.000 Präparate.",
+     "und sammelte über hundertfünfundzwanzigtausend Präparate."
+    ],
+    [
+     "Zwischen Bali und Lombok entdeckte er eine Grenze:",
+     "Zwischen den Nachbarinseln Bali und Lombok entdeckte er eine Grenze:"
+    ],
+    "Im Westen leben asiatische Tiere, im Osten australische.",
+    "Heute heißt sie die Wallace-Linie."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1854",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Singapur",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Regenwald im Malaiischen Archipel"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "125.660",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Präparate",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Wallace-Linie",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "zwischen Bali und Lombok",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Ein Brief an Darwin",
+   "lines": [
+    [
+     "Im Februar 1858 lag er auf Ternate im Malariafieber.",
+     "Im Februar achtzehnhundertachtundfünfzig lag er auf Ternate im Malariafieber."
+    ],
+    "In diesen Fiebertagen kam ihm die Idee der natürlichen Auslese.",
+    "Er schrieb einen Aufsatz und schickte ihn an Charles Darwin.",
+    "Darwin arbeitete seit Jahren still an derselben Idee.",
+    "Im Juli stellte man beide Arbeiten gemeinsam in London vor,",
+    "und Wallace, weit weg auf seinen Inseln, wusste nichts davon.",
+    [
+     "Ein Jahr später: Darwins Buch über die Entstehung der Arten.",
+     "Ein Jahr später erschien Darwins Buch über die Entstehung der Arten."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1858",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Fieber auf Ternate",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "Natürliche",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Auslese",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Darwin",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "ein Brief aus Ternate",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 6,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Linnean Society, London, 1858"
+       }
+      ]
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "1859",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Die Entstehung der Arten",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Was bleibt",
+   "lines": [
+    [
+     "1908 erhielt er den britischen Verdienstorden.",
+     "Neunzehnhundertacht erhielt er den britischen Verdienstorden."
+    ],
+    [
+     "Er starb 1913, mit neunzig Jahren.",
+     "Er starb neunzehnhundertdreizehn, mit neunzig Jahren."
+    ],
+    "Die Wallace-Linie trägt bis heute seinen Namen.",
+    "Wenn du alles verloren hast, würdest du wieder aufbrechen?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1908",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Order of Merit",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "1913",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "mit 90 Jahren",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Wenn du alles verloren hast,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "würdest du wieder aufbrechen?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 8. Januar erinnern wir an Alfred Russel Wallace.",
+     "und am achten Januar erinnern wir an Alfred Russel Wallace."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Wallace",
+    "years": "1823 – 1913"
+   }
+  }
+ ]
+}

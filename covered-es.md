@@ -77,3 +77,4 @@
 | 2027-01-02 | Rudolf Clausius | nacimiento (1822, Köslin, Prusia) — segunda ley de la termodinámica, entropía |
 | 2027-01-03 | Lucretia Mott | nacimiento (1793, Nantucket, Massachusetts) — abolicionista y pionera de los derechos de la mujer |
 | 2027-01-04 | Louis Braille | nacimiento (1809, Coupvray, Francia) |
+| 2027-01-05 | George Washington Carver | muerte (1943, Tuskegee, Alabama) |

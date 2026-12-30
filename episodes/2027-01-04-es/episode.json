@@ -1,0 +1,426 @@
+{
+ "date": "2027-01-04",
+ "mmdd": "01.04",
+ "lang": "es",
+ "person": "Louis Braille",
+ "event": "nacimiento (1809, Coupvray, Francia)",
+ "title": "Louis Braille: a los 15 años abrió los libros a los ciegos | Hace 218 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "A los quince años, abrió los libros a los ciegos.",
+    [
+     "¿Quién cambió el mundo hoy? 4 de enero.",
+     "¿Quién cambió el mundo hoy? Cuatro de enero."
+    ],
+    [
+     "Hace 218 años, el 4 de enero de 1809, en Coupvray, Francia,",
+     "Hace doscientos dieciocho años, el cuatro de enero de mil ochocientos nueve, en Coupvray, Francia,"
+    ],
+    [
+     "nació Louis Braille: seis puntos que cambiaron millones de vidas.",
+     "nació Louis Braille, cuyos seis puntos cambiaron millones de vidas."
+    ]
+   ],
+   "data": {
+    "hook": "A los 15 años\nabrió los libros",
+    "sub": "1809  ──  2027",
+    "sub_at": 2,
+    "name": "Braille",
+    "name_years": "Louis Braille · 1809 – 1852",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.27,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  La lezna",
+   "lines": [
+    [
+     "Su padre fabricaba arneses en un taller de su propia casa.",
+     "Su padre fabricaba arneses en un taller de su propia casa."
+    ],
+    [
+     "A los tres años, Louis jugaba con una lezna de su padre,",
+     "A los tres años, Louis jugaba con una lezna,"
+    ],
+    "y la punta se le resbaló y le hirió un ojo.",
+    [
+     "La infección pasó al otro ojo, y a los cinco años ya era ciego.",
+     "La infección pasó al otro ojo, y a los cinco años ya era ciego."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "El taller de arneses de su padre"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "A los 5 años",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "completamente ciego",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Libros enormes",
+   "lines": [
+    [
+     "En 1819, con diez años, ganó una beca para estudiar en París,",
+     "En mil ochocientos diecinueve, con diez años, ganó una beca para estudiar en París,"
+    ],
+    [
+     "en el Real Instituto de Jóvenes Ciegos: era el alumno más joven.",
+     "en el Real Instituto de Jóvenes Ciegos. Era el alumno más joven."
+    ],
+    [
+     "Sus libros tenían letras normales en relieve, enormes y pesadas.",
+     "Pero sus libros tenían letras normales en relieve, enormes y pesadas."
+    ],
+    [
+     "Leer era lento, había pocos libros, y escribir era imposible.",
+     "Leer era lentísimo, había muy pocos libros, y escribir así era imposible."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Enormes libros de letras en relieve"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Letras en relieve",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "lentas y pesadas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Puntos en la oscuridad",
+   "lines": [
+    [
+     "En 1821, el capitán Charles Barbier visitó la escuela",
+     "En mil ochocientos veintiuno, el capitán Charles Barbier visitó la escuela"
+    ],
+    [
+     "con su escritura nocturna: puntos en relieve para los soldados.",
+     "con su escritura nocturna, puntos en relieve para leer sin luz."
+    ],
+    [
+     "Pero cada signo usaba doce puntos, demasiado para un dedo.",
+     "Pero cada signo usaba doce puntos, demasiado para un dedo."
+    ],
+    [
+     "Louis, con solo doce años, decidió hacerlo más simple.",
+     "Louis, con solo doce años, decidió hacerlo más simple."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Escritura nocturna para soldados"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "12 puntos",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "demasiado para un dedo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Seis puntos",
+   "lines": [
+    [
+     "Trabajó durante años, muchas veces de noche, con un punzón.",
+     "Trabajó durante años, muchas veces de noche, con un punzón."
+    ],
+    [
+     "En 1824, a los quince años, su sistema estaba listo:",
+     "En mil ochocientos veinticuatro, a los quince años, su sistema estaba listo."
+    ],
+    [
+     "seis puntos, en dos columnas de tres.",
+     "Solo seis puntos, en dos columnas de tres,"
+    ],
+    [
+     "Con una sola yema del dedo, se sentía una letra entera.",
+     "y con una sola yema del dedo se podía sentir una letra entera."
+    ],
+    [
+     "En 1829 publicó su método para palabras y también para música,",
+     "En mil ochocientos veintinueve publicó su método para palabras y también para música,"
+    ],
+    [
+     "y más tarde se quedó en la escuela como profesor.",
+     "y más tarde se quedó en la escuela como profesor."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Seis puntos, hechos de noche"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "6 puntos",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "una letra, un dedo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1829",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "palabras y música",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Prohibido",
+   "lines": [
+    [
+     "Pero en 1840, un nuevo director prohibió su sistema en la escuela.",
+     "Pero en mil ochocientos cuarenta, un nuevo director prohibió su sistema en la escuela."
+    ],
+    "Los alumnos siguieron usándolo en secreto, porque funcionaba.",
+    [
+     "En 1844, la escuela por fin lo adoptó como método oficial.",
+     "En mil ochocientos cuarenta y cuatro, la escuela por fin lo adoptó como método oficial."
+    ],
+    [
+     "Enfermo de tuberculosis, murió el 6 de enero de 1852, a los 43 años.",
+     "Enfermo de tuberculosis, murió el seis de enero de mil ochocientos cincuenta y dos, a los cuarenta y tres años."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Prohibido",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "pero usado en secreto",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1844",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "método oficial",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Su legado",
+   "lines": [
+    [
+     "En 1878, un congreso en París lo eligió como estándar mundial.",
+     "En mil ochocientos setenta y ocho, un congreso internacional en París lo eligió como estándar mundial."
+    ],
+    [
+     "En 1952, sus restos fueron llevados al Panteón de París,",
+     "En mil novecientos cincuenta y dos, sus restos fueron llevados al Panteón de París,"
+    ],
+    "pero sus manos quedaron en su pueblo, Coupvray.",
+    [
+     "Hoy el braille se usa en más de cien idiomas.",
+     "Hoy el braille se lee en más de cien idiomas."
+    ],
+    "Si no pudieras ver, ¿qué libro leerías primero?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Un libro que se lee con los dedos"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Panteón",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "sus manos, en Coupvray",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si no pudieras ver,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "¿qué libro leerías primero?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 4 de enero, recordamos a Louis Braille.",
+     "y este cuatro de enero, recordamos a Louis Braille."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Braille",
+    "years": "1809 – 1852"
+   }
+  }
+ ]
+}

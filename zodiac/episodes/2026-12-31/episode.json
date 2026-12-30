@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-31",
+ "weather": {
+  "city": "台北",
+  "summary": "白天晴時多雲，17至22度，晚上轉雨降溫，降雨機率百分之八十，元旦冷氣團報到"
+ },
+ "sky": "月亮在天秤座，太陽水星在摩羯座，和處女座的火星三分相",
+ "opening": "大家週四早安，我是卡卡夫人！今天是跨年夜，晚上會下雨轉涼，出門倒數記得帶傘加外套。你的新年願望是什麼？留言跟我說！今天月亮在天秤座，十二星座運勢，從第十二名倒數！",
+ "open_scene": "桌上擺著一個閃著金光的小沙漏，雙手輕放在兩旁，說到跨年時親切地微笑",
+ "outfit": "酒紅色高領針織毛衣，戴金色小星星項鍊，不戴帽子",
+ "signs": [
+  {"rank": 12, "key": "cancer", "love": 2, "work": 1, "money": 2, "color": "奶油黃", "hex": "#f6e3a1", "num": "6",
+   "tip": "情緒容易起伏，給自己安靜時間。", "say": "留點時間，給自己。"},
+  {"rank": 11, "key": "aries", "love": 1, "work": 2, "money": 2, "color": "珊瑚紅", "hex": "#ff6f61", "num": "3",
+   "tip": "跟人意見不同，退一步更好談。", "say": "退一步，更好談。"},
+  {"rank": 10, "key": "taurus", "love": 2, "work": 3, "money": 2, "color": "森林綠", "hex": "#2e7d4f", "num": "16",
+   "tip": "年底雜事多，先完成最重要的。", "say": "先挑重點，再動手。"},
+  {"rank": 9, "key": "capricorn", "love": 2, "work": 4, "money": 2, "color": "咖啡色", "hex": "#6f4e37", "num": "4",
+   "tip": "回顧這一年，給自己一點掌聲！", "say": "回顧一年，拍拍手！"},
+  {"rank": 8, "key": "sagittarius", "love": 3, "work": 3, "money": 4, "color": "葡萄紫", "hex": "#6a3d9a", "num": "11",
+   "tip": "跨年行程多，交通時間抓寬鬆。", "say": "行程抓鬆，別趕路。"},
+  {"rank": 7, "key": "pisces", "love": 4, "work": 3, "money": 3, "color": "海水藍", "hex": "#3fa7d6", "num": "7",
+   "tip": "溫柔特別迷人，說句謝謝暖人心。", "say": "說聲謝謝，暖人心。"},
+  {"rank": 6, "key": "aquarius", "love": 3, "work": 4, "money": 3, "color": "天空藍", "hex": "#6ec6ff", "num": "22",
+   "tip": "創意滿滿，新年願望寫下來！", "say": "新年願望，寫下來！"},
+  {"rank": 5, "key": "leo", "love": 3, "work": 4, "money": 4, "color": "橘紅色", "hex": "#ff5a36", "num": "1",
+   "tip": "人氣正旺，跨年聚會當焦點！", "say": "聚會裡，你最亮眼！"},
+  {"rank": 4, "key": "virgo", "love": 4, "work": 5, "money": 4, "color": "米白色", "hex": "#f2ead8", "num": "25",
+   "tip": "效率超高，年底收尾一次到位！", "say": "收尾工作，一次到位！"},
+  {"rank": 3, "key": "scorpio", "love": 5, "work": 4, "money": 4, "color": "酒紅色", "hex": "#8b1e3f", "num": "13",
+   "tip": "金星在本座，跨年夜桃花朵朵開！", "say": "桃花朵朵，開不停！"},
+  {"rank": 2, "key": "libra", "love": 5, "work": 4, "money": 5, "color": "玫瑰粉", "hex": "#f4a6b8", "num": "26",
+   "tip": "月亮仍在本座，好運一路連連！", "say": "好運連連，心想事成！"},
+  {"rank": 1, "key": "gemini", "love": 5, "work": 5, "money": 5, "color": "香檳金", "hex": "#e8c77a", "num": "31",
+   "tip": "好運全面開花，跨年許願最靈驗！", "say": "許個願，最靈驗！"}
+ ],
+ "bonus": [
+  {
+   "chip": "今日開運飲品",
+   "title": "棉花糖熱可可",
+   "lines": ["月亮在天秤，甜蜜飲品加分", "跨年夜轉涼，暖手又暖心"],
+   "say": "最後是卡卡夫人的開運推薦！跨年夜轉涼，來杯棉花糖熱可可，暖手又暖心！",
+   "img_prompt": "a big cozy ceramic mug of hot cocoa topped with fluffy pink and white marshmallows and a light dusting of cocoa powder, a little steam curling up, a small plate of star-shaped cookies and a knitted coaster beside it, on a wooden table by a window showing a softly glowing night city skyline with tiny distant fireworks. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  },
+  {
+   "chip": "今日開運穿搭",
+   "title": "金色亮點配大衣",
+   "lines": ["月亮在天秤，閃亮配件加分", "晚上轉冷，外套圍巾帶著"],
+   "say": "今日開運穿搭，金色亮點配大衣！跨年夜閃亮登場，晚上轉冷別忘了保暖！",
+   "img_prompt": "a festive yet warm winter outfit flat lay on a soft royal blue velvet surface: a neatly folded camel wool coat, a cream knitted scarf, a pair of sparkling gold star earrings, a small gold sequin clutch bag and a pair of black ankle boots, with a few tiny gold confetti stars scattered around. Square illustration for a horoscope video card. Cute, friendly modern 2D illustration with soft cel shading, crisp clean outlines, rich jewel tones (royal blue, purple, teal, gold), cozy mood, a few tiny sparkles. No people, no text, no letters, no logos."
+  }
+ ]
+}

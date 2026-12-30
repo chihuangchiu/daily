@@ -1,0 +1,423 @@
+{
+ "date": "2027-01-05",
+ "mmdd": "01.05",
+ "lang": "en",
+ "person": "George Washington Carver",
+ "event": "died (1943, Tuskegee, Alabama)",
+ "title": "George Washington Carver: 300 Uses for the Peanut | 84 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "He found more than 300 uses for the peanut.",
+    [
+     "Who changed the world today? January 5.",
+     "Who changed the world today? January fifth."
+    ],
+    [
+     "84 years ago today, on January 5, 1943,",
+     "Eighty-four years ago today, on January fifth, nineteen forty-three,"
+    ],
+    "a scientist died at Tuskegee, Alabama,",
+    "who taught the South to save its soil:",
+    "George Washington Carver."
+   ],
+   "data": {
+    "hook": "300 uses for\nthe humble peanut",
+    "sub": "c.1864  ──  1943",
+    "sub_at": 2,
+    "name": "Carver",
+    "name_years": "George Washington Carver · c.1864 – 1943",
+    "name_at": 5,
+    "image": "opening.png",
+    "image_shift": 0.29,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  Traded for a horse",
+   "lines": [
+    [
+     "He was born into slavery around 1864,",
+     "He was born into slavery around eighteen sixty-four,"
+    ],
+    "on a farm in Diamond, Missouri;",
+    "As a baby, he was kidnapped with his mother by raiders;",
+    "His owner traded a horse to get him back,",
+    "but his mother was never found;",
+    "Moses and Susan Carver raised him, and he grew up loving plants."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A small farm in Missouri"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1 horse",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "traded to bring him back",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "A love of plants",
+        "style": "title",
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  Turned away",
+   "lines": [
+    "At about eleven, he left home for a school for Black children;",
+    "A college in Kansas accepted him,",
+    "then turned him away when he arrived, because he was Black;",
+    [
+     "He studied art and piano at Simpson, then turned to plants;",
+     "He studied art and piano at Simpson College, then turned to plants;"
+    ],
+    [
+     "At Iowa State, he earned a degree in 1894,",
+     "At Iowa State, he earned a degree in eighteen ninety-four,"
+    ],
+    [
+     "and a master's in agriculture in 1896.",
+     "and a master's degree in agriculture in eighteen ninety-six."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Rejected",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "because he was Black",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "A greenhouse at Iowa State"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Iowa State",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Degrees in 1894 and 1896",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Tired soil",
+   "lines": [
+    "That year, Booker T. Washington invited him to Tuskegee Institute;",
+    "Year after year of cotton had worn out the Southern soil;",
+    "Carver taught farmers to rotate their crops,",
+    [
+     "planting peanuts, sweet potatoes and soybeans;",
+     "planting peanuts, sweet potatoes and soybeans, which feed the earth;"
+    ],
+    "The soil came back to life, and cotton harvests grew."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Tuskegee",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "1896",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Worn-out cotton land and peanut rows"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Crop rotation",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "Nitrogen back in the soil",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  A school on wheels",
+   "lines": [
+    "But poor farmers could not come to school;",
+    [
+     "So in May 1906, Tuskegee sent the school to them:",
+     "So in May nineteen oh six, Tuskegee sent the school to them:"
+    ],
+    "a horse-drawn wagon full of tools, seeds and lessons;",
+    "rolling from farm to farm, teaching families to grow more."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1906",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "A school on wheels",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "The 1906 school on wheels"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  The Peanut Man",
+   "lines": [
+    "Now farmers had more peanuts than they could sell;",
+    "So Carver found more than three hundred uses for the peanut,",
+    "from milk and flour to ink and paint;",
+    [
+     "On January 21, 1921, he spoke before Congress,",
+     "On January twenty-first, nineteen twenty-one, he spoke before Congress,"
+    ],
+    "and won the lawmakers over;",
+    "He became known as the Peanut Man."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "300+",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "uses for the peanut",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Before Congress, 1921"
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "The Peanut Man",
+        "style": "title",
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  His legacy",
+   "lines": [
+    "He worked at Tuskegee for forty-seven years;",
+    "He was buried at Tuskegee, next to Booker T. Washington;",
+    [
+     "In July 1943, Roosevelt made his birthplace a national monument,",
+     "In July nineteen forty-three, President Roosevelt made his birthplace a national monument,"
+    ],
+    "the first ever to honor a Black American;",
+    "What ordinary thing around you might hide a hundred uses?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "47 years",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "at Tuskegee",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "1943",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "A national monument",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "What ordinary thing around you",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "might hide a hundred uses?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on January 5, we remember George Washington Carver.",
+     "and on January fifth, we remember George Washington Carver."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Carver",
+    "years": "c.1864 – 1943"
+   }
+  }
+ ]
+}

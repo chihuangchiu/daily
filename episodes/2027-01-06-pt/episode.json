@@ -1,0 +1,427 @@
+{
+ "date": "2027-01-06",
+ "mmdd": "01.06",
+ "lang": "pt",
+ "person": "Samuel Morse",
+ "event": "primeira demonstração bem-sucedida do seu telégrafo elétrico (1838, Speedwell, Morristown, Nova Jersey, EUA)",
+ "title": "Samuel Morse: o pintor que fez as mensagens voarem | Há 189 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Um pintor fez as mensagens correrem mais que cavalos e navios!",
+    [
+     "Quem mudou o mundo hoje? 6 de janeiro.",
+     "Quem mudou o mundo hoje? Seis de janeiro."
+    ],
+    [
+     "Há 189 anos, em 6 de janeiro de 1838,",
+     "Há cento e oitenta e nove anos, em seis de janeiro de mil oitocentos e trinta e oito,"
+    ],
+    "numa fábrica de ferro de Nova Jersey, Samuel Morse",
+    "fez o seu telégrafo elétrico funcionar pela primeira vez."
+   ],
+   "data": {
+    "hook": "Mais rápido que\ncavalos e navios",
+    "sub": "1838  ──  2027",
+    "sub_at": 2,
+    "name": "Morse",
+    "name_years": "Samuel F. B. Morse · 1791 – 1872",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.34,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  O pintor",
+   "lines": [
+    [
+     "Nascido em 1791, Morse estudou em Yale",
+     "Nascido em mil setecentos e noventa e um, em Massachusetts, Morse estudou em Yale"
+    ],
+    "e pintura em Londres, e virou um retratista de sucesso;",
+    [
+     "em 1825, estava em Washington pintando o herói Lafayette.",
+     "em mil oitocentos e vinte e cinco, estava em Washington pintando o herói Lafayette."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1791",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Charlestown, Massachusetts",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Morse, o retratista"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Uma carta lenta demais",
+   "lines": [
+    "Enquanto ele pintava, sua esposa Lucretia morreu em New Haven;",
+    [
+     "a notícia veio numa carta lenta: ela já estava enterrada;",
+     "a notícia veio numa carta lenta, e quando ele chegou, ela já estava enterrada;"
+    ],
+    [
+     "sete anos depois, em 1832, num navio voltando da Europa,",
+     "sete anos depois, em mil oitocentos e trinta e dois, num navio voltando da Europa,"
+    ],
+    "ouviu falar do eletroímã e pensou: mandar mensagens por um fio."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Dias",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "para uma carta chegar",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Voltando da Europa, 1832"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  O inverno na fábrica",
+   "lines": [
+    "Professor em Nova York, Morse tinha pouco dinheiro;",
+    [
+     "em 1837, o jovem Alfred Vail viu o aparelho e quis ajudar;",
+     "em mil oitocentos e trinta e sete, o jovem Alfred Vail viu o aparelho e quis ajudar;"
+    ],
+    "a família dele tinha uma fábrica de ferro em Speedwell;",
+    [
+     "em 6 de janeiro de 1838, uns três quilômetros de fio",
+     "em seis de janeiro de mil oitocentos e trinta e oito, uns três quilômetros de fio"
+    ],
+    "davam voltas pela fábrica; o pai de Alfred escreveu:",
+    "quem espera com paciência não perde nada;",
+    "Alfred enviou, e na outra ponta, Morse leu a frase!"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Alfred Vail",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "o jovem parceiro",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Fábrica de ferro Speedwell"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "3 km",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "de fio pela fábrica",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 6
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "Chegou!",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "a primeira mensagem",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Pontos e traços",
+   "lines": [
+    "Com Vail, ele criou um código de pontos e traços;",
+    "em fevereiro, mostrou o aparelho ao presidente Van Buren,",
+    "mas o Congresso hesitou durante anos;",
+    [
+     "só em 1843 aprovou trinta mil dólares",
+     "só em mil oitocentos e quarenta e três aprovou trinta mil dólares"
+    ],
+    "para uma linha de teste até Baltimore."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Um código de pontos e traços"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1843",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "US$ 30.000 para o teste",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Que obra fez Deus",
+   "lines": [
+    [
+     "Em 24 de maio de 1844, no Capitólio, em Washington,",
+     "Em vinte e quatro de maio de mil oitocentos e quarenta e quatro, no Capitólio, em Washington,"
+    ],
+    "Morse bateu uma frase da Bíblia:",
+    "Que obra fez Deus!",
+    [
+     "Em Baltimore, a 60 km, Vail recebeu e respondeu.",
+     "Em Baltimore, a sessenta quilômetros, Vail recebeu e respondeu."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "24 de maio",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "de 1844",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Que obra fez Deus!",
+        "style": "big",
+        "color": "red"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "60 km",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "até Baltimore",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    "Logo, as linhas de telégrafo seguiram as ferrovias pelo país,",
+    "e ainda em vida, ele viu um cabo submarino chegar à Europa;",
+    [
+     "Morse morreu em Nova York em 1872, aos oitenta anos;",
+     "Morse morreu em Nova York em mil oitocentos e setenta e dois, aos oitenta anos;"
+    ],
+    [
+     "e até hoje, o SOS se escreve com pontos e traços.",
+     "e até hoje, o pedido de socorro SOS se escreve com pontos e traços."
+    ],
+    "Se uma mensagem chegasse num instante, a quem você contaria?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Linhas de telégrafo pelo país"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1872",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Nova York, aos 80 anos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "SOS",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "· · ·  – – –  · · ·",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se uma mensagem chegasse num instante,",
+        "style": "head",
+        "size": 26,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "a quem você contaria?",
+        "style": "head",
+        "size": 26,
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 6 de janeiro, lembramos de Samuel Morse.",
+     "e neste seis de janeiro, lembramos de Samuel Morse."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Samuel Morse",
+    "years": "1791 – 1872"
+   }
+  }
+ ]
+}

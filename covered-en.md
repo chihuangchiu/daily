@@ -81,3 +81,4 @@
 | 2027-01-06 | Samuel Morse | first successful demonstration of his electric telegraph (1838, Speedwell Ironworks, Morristown, New Jersey) | yes |
 | 2027-01-07 | Galileo Galilei | first saw the moons of Jupiter (1610, Padua, Italy) | yes |
 | 2027-01-08 | Alfred Russel Wallace | born (1823, Usk, Wales) | yes |
+| 2027-01-09 | Karel Čapek | born (1890, Malé Svatoňovice, Bohemia) | yes |

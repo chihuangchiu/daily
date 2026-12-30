@@ -1,0 +1,429 @@
+{
+ "date": "2027-01-09",
+ "mmdd": "01.09",
+ "lang": "en",
+ "person": "Karel Čapek",
+ "event": "born (1890, Malé Svatoňovice, Bohemia)",
+ "title": "Karel Čapek: The Play That Gave Us the Word Robot | 137 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "The word robot was born in his play.",
+    [
+     "Who changed the world today? January 9.",
+     "Who changed the world today? January ninth."
+    ],
+    [
+     "137 years ago today, on January 9, 1890,",
+     "A hundred and thirty-seven years ago today, on January ninth, eighteen ninety,"
+    ],
+    "a boy was born in a small town in the hills of Bohemia.",
+    [
+     "His name was Karel Capek.",
+     "His name was Karel Chapek."
+    ]
+   ],
+   "data": {
+    "hook": "The word robot was\nborn in his play",
+    "sub": "1890  ──  1938",
+    "sub_at": 2,
+    "name": "Capek",
+    "name_years": "Karel Capek · 1890 – 1938",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.21,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  The doctor's son",
+   "lines": [
+    "His hometown sat near today's border with Poland;",
+    [
+     "His father, the local doctor, visited mountain villages;",
+     "His father was the local doctor, who rode out to mountain villages to see patients;"
+    ],
+    [
+     "Big brother Josef was a painter, his lifelong friend.",
+     "His big brother Josef was a painter, and the two stayed close all their lives."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A country doctor in the Bohemian hills"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Josef & Karel",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "Brothers for life",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  Brothers in Paris",
+   "lines": [
+    "Karel studied philosophy at Charles University;",
+    [
+     "In 1910, he and Josef traveled to Berlin and Paris;",
+     "In nineteen ten, he and Josef traveled to Berlin and Paris;"
+    ],
+    "The brothers wrote their first stories together;",
+    [
+     "In 1915 he earned his doctorate, then became a journalist.",
+     "In nineteen fifteen Karel earned his doctorate, and then became a newspaper journalist."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Paris, 1910: the two brothers"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1915",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Doctor, then journalist",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  A new word",
+   "lines": [
+    [
+     "Karel was writing a play about factory-made workers;",
+     "Karel was writing a play about artificial workers made in a factory;"
+    ],
+    "But what should he call them?",
+    "His brother Josef suggested one word: robots;",
+    "It came from the Czech word robota, the forced labor of serfs;",
+    [
+     "In 1920, the play was published: R.U.R., Rossum's Universal Robots.",
+     "In nineteen twenty, the play was published: R U R, Rossum's Universal Robots."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "In Josef's studio, a new word"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "ROBOTA",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "forced labor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "R.U.R.",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Rossum's Universal Robots",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  The robots rebel",
+   "lines": [
+    [
+     "In January 1921, the play opened at the National Theatre in Prague;",
+     "In January nineteen twenty-one, the play opened at the National Theatre in Prague;"
+    ],
+    "On stage, the robots work without rest,",
+    "until one day they rise up against the humans who made them;",
+    [
+     "Within three years it reached New York, London, Paris and Tokyo,",
+     "Within three years it reached New York, London, Paris and Tokyo,"
+    ],
+    "and soon it was translated into more than thirty languages,",
+    "and the word robot entered every one of them."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "1921: robots take the stage"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "New York · London · Tokyo",
+        "style": "head",
+        "color": "red"
+       },
+       {
+        "text": "1922 – 1924",
+        "style": "title",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "30+",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "languages",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  A pen against dictators",
+   "lines": [
+    [
+     "In 1936 he wrote War with the Newts,",
+     "In nineteen thirty-six he wrote War with the Newts,"
+    ],
+    [
+     "and in 1937 The White Disease, a warning against dictators;",
+     "and in nineteen thirty-seven The White Disease, a warning against dictators;"
+    ],
+    [
+     "After Munich in 1938, he was attacked and threatened,",
+     "After the Munich Agreement in nineteen thirty-eight, he was attacked and threatened,"
+    ],
+    [
+     "on Christmas Day 1938, he died of pneumonia, at 48;",
+     "and on Christmas Day, nineteen thirty-eight, he died of pneumonia, at just forty-eight;"
+    ],
+    [
+     "Months later, the Gestapo came to arrest him: he was gone.",
+     "A few months later, the Gestapo came to arrest him. He was already gone."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1936 · 1937",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Warnings against fascism",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Prague, autumn 1938"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1939",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Too late to arrest him",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  His legacy",
+   "lines": [
+    "Today, robots build cars, help surgeons and explore Mars;",
+    "Every time we say robot, we use the word from his play;",
+    "And his warning still stands: machines should serve people;",
+    "If machines could do all our work, what would be left for us?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "ROBOT",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "a word from 1920",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Machines should",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "serve people",
+        "style": "title",
+        "color": "red",
+        "delay": 0.3
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If machines could do all our work,",
+        "style": "head",
+        "color": "red",
+        "size": 30,
+        "at": 3
+       },
+       {
+        "text": "what would be left for us?",
+        "style": "head",
+        "color": "red",
+        "size": 30,
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on January 9, we remember Karel Capek.",
+     "and on January ninth, we remember Karel Chapek."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Capek",
+    "years": "1890 – 1938"
+   }
+  }
+ ]
+}

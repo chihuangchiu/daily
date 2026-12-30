@@ -1,0 +1,426 @@
+{
+ "date": "2027-01-06",
+ "mmdd": "01.06",
+ "lang": "es",
+ "person": "Samuel Morse",
+ "event": "primera demostración de su telégrafo (1838, Speedwell, Morristown, Nueva Jersey)",
+ "title": "Samuel Morse: el pintor que hizo volar los mensajes | Hace 189 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "¡Un pintor hizo correr los mensajes más que los caballos!",
+    [
+     "¿Quién cambió el mundo hoy? 6 de enero.",
+     "¿Quién cambió el mundo hoy? Seis de enero."
+    ],
+    [
+     "Hace 189 años, el 6 de enero de 1838, en Nueva Jersey,",
+     "Hace ciento ochenta y nueve años, el seis de enero de mil ochocientos treinta y ocho, en Nueva Jersey,"
+    ],
+    "el telégrafo de Samuel Morse funcionó por primera vez."
+   ],
+   "data": {
+    "hook": "Un pintor que hizo\ncorrer los mensajes",
+    "sub": "1838  ──  2027",
+    "sub_at": 2,
+    "name": "Morse",
+    "name_years": "Samuel F. B. Morse · 1791 – 1872",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.34,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  El pintor",
+   "lines": [
+    [
+     "Samuel Morse nació en 1791, en Charlestown, Massachusetts.",
+     "Samuel Morse nació en mil setecientos noventa y uno, en Charlestown, Massachusetts."
+    ],
+    "Se graduó en Yale y viajó a Londres a estudiar pintura.",
+    "Fue un retratista de mucho éxito.",
+    [
+     "En 1825, en Washington, pintaba al marqués de Lafayette.",
+     "En mil ochocientos veinticinco, en Washington, pintaba al marqués de Lafayette."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Morse, el retratista"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Lafayette",
+        "style": "huge",
+        "size": 96,
+        "color": "red"
+       },
+       {
+        "text": "Washington, 1825",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Una carta lenta",
+   "lines": [
+    "Entonces llegó una carta de su padre:",
+    "su esposa, Lucretia, había muerto en New Haven.",
+    "Cuando Morse llegó a casa, ya la habían enterrado.",
+    [
+     "En 1832, volviendo de Europa en barco, oyó hablar del electroimán,",
+     "En mil ochocientos treinta y dos, en un barco que volvía de Europa, oyó hablar del electroimán,"
+    ],
+    "y tuvo una idea: enviar mensajes por un cable eléctrico."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "Una carta",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "que llegó demasiado tarde",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Rumbo a casa, 1832"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Invierno en Speedwell",
+   "lines": [
+    "Morse era profesor en Nueva York.",
+    [
+     "En 1837 conoció a un joven, Alfred Vail, que quiso ayudarle.",
+     "En mil ochocientos treinta y siete conoció a un joven, Alfred Vail, que quiso ayudarle."
+    ],
+    [
+     "Los Vail tenían una fundición, Speedwell, en Morristown.",
+     "La familia de Vail tenía una fundición, Speedwell, en Morristown."
+    ],
+    [
+     "Aquel 6 de enero, tendieron unos tres kilómetros de cable",
+     "Aquel seis de enero, tendieron unos tres kilómetros de cable"
+    ],
+    "dando vueltas alrededor del taller.",
+    "El padre de Alfred, el juez Stephen Vail, escribió:",
+    [
+     "«Quien espera con paciencia no pierde». ¡Y llegó al otro lado!",
+     "Quien espera con paciencia, no pierde. ¡Y llegó al otro lado!"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "1837",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Morse y Vail",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "3 km",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "de cable",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "La fundición Speedwell, Nueva Jersey"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Puntos y rayas",
+   "lines": [
+    "Con Vail, Morse preparó un código de señales cortas y largas:",
+    "los puntos y las rayas.",
+    [
+     "En febrero de 1838 lo mostró en Washington,",
+     "En febrero de mil ochocientos treinta y ocho lo mostró en Washington,"
+    ],
+    "ante congresistas y el presidente Martin Van Buren.",
+    [
+     "Años después, en 1843, el Congreso aprobó 30.000 dólares",
+     "Años después, en mil ochocientos cuarenta y tres, el Congreso aprobó treinta mil dólares"
+    ],
+    "para una línea de prueba entre Washington y Baltimore."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Un código de puntos y rayas"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "Van Buren",
+        "style": "huge",
+        "size": 96,
+        "color": "red"
+       },
+       {
+        "text": "el presidente lo vio",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "30.000 $",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "para la línea de prueba",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Lo que Dios ha obrado",
+   "lines": [
+    [
+     "El 24 de mayo de 1844, Morse se sentó en el Capitolio.",
+     "El veinticuatro de mayo de mil ochocientos cuarenta y cuatro, Morse se sentó en el Capitolio."
+    ],
+    "A unos sesenta kilómetros, en Baltimore, esperaba Alfred Vail.",
+    "Morse envió una frase de la Biblia: ¡Lo que Dios ha obrado!",
+    "Y Vail le devolvió el mensaje por el mismo cable."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "60 km",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "Washington – Baltimore",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "El cable que unió dos ciudades"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Su legado",
+   "lines": [
+    "Pronto, las líneas de telégrafo cruzaron todo el país,",
+    "y en vida de Morse, un cable bajo el mar llegó hasta Europa.",
+    [
+     "Morse murió en 1872, a los ochenta años.",
+     "Morse murió en mil ochocientos setenta y dos, a los ochenta años."
+    ],
+    "Hoy, los puntos y las rayas aún suenan por la radio,",
+    "y la señal de auxilio SOS se sigue enviando con ellos.",
+    "Si un mensaje llegara al instante, ¿a quién se lo dirías primero?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Bajo el mar",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "un cable hasta Europa",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "1872",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "murió a los 80 años",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "SOS",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "con puntos y rayas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "bg": {
+       "char": "？",
+       "color": "red"
+      },
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si un mensaje llegara al instante,",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 5
+       },
+       {
+        "text": "¿a quién se lo dirías primero?",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 6 de enero, recordamos a Samuel Morse.",
+     "y este seis de enero, recordamos a Samuel Morse."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Morse",
+    "years": "1791 – 1872"
+   }
+  }
+ ]
+}

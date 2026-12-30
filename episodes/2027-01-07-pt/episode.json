@@ -1,0 +1,442 @@
+{
+ "date": "2027-01-07",
+ "mmdd": "01.07",
+ "lang": "pt",
+ "person": "Galileu Galilei",
+ "event": "primeira observação das luas de Júpiter (1610, Pádua, Itália)",
+ "title": "Galileu: três estrelinhas que viraram o céu | Há 417 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Três estrelinhas viraram o céu de cabeça para baixo!",
+    [
+     "Quem mudou o mundo hoje? 7 de janeiro.",
+     "Quem mudou o mundo hoje? Sete de janeiro."
+    ],
+    [
+     "Há 417 anos, em 7 de janeiro de 1610,",
+     "Há quatrocentos e dezessete anos, em sete de janeiro de mil seiscentos e dez,"
+    ],
+    "em Pádua, Galileu Galilei apontou seu telescópio caseiro",
+    "para Júpiter, e viu algo que ninguém tinha visto."
+   ],
+   "data": {
+    "hook": "Três estrelinhas\nviraram o céu",
+    "sub": "1610  ──  2027",
+    "sub_at": 2,
+    "name": "Galileu",
+    "name_years": "Galileu Galilei · 1564 – 1642",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.27,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  O médico que virou matemático",
+   "lines": [
+    [
+     "Galileu nasceu em Pisa, em 15 de fevereiro de 1564;",
+     "Galileu nasceu em Pisa, em quinze de fevereiro de mil quinhentos e sessenta e quatro;"
+    ],
+    "o pai, um músico, o mandou estudar medicina,",
+    "mas ele se apaixonou pela matemática e largou o curso;",
+    [
+     "em 1589, virou professor em Pisa,",
+     "em mil quinhentos e oitenta e nove, virou professor em Pisa,"
+    ],
+    [
+     "e em 1592 foi para Pádua, onde ficou dezoito anos.",
+     "e em mil quinhentos e noventa e dois foi para Pádua, onde ficou dezoito anos."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1564",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Pisa, Itália",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Pisa no século 16"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Pádua",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "18 anos de professor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Uma luneta da Holanda",
+   "lines": [
+    [
+     "Em 1609, ele soube de uma luneta holandesa,",
+     "Em mil seiscentos e nove, ele soube de uma luneta holandesa,"
+    ],
+    "e construiu a sua própria;",
+    [
+     "em agosto, mostrou aos senadores de Veneza: 8 vezes;",
+     "em agosto, em Veneza, mostrou aos senadores um aparelho que aumentava oito vezes;"
+    ],
+    "e o prêmio veio logo:",
+    "o salário dobrou, e o cargo virou vitalício;",
+    [
+     "no fim de 1609, já tinha um telescópio de vinte aumentos,",
+     "no fim de mil seiscentos e nove, já tinha um telescópio de vinte aumentos,"
+    ],
+    "e viu montanhas e crateras na Lua, que não era perfeita."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Veneza, 1609"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Salário x2",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "cargo para a vida toda",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "20 vezes",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "o novo telescópio",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 6
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "Montanhas",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "e crateras na Lua",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Três estrelinhas",
+   "lines": [
+    [
+     "Na noite de 7 de janeiro de 1610, ele mirou Júpiter;",
+     "Na noite de sete de janeiro de mil seiscentos e dez, ele mirou Júpiter;"
+    ],
+    "ao lado do planeta, viu três estrelinhas em linha reta,",
+    "duas a leste e uma a oeste;",
+    "na noite seguinte, as três estavam a leste;",
+    "dias depois, uma tinha sumido, e logo apareceu uma quarta;",
+    "em poucos dias, ele entendeu: elas giravam em volta de Júpiter!"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Três estrelinhas perto de Júpiter"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Elas se movem!",
+        "style": "big",
+        "color": "red"
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Luas de Júpiter",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "girando em volta dele",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  O Mensageiro das Estrelas",
+   "lines": [
+    [
+     "Em março de 1610, em Veneza, ele publicou um livrinho:",
+     "Em março de mil seiscentos e dez, em Veneza, ele publicou um livrinho:"
+    ],
+    "O Mensageiro das Estrelas, com a Lua e as luas de Júpiter;",
+    "chamou as luas de Estrelas Mediceias, em honra aos Médici,",
+    [
+     "e o grão-duque Cosme II o fez matemático da corte, em Florença;",
+     "e o grão-duque Cosme Segundo o fez matemático da corte, em Florença;"
+    ],
+    "a lição era enorme: nem tudo no céu gira em volta da Terra,",
+    "e isso dava razão a Copérnico."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "O Mensageiro das Estrelas"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Florença",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "matemático da corte",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Copérnico",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "nem tudo gira em volta da Terra",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  O preço da verdade",
+   "lines": [
+    [
+     "Em 1632, publicou o seu Diálogo;",
+     "Em mil seiscentos e trinta e dois, publicou o seu livro Diálogo;"
+    ],
+    [
+     "em 1633, a Inquisição o forçou a renegar suas ideias;",
+     "em mil seiscentos e trinta e três, a Inquisição o forçou a renegar suas ideias;"
+    ],
+    "e passou o resto da vida preso em casa, em Arcetri,",
+    [
+     "e morreu em 8 de janeiro de 1642;",
+     "e morreu em oito de janeiro de mil seiscentos e quarenta e dois;"
+    ],
+    [
+     "só em 1992, um papa admitiu que a Igreja tinha errado;",
+     "só em mil novecentos e noventa e dois, um papa admitiu que a Igreja tinha errado;"
+    ],
+    "e hoje, as quatro luas se chamam luas galileanas.",
+    "Se ninguém acreditasse no que você viu, você diria mesmo assim?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Os últimos anos em Arcetri"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1642",
+        "style": "huge",
+        "color": "red",
+        "size": 140
+       },
+       {
+        "text": "Arcetri, perto de Florença",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1992",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "a Igreja admite o erro",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Luas galileanas",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "Io, Europa, Ganimedes, Calisto",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 6
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se ninguém acreditasse no que você viu,",
+        "style": "head",
+        "size": 26,
+        "color": "red",
+        "at": 6
+       },
+       {
+        "text": "você diria mesmo assim?",
+        "style": "head",
+        "size": 26,
+        "color": "red",
+        "at": 6
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 7 de janeiro, lembramos de Galileu Galilei.",
+     "e neste sete de janeiro, lembramos de Galileu Galilei."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Galileu Galilei",
+    "years": "1564 – 1642"
+   }
+  }
+ ]
+}

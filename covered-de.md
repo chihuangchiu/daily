@@ -82,3 +82,4 @@
 | 2027-01-07 | Galileo Galilei | entdeckt die Jupitermonde (1610, Padua) |
 | 2027-01-08 | Alfred Russel Wallace | Geburtstag (1823, Usk, Wales) |
 | 2027-01-09 | Karel Čapek | Geburtstag (1890, Malé Svatoňovice, Böhmen) |
+| 2027-01-10 | Thomas Paine | „Common Sense“ erscheint (1776, Philadelphia) |

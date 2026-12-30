@@ -1,0 +1,536 @@
+{
+ "date": "2027-01-10",
+ "mmdd": "01.10",
+ "lang": "de",
+ "person": "Thomas Paine",
+ "event": "„Common Sense“ erscheint (1776, Philadelphia)",
+ "title": "Thomas Paine: Ein dünnes Heft schuf ein Land",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ein dünnes Heft half, ein ganzes Land ins Leben zu rufen.",
+    [
+     "Wer hat heute die Welt verändert? Der 10. Januar.",
+     "Wer hat heute die Welt verändert? Der zehnte Januar."
+    ],
+    [
+     "10. Januar 1776, Philadelphia: Common Sense erscheint.",
+     "Am zehnten Januar siebzehnhundertsechsundsiebzig erschien in Philadelphia ein Heft: Common Sense."
+    ],
+    [
+     "Autor: Thomas Paine, Engländer, kaum ein Jahr in Amerika.",
+     "Der Autor war Thomas Paine, ein Engländer, kaum ein Jahr in Amerika."
+    ]
+   ],
+   "data": {
+    "hook": "Ein dünnes Heft\nschuf ein Land",
+    "sub": "1776  ──  2027",
+    "sub_at": 2,
+    "name": "Paine",
+    "name_years": "Thomas Paine · 1737 – 1809",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.29,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Ein Leben ohne Erfolg",
+   "lines": [
+    [
+     "Paine kam am 29. Januar 1737 im englischen Thetford zur Welt.",
+     "Paine kam am neunundzwanzigsten Januar siebzehnhundertsiebenunddreißig im englischen Thetford zur Welt."
+    ],
+    "Sein Vater fertigte Korsetts, und Thomas lernte dieses Handwerk.",
+    "Später wurde er Steuerbeamter, doch er verlor die Stelle,",
+    "und auch sein Laden scheiterte.",
+    "Mit siebenunddreißig Jahren stand er fast vor dem Nichts."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Thetford",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "England, 1737",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Thetford, eine Kleinstadt in England"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Steuerbeamter",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Stelle verloren",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "37",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "fast vor dem Nichts",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Ein Empfehlungsbrief",
+   "lines": [
+    [
+     "1774 traf er in London Benjamin Franklin.",
+     "Siebzehnhundertvierundsiebzig traf er in London Benjamin Franklin."
+    ],
+    "Franklin riet ihm, nach Amerika zu gehen.",
+    "Auf dem Schiff erkrankte Paine schwer an Fleckfieber.",
+    [
+     "Ende 1774 erreichte er Philadelphia, schwer krank.",
+     "Ende siebzehnhundertvierundsiebzig erreichte er Philadelphia, schwer krank."
+    ],
+    "Dort wurde er Redakteur einer Zeitschrift."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Franklin",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "London, 1774",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Philadelphia, Ende 1774"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Redakteur",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Pennsylvania Magazine",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Gesunder Menschenverstand",
+   "lines": [
+    "Viele Siedler hofften damals noch auf Versöhnung mit dem König.",
+    "Paine schrieb dagegen, in einfachen Worten für jeden.",
+    "Absurd sei es, dass eine Insel für immer einen Kontinent regiert.",
+    "Die Kolonien sollten eine freie Republik werden.",
+    "Das Heft hatte keine fünfzig Seiten, und kein Name stand darauf."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Der König",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "noch hoffen viele",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Common Sense wird laut vorgelesen"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Republik",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "unabhängig",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "< 50",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Seiten, anonym",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  In aller Munde",
+   "lines": [
+    [
+     "Immer wieder nachgedruckt, überall diskutiert.",
+     "Das Heft wurde immer wieder nachgedruckt und überall diskutiert."
+    ],
+    [
+     "Geschätzt: Zehntausende bis über 100 000 Stück.",
+     "Schätzungen reichen von Zehntausenden bis über hunderttausend Stück."
+    ],
+    [
+     "Im Juli 1776 erklärten die Kolonien ihre Unabhängigkeit.",
+     "Im Juli siebzehnhundertsechsundsiebzig erklärten die Kolonien ihre Unabhängigkeit."
+    ],
+    "Paines Heft hatte vielen den Weg dorthin bereitet."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Nachdruck",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "immer wieder",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "> 100 000?",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Schätzungen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Philadelphia, Juli 1776"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Der härteste Winter",
+   "lines": [
+    [
+     "Im Winter zog Paine mit der Armee durch New Jersey zurück.",
+     "Im Winter zog Paine mit der Armee auf dem Rückzug durch New Jersey."
+    ],
+    [
+     "19. Dezember 1776: Die amerikanische Krise erscheint.",
+     "Am neunzehnten Dezember siebzehnhundertsechsundsiebzig erschien seine Schrift Die amerikanische Krise."
+    ],
+    [
+     "Dies sind die Zeiten, die die Seelen der Menschen prüfen.",
+     "Sie begann: Dies sind die Zeiten, die die Seelen der Menschen prüfen."
+    ],
+    "Es heißt, George Washington ließ sie seinen Soldaten vorlesen.",
+    [
+     "Am 26. Dezember siegten sie bei Trenton.",
+     "Am sechsundzwanzigsten Dezember siegten sie bei Trenton."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Rückzug",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "New Jersey, 1776",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "19.12.1776",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Die amerikanische Krise",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Winter 1776: Soldaten hören die Krise"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Trenton",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "26. Dezember 1776",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Was bleibt",
+   "lines": [
+    [
+     "In Die Rechte des Menschen verteidigte er einfache Leute.",
+     "Später verteidigte Paine in Die Rechte des Menschen die einfachen Leute."
+    ],
+    [
+     "1809 starb er in New York, kaum jemand nahm Notiz.",
+     "Achtzehnhundertneun starb er in New York, kaum jemand nahm Notiz davon."
+    ],
+    [
+     "Seine Idee lebt: Das Volk bestimmt selbst, wie es regiert wird.",
+     "Doch seine Idee lebt weiter: Das Volk bestimmt selbst, wie es regiert wird."
+    ],
+    [
+     "Mit einem kleinen Heft alle überzeugen: Was schriebst du?",
+     "Wenn du mit einem kleinen Heft alle überzeugen müsstest, was schriebst du?"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1791",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Die Rechte des Menschen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "1809",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "New York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Das Volk",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "entscheidet selbst",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Mit einem kleinen Heft alle überzeugen:",
+        "style": "head",
+        "size": 30,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "Was schriebst du?",
+        "style": "head",
+        "size": 30,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 10. Januar erinnern wir an Thomas Paine.",
+     "und am zehnten Januar erinnern wir an Thomas Paine."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Paine",
+    "years": "1737 – 1809"
+   }
+  }
+ ]
+}

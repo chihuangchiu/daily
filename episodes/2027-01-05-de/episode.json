@@ -1,0 +1,507 @@
+{
+ "date": "2027-01-05",
+ "mmdd": "01.05",
+ "lang": "de",
+ "person": "George Washington Carver",
+ "event": "Todestag (1943, Tuskegee, Alabama)",
+ "title": "George Washington Carver: Über 300 Ideen aus der Erdnuss",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    [
+     "Er fand über 300 Verwendungen für die Erdnuss.",
+     "Er fand mehr als dreihundert Verwendungen für die Erdnuss."
+    ],
+    [
+     "Wer hat heute die Welt verändert? Der 5. Januar.",
+     "Wer hat heute die Welt verändert? Der fünfte Januar."
+    ],
+    [
+     "Am 5. Januar 1943 starb in Tuskegee, Alabama, ein Forscher:",
+     "Am fünften Januar neunzehnhundertdreiundvierzig starb in Tuskegee, Alabama, ein Forscher:"
+    ],
+    [
+     "George Washington Carver. Er half dem Süden, seine Böden zu retten.",
+     "George Washington Carver. Er half dem Süden, seine Böden zu retten."
+    ]
+   ],
+   "data": {
+    "hook": "Über 300 Ideen\nfür die Erdnuss",
+    "sub": "1943  ──  2027",
+    "sub_at": 2,
+    "name": "Carver",
+    "name_years": "G. W. Carver · um 1864 – 1943",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.29,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Gegen ein Pferd getauscht",
+   "lines": [
+    [
+     "Um 1864 kam er auf einer Farm in Missouri als Sklave zur Welt.",
+     "Um achtzehnhundertvierundsechzig kam er auf einer Farm in Missouri als Sklave zur Welt."
+    ],
+    "Als Baby wurde er mit seiner Mutter entführt;",
+    [
+     "Sein Besitzer tauschte ein Pferd gegen ihn ein,",
+     "sein Besitzer Moses Carver tauschte ein Pferd, um ihn zurückzuholen,"
+    ],
+    "doch seine Mutter wurde nie gefunden.",
+    "Moses und Susan Carver zogen ihn auf, und er liebte Pflanzen."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Eine kleine Farm in Missouri"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "1 Pferd",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "für ein entführtes Baby",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Pflanzen",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "seine große Liebe",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Abgewiesen",
+   "lines": [
+    [
+     "Mit etwa elf ging er allein fort, zur Schule nach Neosho.",
+     "Mit etwa elf Jahren ging er allein fort, zur Schule nach Neosho."
+    ],
+    "Ein College in Kansas wies ihn ab, weil er schwarz war.",
+    "Er studierte schließlich an der Iowa State,",
+    "als erster schwarzer Student dort;",
+    [
+     "1894 der Bachelor, 1896 der Master in Landwirtschaft.",
+     "Achtzehnhundertvierundneunzig der Bachelor, achtzehnhundertsechsundneunzig der Master in Landwirtschaft."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Mit 11",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "allein zur Schule",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "Abgewiesen",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "weil er schwarz war",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Ein Gewächshaus in Iowa State"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Müde Erde",
+   "lines": [
+    [
+     "1896 holte ihn Booker T. Washington nach Tuskegee;",
+     "Achtzehnhundertsechsundneunzig holte ihn Booker T. Washington nach Tuskegee in Alabama;"
+    ],
+    "Jahr für Jahr Baumwolle hatte die Böden im Süden ausgelaugt.",
+    "Carver lehrte die Bauern den Fruchtwechsel:",
+    [
+     "dazwischen Erdnüsse, Süßkartoffeln, Soja pflanzen.",
+     "dazwischen Erdnüsse, Süßkartoffeln und Sojabohnen pflanzen."
+    ],
+    [
+     "Das bringt Stickstoff zurück; die Baumwolle wächst besser.",
+     "Das bringt Stickstoff zurück, und die Baumwolle wächst wieder besser."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1896",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Tuskegee, Alabama",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Baumwolle und Erdnussreihen"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "Fruchtwechsel",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Erdnuss · Süßkartoffel · Soja",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Stickstoff",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "zurück in den Boden",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Eine Schule auf Rädern",
+   "lines": [
+    [
+     "Arme Bauern kamen nicht zur Schule – sie kam zu ihnen.",
+     "Viele arme Bauern konnten nicht zur Schule, also kam die Schule zu ihnen."
+    ],
+    [
+     "Im Mai 1906 rollte der Jesup-Wagen los,",
+     "Im Mai neunzehnhundertsechs rollte der Jesup-Wagen los,"
+    ],
+    "ein Pferdewagen voller Werkzeug und Saatgut;",
+    "er brachte den Unterricht direkt auf die Höfe der Bauern."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Arme Bauern",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "kein Weg zur Schule",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Die Schule auf Rädern, 1906"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Der Erdnussmann",
+   "lines": [
+    "Doch wohin mit all den Erdnüssen?",
+    [
+     "In seinem Labor fand er über 300 Verwendungen dafür,",
+     "In seinem Labor fand er mehr als dreihundert Verwendungen dafür,"
+    ],
+    [
+     "und rund 100 für Süßkartoffeln: von Mehl bis Tinte und Farbe.",
+     "und rund hundert für Süßkartoffeln: von Mehl bis Tinte und Farbe."
+    ],
+    [
+     "Am 21. Januar 1921 sprach er vor einem Kongressausschuss,",
+     "Am einundzwanzigsten Januar neunzehnhunderteinundzwanzig sprach er vor einem Kongressausschuss,"
+    ],
+    "zeigte seine Produkte und gewann die Abgeordneten für sich.",
+    "Seitdem nannte man ihn den Erdnussmann."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Erdnuss",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "und Süßkartoffel",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "300+",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Ideen aus der Erdnuss",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "100",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "aus der Süßkartoffel",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Vor dem Kongress, 1921"
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Erdnussmann",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Peanut Man",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Sein Vermächtnis",
+   "lines": [
+    [
+     "47 Jahre lang arbeitete er in Tuskegee;",
+     "Siebenundvierzig Jahre lang arbeitete er in Tuskegee;"
+    ],
+    "begraben wurde er neben Booker T. Washington.",
+    [
+     "Im Juli 1943 entstand an seinem Geburtsort ein Denkmal,",
+     "Im Juli neunzehnhundertdreiundvierzig entstand an seinem Geburtsort ein Nationalmonument,"
+    ],
+    "das erste in den USA für einen Schwarzen Amerikaner.",
+    "Was wirkt bei dir unscheinbar, und kann doch hundert Dinge?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "47 Jahre",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "in Tuskegee",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "1943",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Nationalmonument in Missouri",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Was wirkt bei dir unscheinbar,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "und kann doch hundert Dinge?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 5. Januar erinnern wir an George Washington Carver.",
+     "und am fünften Januar erinnern wir an George Washington Carver."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Carver",
+    "years": "um 1864 – 1943"
+   }
+  }
+ ]
+}

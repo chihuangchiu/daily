@@ -79,3 +79,4 @@
 | 2027-01-04 | Louis Braille | nacimiento (1809, Coupvray, Francia) |
 | 2027-01-05 | George Washington Carver | muerte (1943, Tuskegee, Alabama) |
 | 2027-01-06 | Samuel Morse | primera demostración de su telégrafo (1838, Speedwell, Morristown, Nueva Jersey) |
+| 2027-01-07 | Galileo Galilei | descubre las lunas de Júpiter (1610, Padua, Italia) |

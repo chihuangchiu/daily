@@ -1,0 +1,475 @@
+{
+ "date": "2027-01-09",
+ "mmdd": "01.09",
+ "lang": "es",
+ "person": "Karel Čapek",
+ "event": "nacimiento (1890, Malé Svatoňovice, Bohemia)",
+ "title": "Karel Čapek: la palabra robot nació en su obra | Hace 137 años",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "¡La palabra robot nació en una obra de teatro suya!",
+    [
+     "¿Quién cambió el mundo hoy? 9 de enero.",
+     "¿Quién cambió el mundo hoy? Nueve de enero."
+    ],
+    [
+     "Hace 137 años, el 9 de enero de 1890, en un pueblo de Bohemia,",
+     "Hace ciento treinta y siete años, el nueve de enero de mil ochocientos noventa, en un pueblo de Bohemia,"
+    ],
+    [
+     "nació el escritor checo Karel Capek.",
+     "nació el escritor checo Karel Chapek."
+    ]
+   ],
+   "data": {
+    "hook": "La palabra robot\nnació en su obra",
+    "sub": "1890  ──  2027",
+    "sub_at": 2,
+    "name": "Capek",
+    "name_years": "Karel Capek · 1890 – 1938",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.21,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  El hijo del médico",
+   "lines": [
+    "Era el menor de tres hermanos.",
+    "Su padre era el médico del pueblo,",
+    "y recorría las aldeas de la montaña para visitar a sus enfermos.",
+    "Su hermano mayor, Josef, sería pintor y escritor."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Un médico rural en Bohemia"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Josef",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "su hermano mayor, pintor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Los hermanos en París",
+   "lines": [
+    [
+     "En 1909 empezó a estudiar filosofía",
+     "En mil novecientos nueve empezó a estudiar filosofía"
+    ],
+    "en la Universidad Carolina de Praga.",
+    [
+     "Entre 1910 y 1911 viajó con Josef a Berlín y a París.",
+     "Entre mil novecientos diez y mil novecientos once viajó con Josef a Berlín y a París."
+    ],
+    [
+     "En 1915 obtuvo el doctorado,",
+     "En mil novecientos quince obtuvo el doctorado,"
+    ],
+    "y después trabajó toda su vida como periodista."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "París, 1910: los dos hermanos"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1915",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "doctorado y periodismo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Una palabra nueva",
+   "lines": [
+    [
+     "En 1920 escribió una obra de teatro: R.U.R.",
+     "En mil novecientos veinte escribió una obra de teatro, llamada erre, u, erre."
+    ],
+    "Trata de una fábrica que produce trabajadores artificiales.",
+    "Pero necesitaba un nombre para ellos,",
+    "y fue su hermano Josef quien le sugirió uno: robot.",
+    "Viene de la palabra checa robota,",
+    "el trabajo forzado que los siervos debían a sus señores."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "En el estudio de Josef"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "ROBOT",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "una idea de Josef",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "robota",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "trabajo forzado",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Los robots se rebelan",
+   "lines": [
+    [
+     "En enero de 1921 se estrenó",
+     "En enero de mil novecientos veintiuno se estrenó"
+    ],
+    "en el Teatro Nacional de Praga.",
+    [
+     "En la obra, los robots se rebelan contra sus creadores.",
+     "En la obra, los robots se rebelan contra los humanos que los crearon."
+    ],
+    [
+     "En 1922 llegó a Nueva York, y en 1924 a Tokio.",
+     "En mil novecientos veintidós llegó a Nueva York, y en mil novecientos veinticuatro a Tokio."
+    ],
+    "Pronto se tradujo a más de treinta idiomas,",
+    "y la palabra robot se quedó en el mundo entero."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "1921: los robots suben al escenario"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1922 – 1924",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "de Nueva York a Tokio",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "+30",
+        "style": "huge",
+        "size": 150,
+        "color": "red"
+       },
+       {
+        "text": "idiomas",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Una pluma contra los dictadores",
+   "lines": [
+    [
+     "En 1936 publicó La guerra de las salamandras,",
+     "En mil novecientos treinta y seis publicó La guerra de las salamandras,"
+    ],
+    "una sátira sobre unos animales explotados como mano de obra.",
+    [
+     "En 1937 estrenó La enfermedad blanca,",
+     "En mil novecientos treinta y siete estrenó La enfermedad blanca,"
+    ],
+    "sobre una epidemia y un dictador:",
+    "una advertencia contra el fascismo.",
+    [
+     "El 25 de diciembre de 1938,",
+     "El veinticinco de diciembre de mil novecientos treinta y ocho,"
+    ],
+    [
+     "murió de neumonía en Praga, a los 48 años.",
+     "murió de neumonía en Praga, a los cuarenta y ocho años."
+    ],
+    [
+     "En marzo de 1939, la Gestapo fue a detenerlo,",
+     "En marzo de mil novecientos treinta y nueve, la Gestapo fue a detenerlo,"
+    ],
+    "sin saber que llevaba meses muerto.",
+    [
+     "Su hermano Josef murió en el campo de Bergen-Belsen en 1945.",
+     "Su hermano Josef murió en el campo de Bergen-Belsen en mil novecientos cuarenta y cinco."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1936",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "La guerra de las salamandras",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1937",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "La enfermedad blanca",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Praga, otoño de 1938"
+       }
+      ],
+      "until": 7
+     },
+     {
+      "at": 7,
+      "items": [
+       {
+        "text": "1939",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "llega la Gestapo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 9
+     },
+     {
+      "at": 9,
+      "items": [
+       {
+        "text": "Josef",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Bergen-Belsen, 1945",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Su legado",
+   "lines": [
+    [
+     "Hoy hay robots en fábricas, hospitales y en el espacio.",
+     "Hoy los robots trabajan en fábricas, en hospitales y en el espacio."
+    ],
+    "Cada vez que decimos robot, usamos la palabra de su obra.",
+    "Y su obra nos sigue haciendo una pregunta:",
+    "si las máquinas lo hicieran todo, ¿qué nos quedaría a nosotros?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "ROBOT",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "fábricas, hospitales, espacio",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "R.U.R.",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "una palabra para el mundo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "La pregunta de hoy",
+        "style": "kicker"
+       },
+       {
+        "text": "Si las máquinas lo hicieran todo,",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "¿qué nos quedaría a nosotros?",
+        "style": "head",
+        "size": 32,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Esto es Quién cambió el mundo hoy,",
+    [
+     "y este 9 de enero, recordamos a Karel Capek.",
+     "y este nueve de enero, recordamos a Karel Chapek."
+    ],
+    "Si te gustó, suscríbete y compártela. ¡Nos vemos mañana!"
+   ],
+   "data": {
+    "name": "Capek",
+    "years": "1890 – 1938"
+   }
+  }
+ ]
+}

@@ -81,3 +81,4 @@
 | 2027-01-06 | Samuel Morse | primera demostración de su telégrafo (1838, Speedwell, Morristown, Nueva Jersey) |
 | 2027-01-07 | Galileo Galilei | descubre las lunas de Júpiter (1610, Padua, Italia) |
 | 2027-01-08 | Alfred Russel Wallace | nacimiento (1823, Usk, Gales) |
+| 2027-01-09 | Karel Čapek | nacimiento (1890, Malé Svatoňovice, Bohemia) |

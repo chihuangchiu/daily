@@ -1,0 +1,491 @@
+{
+ "date": "2027-01-10",
+ "mmdd": "01.10",
+ "lang": "pt",
+ "person": "Thomas Paine",
+ "event": "publicação de Senso Comum (1776, Filadélfia)",
+ "title": "Thomas Paine: o panfleto que ajudou a criar um país | Há 251 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Um panfleto fininho ajudou a criar um país inteiro!",
+    [
+     "Quem mudou o mundo hoje? 10 de janeiro.",
+     "Quem mudou o mundo hoje? Dez de janeiro."
+    ],
+    [
+     "Há 251 anos, em 10 de janeiro de 1776,",
+     "Há duzentos e cinquenta e um anos, em dez de janeiro de mil setecentos e setenta e seis,"
+    ],
+    "saía na Filadélfia um panfleto sem nome de autor: Senso Comum.",
+    "O autor era Thomas Paine, um inglês recém-chegado à América."
+   ],
+   "data": {
+    "hook": "Um panfleto fininho\najudou a criar um país",
+    "sub": "1776  ──  2027",
+    "sub_at": 2,
+    "name": "Paine",
+    "name_years": "Thomas Paine · 1737 – 1809",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.29,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  Uma vida de fracassos",
+   "lines": [
+    [
+     "Paine nasceu em 1737, em Thetford, na Inglaterra;",
+     "Paine nasceu em mil setecentos e trinta e sete, em Thetford, uma cidadezinha inglesa;"
+    ],
+    "o pai fazia espartilhos, e o filho aprendeu o ofício;",
+    "depois, virou fiscal de impostos;",
+    "mas perdeu o emprego, e o seu negócio também faliu;",
+    [
+     "aos 37 anos, parecia não ter conseguido nada na vida.",
+     "aos trinta e sete anos, parecia não ter conseguido nada na vida."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Thetford, uma cidadezinha inglesa"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Fiscal de impostos",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "sem emprego",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "37 anos",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "e quase nada",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Uma carta de Franklin",
+   "lines": [
+    [
+     "Em 1774, em Londres, ele conheceu Benjamin Franklin;",
+     "Em mil setecentos e setenta e quatro, em Londres, ele conheceu Benjamin Franklin;"
+    ],
+    [
+     "Franklin lhe deu uma carta de apresentação para a América;",
+     "Franklin o incentivou a ir para a América, com uma carta de apresentação;"
+    ],
+    [
+     "no fim de 1774, Paine chegou à Filadélfia,",
+     "no fim de mil setecentos e setenta e quatro, Paine chegou à Filadélfia,"
+    ],
+    "muito doente de tifo, pego no navio;",
+    "e as colônias já estavam em conflito com a Grã-Bretanha."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Benjamin Franklin",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "uma carta de apresentação",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Filadélfia, fim de 1774"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Colônias",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "em conflito com Londres",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Senso Comum",
+   "lines": [
+    "Muita gente ainda esperava fazer as pazes com o rei;",
+    "Paine escreveu o contrário, em palavras simples;",
+    [
+     "era absurdo uma ilha governar para sempre um continente,",
+     "dizia que era absurdo uma ilha governar para sempre um continente,"
+    ],
+    [
+     "as colônias deviam virar uma república independente;",
+     "e que as colônias deviam se separar e virar uma república independente;"
+    ],
+    "tudo em menos de cinquenta páginas."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Paz com o rei?",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "ou independência?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Uma ilha",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "governando um continente?",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Senso Comum, lido em voz alta"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Em toda parte",
+   "lines": [
+    "O panfleto foi reimpresso várias e várias vezes;",
+    [
+     "dezenas de milhares de cópias, talvez mais de cem mil;",
+     "foram dezenas de milhares de exemplares, talvez mais de cem mil;"
+    ],
+    "e ajudou a preparar o povo para a independência;",
+    "e em julho daquele ano, veio a Declaração de Independência."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Reimpresso",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "várias e várias vezes",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Dezenas de milhares",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "talvez mais de cem mil",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Filadélfia, julho de 1776"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  O inverno mais duro",
+   "lines": [
+    [
+     "Em dezembro, o exército recuava por Nova Jersey;",
+     "Mas em dezembro, o exército americano recuava por Nova Jersey;"
+    ],
+    "Paine marchava com os soldados, e escreveu um novo texto: A Crise;",
+    [
+     "saiu no dia 19, e começava assim:",
+     "saiu no dia dezenove, e começava assim:"
+    ],
+    "estes são os tempos que põem à prova a alma dos homens;",
+    [
+     "dizem que Washington mandou lê-lo às tropas antes do ataque;",
+     "conta-se que Washington mandou ler o texto às tropas antes de atacar;"
+    ],
+    [
+     "e em 26 de dezembro, eles venceram a batalha de Trenton.",
+     "e em vinte e seis de dezembro, eles venceram a batalha de Trenton."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Inverno de 1776: ouvindo A Crise"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "A Crise",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "19 de dezembro de 1776",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Trenton",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "26 de dezembro",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    [
+     "Depois, escreveu Os Direitos do Homem, pelas pessoas comuns;",
+     "Depois, escreveu Os Direitos do Homem, em defesa das pessoas comuns;"
+    ],
+    "na França, chegou a ser preso em Paris;",
+    [
+     "morreu em Nova York, em 1809, quase esquecido;",
+     "morreu em Nova York, em mil oitocentos e nove, quase esquecido;"
+    ],
+    [
+     "mas a ideia vive: o povo pode decidir como é governado.",
+     "mas a sua ideia continua viva: o povo pode decidir como é governado."
+    ],
+    "Com um só panfleto, o que você escreveria?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Os Direitos do Homem",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "1791 – 1792",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Preso em Paris",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "1793",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1809",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "Nova York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "O povo decide",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "como é governado",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Com um só panfleto,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "o que você escreveria?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 10 de janeiro, lembramos de Thomas Paine.",
+     "e neste dez de janeiro, lembramos de Thomas Paine."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Thomas Paine",
+    "years": "1737 – 1809"
+   }
+  }
+ ]
+}

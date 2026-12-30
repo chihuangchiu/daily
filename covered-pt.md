@@ -82,3 +82,4 @@
 | 2027-01-07 | Galileu Galilei | primeira observação das luas de Júpiter (1610, Pádua, Itália) |
 | 2027-01-08 | Alfred Russel Wallace | nascimento (1823, Usk, País de Gales) |
 | 2027-01-09 | Karel Čapek | nascimento (1890, Malé Svatoňovice, Boêmia) |
+| 2027-01-10 | Thomas Paine | publicação de Senso Comum (1776, Filadélfia) |

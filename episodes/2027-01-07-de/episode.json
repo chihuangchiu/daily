@@ -1,0 +1,496 @@
+{
+ "date": "2027-01-07",
+ "mmdd": "01.07",
+ "lang": "de",
+ "person": "Galileo Galilei",
+ "event": "entdeckt die Monde des Jupiter (1610, Padua)",
+ "title": "Galileo Galilei: Drei kleine Sterne verändern den Himmel",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Drei winzige Sterne stellten den ganzen Himmel auf den Kopf.",
+    [
+     "Wer hat heute die Welt verändert? Der 7. Januar.",
+     "Wer hat heute die Welt verändert? Der siebte Januar."
+    ],
+    [
+     "Am 7. Januar 1610, spätabends in Padua,",
+     "Am siebten Januar sechzehnhundertzehn, spätabends in Padua,"
+    ],
+    "richtete Galileo Galilei sein Fernrohr auf den Jupiter."
+   ],
+   "data": {
+    "hook": "Drei winzige Sterne\nstürzen den Himmel",
+    "sub": "1610  ──  2027",
+    "sub_at": 2,
+    "name": "Galilei",
+    "name_years": "Galileo Galilei · 1564 – 1642",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.27,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Lieber Mathematik",
+   "lines": [
+    [
+     "Geboren wurde er am 15. Februar 1564 in Pisa.",
+     "Geboren wurde er am fünfzehnten Februar fünfzehnhundertvierundsechzig in Pisa."
+    ],
+    "Sein Vater war Musiker und wollte, dass der Sohn Arzt wird.",
+    "Doch an der Universität packte ihn die Mathematik.",
+    [
+     "1592 wurde er Professor in Padua, für rund achtzehn Jahre.",
+     "Fünfzehnhundertzweiundneunzig wurde er Professor in Padua, für rund achtzehn Jahre."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1564",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Pisa",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Pisa im 16. Jahrhundert"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Padua",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "18 Jahre Professor",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Das Fernrohr",
+   "lines": [
+    [
+     "1609 hörte er von einem Fernrohr holländischer Brillenmacher.",
+     "Sechzehnhundertneun hörte er von einem Fernrohr holländischer Brillenmacher."
+    ],
+    "Er baute sofort ein eigenes, mit achtfacher Vergrößerung.",
+    "Im August führte er es in Venedig den Ratsherren der Republik vor.",
+    "Sein Lohn: ein doppeltes Gehalt und eine Stelle auf Lebenszeit.",
+    [
+     "Mit 20-fachem Rohr sah er Berge und Krater auf dem Mond.",
+     "Mit einem zwanzigfachen Rohr sah er bald Berge und Krater auf dem Mond."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1609",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Ein Rohr aus Holland",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Venedig, 1609"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "2×",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Gehalt, auf Lebenszeit",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "20×",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Berge und Krater auf dem Mond",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Drei kleine Sterne",
+   "lines": [
+    "An jenem Abend sah er neben dem Jupiter drei kleine Sterne,",
+    "in einer geraden Linie, zwei im Osten, einer im Westen.",
+    "In der nächsten Nacht standen alle drei östlich des Jupiter.",
+    [
+     "Am 10. Januar hatten sie sich verschoben, einer fehlte.",
+     "Am zehnten Januar hatten sie sich wieder verschoben, und einer fehlte."
+    ],
+    "Bald darauf tauchte sogar ein vierter auf.",
+    "Nach wenigen Tagen war ihm klar: Sie kreisen um den Jupiter!"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Drei kleine Sterne am Jupiter"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "Sie wandern",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "Nacht für Nacht",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "until": 5,
+      "items": [
+       {
+        "text": "4",
+        "style": "huge",
+        "size": 160,
+        "color": "red"
+       },
+       {
+        "text": "kleine Sterne",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Monde!",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Sie kreisen um den Jupiter",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Der Sternenbote",
+   "lines": [
+    [
+     "Im März 1610 erschien in Venedig sein Buch, der Sternenbote.",
+     "Im März sechzehnhundertzehn erschien in Venedig sein Buch, der Sternenbote."
+    ],
+    [
+     "Die Monde nannte er Mediceische Sterne.",
+     "Die vier Monde nannte er Mediceische Sterne, nach den Medici."
+    ],
+    [
+     "Großherzog Cosimo II. holte ihn als Hofmathematiker nach Florenz.",
+     "Großherzog Cosimo der Zweite holte ihn als Hofmathematiker nach Florenz."
+    ],
+    "Nicht alles am Himmel kreist um die Erde.",
+    "Das stützte Kopernikus, nach dem die Erde um die Sonne läuft."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Der Sternenbote, 1610"
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Medici",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "Hofmathematiker in Florenz",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Nicht alles",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "kreist um die Erde",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Der Prozess",
+   "lines": [
+    [
+     "1632 veröffentlichte er seinen Dialog über die zwei Weltsysteme.",
+     "Sechzehnhundertzweiunddreißig veröffentlichte er seinen Dialog über die zwei Weltsysteme."
+    ],
+    [
+     "1633 stellte ihn die Inquisition in Rom vor Gericht.",
+     "Sechzehnhundertdreiunddreißig stellte ihn die Inquisition in Rom vor Gericht."
+    ],
+    [
+     "Er musste widerrufen, dann Hausarrest in Arcetri.",
+     "Er musste widerrufen und lebte fortan unter Hausarrest in Arcetri bei Florenz."
+    ],
+    [
+     "Dort starb er am 8. Januar 1642,",
+     "Dort starb er am achten Januar sechzehnhundertzweiundvierzig,"
+    ],
+    "fast genau zweiunddreißig Jahre nach jener Nacht."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1632",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Dialog über die Weltsysteme",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "1633",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Vor der Inquisition",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Seine letzten Jahre in Arcetri"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Was bleibt",
+   "lines": [
+    [
+     "1992 gab Papst Johannes Paul II. zu: Das Urteil war ein Irrtum.",
+     "Neunzehnhundertzweiundneunzig gab Papst Johannes Paul der Zweite zu: Das Urteil war ein Irrtum."
+    ],
+    "Und heute heißen die vier Monde die Galileischen Monde.",
+    "Wenn niemand glaubt, was du siehst, sagst du es trotzdem?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1992",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Der Papst räumt den Irrtum ein",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 2,
+      "items": [
+       {
+        "text": "Galileische Monde",
+        "style": "huge",
+        "size": 64,
+        "color": "red"
+       },
+       {
+        "text": "Io · Europa · Ganymed · Kallisto",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Wenn niemand glaubt, was du siehst,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       },
+       {
+        "text": "sagst du es trotzdem?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 2
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 7. Januar erinnern wir an Galileo Galilei.",
+     "und am siebten Januar erinnern wir an Galileo Galilei."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Galilei",
+    "years": "1564 – 1642"
+   }
+  }
+ ]
+}

@@ -78,3 +78,4 @@
 | 2027-01-03 | Lucretia Mott | Geburtstag (1793, Nantucket, Massachusetts) |
 | 2027-01-04 | Louis Braille | Geburtstag (1809, Coupvray bei Paris) |
 | 2027-01-05 | George Washington Carver | Todestag (1943, Tuskegee, Alabama) |
+| 2027-01-06 | Samuel Morse | erste erfolgreiche Vorführung seines Telegrafen (1838, Speedwell, Morristown, New Jersey) |

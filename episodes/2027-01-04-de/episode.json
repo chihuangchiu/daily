@@ -1,0 +1,474 @@
+{
+ "date": "2027-01-04",
+ "mmdd": "01.04",
+ "lang": "de",
+ "person": "Louis Braille",
+ "event": "Geburtstag (1809, Coupvray)",
+ "title": "Louis Braille: Mit 15 öffnete er Blinden die Bücher",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Mit fünfzehn öffnete er blinden Menschen die Welt der Bücher.",
+    [
+     "Wer hat heute die Welt verändert? Der 4. Januar.",
+     "Wer hat heute die Welt verändert? Der vierte Januar."
+    ],
+    [
+     "Am 4. Januar 1809 kam in Coupvray ein Junge zur Welt:",
+     "Am vierten Januar achtzehnhundertneun kam in Coupvray östlich von Paris ein Junge zur Welt:"
+    ],
+    "Louis Braille. Seine sechs Punkte veränderten Millionen Leben."
+   ],
+   "data": {
+    "hook": "Mit 15 öffnete er\nBlinden die Bücher",
+    "sub": "1809  ──  2027",
+    "sub_at": 2,
+    "name": "Braille",
+    "name_years": "Louis Braille · 1809 – 1852",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.27,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Die Ahle des Vaters",
+   "lines": [
+    "Sein Vater war Sattler und hatte die Werkstatt im eigenen Haus;",
+    [
+     "Mit drei spielte Louis mit der Ahle, einem spitzen Lederwerkzeug,",
+     "Mit drei Jahren spielte Louis mit der Ahle, einem spitzen Lederwerkzeug,"
+    ],
+    "da rutschte sie ab und verletzte sein Auge;",
+    [
+     "Die Entzündung erfasste das andere Auge; mit fünf war er blind.",
+     "Die Entzündung erfasste auch das andere Auge; mit etwa fünf war er blind."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Die Sattlerwerkstatt des Vaters"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "Mit 3",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "die Ahle rutscht ab",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Mit 5",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "völlig blind",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Riesige, schwere Bücher",
+   "lines": [
+    [
+     "1819, mit zehn, bekam er ein Stipendium für Paris,",
+     "Achtzehnhundertneunzehn, mit zehn Jahren, bekam er ein Stipendium für Paris,"
+    ],
+    "an das Königliche Blindeninstitut, als jüngster Schüler;",
+    "Die Bücher dort hatten riesige, erhabene Buchstaben,",
+    "sie waren schwer, man las sie langsam;",
+    "und selbst schreiben konnte man damit nicht."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1819",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Paris, mit zehn Jahren",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Riesige Bücher mit Reliefbuchstaben"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Nicht schreiben",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "nur mühsam lesen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Punkte in der Nacht",
+   "lines": [
+    [
+     "1821 stellte Hauptmann Charles Barbier seine Nachtschrift vor:",
+     "Achtzehnhunderteinundzwanzig stellte Hauptmann Charles Barbier seine Nachtschrift vor:"
+    ],
+    "erhabene Punkte, damit Soldaten im Dunkeln lesen konnten,",
+    "ganz ohne Licht. Doch ein Zeichen hatte bis zu zwölf Punkte,",
+    "zu groß, um es mit einer Fingerkuppe zu ertasten;",
+    "Der zwölfjährige Louis beschloss: Das geht einfacher."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Nachtschrift für Soldaten"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "12 Punkte",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "zu groß für einen Finger",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Einfacher",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "dachte Louis",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Sechs Punkte",
+   "lines": [
+    "Jahrelang arbeitete er nachts mit einem Griffel;",
+    [
+     "1824, mit fünfzehn, war sein System fertig:",
+     "Achtzehnhundertvierundzwanzig, mit fünfzehn Jahren, war sein System fertig:"
+    ],
+    "sechs Punkte, zwei nebeneinander, drei übereinander;",
+    "Eine Fingerkuppe ertastet einen ganzen Buchstaben;",
+    [
+     "1829 veröffentlichte er seine Methode für Wörter und Musik,",
+     "Achtzehnhundertneunundzwanzig veröffentlichte er seine Methode für Wörter und Musik,"
+    ],
+    "und später wurde er selbst Lehrer an seiner Schule."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Sechs Punkte, in der Nacht"
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "6 Punkte",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "2 nebeneinander, 3 übereinander",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1829",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Wörter und Musik",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Verbotene Punkte",
+   "lines": [
+    [
+     "Doch 1840 verbot ein neuer Direktor seine Punktschrift,",
+     "Doch achtzehnhundertvierzig verbot ein neuer Direktor seine Punktschrift,"
+    ],
+    "Die Schüler nutzten sie heimlich weiter.",
+    [
+     "Erst 1844 wurde sie die offizielle Schrift der Schule;",
+     "Erst achtzehnhundertvierundvierzig wurde sie die offizielle Schrift der Schule;"
+    ],
+    "Braille litt viele Jahre an Tuberkulose,",
+    [
+     "am 6. Januar 1852 starb er, mit nur 43 Jahren.",
+     "am sechsten Januar achtzehnhundertzweiundfünfzig starb er, mit nur dreiundvierzig Jahren."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "Verboten",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "1840",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "1844",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "offizielle Schrift",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Ein Buch, mit den Fingern gelesen"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Sein Vermächtnis",
+   "lines": [
+    [
+     "1878 machte ein Kongress in Paris seine Schrift zum Standard;",
+     "Achtzehnhundertachtundsiebzig wählte ein internationaler Kongress in Paris seine Schrift zum Standard;"
+    ],
+    [
+     "1952 kam er ins Panthéon in Paris, seine Hände blieben in Coupvray;",
+     "Neunzehnhundertzweiundfünfzig kam er ins Panthéon in Paris, seine Hände blieben in Coupvray;"
+    ],
+    "Heute gibt es Braille in über hundert Sprachen.",
+    "Könntest du nicht sehen, welches Buch läsest du zuerst?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "1878",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Weltstandard",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Panthéon",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "die Hände in Coupvray",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 2
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "text": "100+",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Sprachen",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Könntest du nicht sehen,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "welches Buch läsest du zuerst?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 4. Januar erinnern wir an Louis Braille.",
+     "und am vierten Januar erinnern wir an Louis Braille."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Braille",
+    "years": "1809 – 1852"
+   }
+  }
+ ]
+}

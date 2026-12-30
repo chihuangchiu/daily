@@ -1,0 +1,493 @@
+{
+ "date": "2027-01-06",
+ "mmdd": "01.06",
+ "lang": "de",
+ "person": "Samuel Morse",
+ "event": "erste erfolgreiche Vorführung seines Telegrafen (1838, Speedwell, Morristown, New Jersey)",
+ "title": "Samuel Morse: Ein Maler macht Nachrichten blitzschnell",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Ein Maler machte Nachrichten schneller als Pferd und Schiff.",
+    [
+     "Wer hat heute die Welt verändert? Der 6. Januar.",
+     "Wer hat heute die Welt verändert? Der sechste Januar."
+    ],
+    [
+     "Am 6. Januar 1838, in einem Eisenwerk in New Jersey,",
+     "Am sechsten Januar achtzehnhundertachtunddreißig, in einem Eisenwerk in New Jersey,"
+    ],
+    "funktionierte zum ersten Mal der Telegraf von Samuel Morse."
+   ],
+   "data": {
+    "hook": "Schneller als\nPferd und Schiff",
+    "sub": "1838  ──  2027",
+    "sub_at": 2,
+    "name": "Morse",
+    "name_years": "Samuel F. B. Morse · 1791 – 1872",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.34,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 1  Der Maler",
+   "lines": [
+    [
+     "Geboren wurde er 1791 in Charlestown, Massachusetts.",
+     "Geboren wurde er siebzehnhunderteinundneunzig in Charlestown, Massachusetts."
+    ],
+    "Nach Yale lernte er in London Malerei.",
+    "Zurück in Amerika wurde er ein gefragter Porträtmaler.",
+    [
+     "1825 malte er in Washington den Marquis de Lafayette.",
+     "Achtzehnhundertfünfundzwanzig malte er in Washington den Marquis de Lafayette."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1791",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Charlestown, Massachusetts",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Morse, der Porträtmaler"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Lafayette",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "Washington, 1825",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 2  Ein Brief, zu langsam",
+   "lines": [
+    "Dort erreichte ihn ein Brief seines Vaters:",
+    "Seine Frau Lucretia war in New Haven gestorben.",
+    "Als er nach Hause kam, war sie schon begraben.",
+    "Nachrichten reisten damals nur so schnell wie Pferd und Schiff.",
+    [
+     "1832, auf einem Schiff zurück aus Europa,",
+     "Achtzehnhundertzweiunddreißig, auf einem Schiff zurück aus Europa,"
+    ],
+    "hörte er Gespräche über den Elektromagneten.",
+    "Seine Idee: Nachrichten mit Strom durch einen Draht schicken."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "text": "Zu spät",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Ein Brief aus New Haven",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "Pferd & Schiff",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "so schnell wie jede Nachricht",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Auf der Heimreise, 1832"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 3  Winter im Eisenwerk",
+   "lines": [
+    [
+     "1837 fand er einen jungen Partner, Alfred Vail;",
+     "Achtzehnhundertsiebenunddreißig fand er einen jungen Partner, Alfred Vail;"
+    ],
+    "dessen Familie gehörte das Eisenwerk Speedwell.",
+    "Dort lief nun rund drei Kilometer Draht um das Gebäude.",
+    "Alfreds Vater, ein Richter, schrieb eine Botschaft:",
+    "Wer geduldig wartet, verliert nicht.",
+    "Alfred sendete, Morse schrieb am anderen Ende mit, und es klappte!"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "Alfred Vail",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "sein junger Partner",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Eisenwerk Speedwell, New Jersey"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "3 km Draht",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "um das ganze Werk",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Es klappt!",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "6. Januar 1838",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 4  Punkte und Striche",
+   "lines": [
+    [
+     "Mit Vail schuf Morse einen Code aus kurzen und langen Signalen,",
+     "Mit Vail entwickelte Morse einen Code aus kurzen und langen Signalen,"
+    ],
+    "aus Punkten und Strichen.",
+    [
+     "Im Februar sah ihn in Washington sogar Präsident Van Buren.",
+     "Im Februar führten sie ihn in Washington vor, sogar vor Präsident Van Buren."
+    ],
+    "Doch der Kongress zögerte jahrelang.",
+    [
+     "Erst 1843 bewilligte er 30.000 Dollar",
+     "Erst achtzehnhundertdreiundvierzig bewilligte er dreißigtausend Dollar"
+    ],
+    "für eine Leitung nach Baltimore."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Ein Code aus Punkten und Strichen"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "1838",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Vorführung in Washington",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "text": "Jahre",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "des Wartens",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "30.000 $",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "für die erste Leitung",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 5  Die erste Fernleitung",
+   "lines": [
+    [
+     "Am 24. Mai 1844 saß Morse im Kapitol in Washington.",
+     "Am vierundzwanzigsten Mai achtzehnhundertvierundvierzig saß Morse im Kapitol in Washington."
+    ],
+    [
+     "Rund 60 Kilometer entfernt, in Baltimore, wartete Alfred Vail.",
+     "Rund sechzig Kilometer entfernt, in Baltimore, wartete Alfred Vail."
+    ],
+    "Er sandte einen Bibelvers:",
+    "What hath God wrought – was hat Gott gewirkt!",
+    "Vail schickte ihn zurück, die Leitung stand."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "24. Mai 1844",
+        "style": "huge",
+        "size": 90,
+        "color": "red"
+       },
+       {
+        "text": "Washington – Baltimore",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "What hath",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "God wrought",
+        "style": "huge",
+        "size": 80,
+        "color": "red",
+        "delay": 0.3
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "60 km",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "in einem Augenblick",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Kapitel 6  Was bleibt",
+   "lines": [
+    "Bald liefen Telegrafenleitungen durch ganz Amerika,",
+    "und noch zu seinen Lebzeiten erreichte ein Seekabel Europa.",
+    [
+     "Morse starb 1872 in New York, mit achtzig Jahren.",
+     "Morse starb achtzehnhundertzweiundsiebzig in New York, mit achtzig Jahren."
+    ],
+    "Käme eine Nachricht sofort an, wem würdest du zuerst schreiben?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Leitungen durch ganz Amerika"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "1872",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "New York",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Die Frage des Tages",
+        "style": "kicker"
+       },
+       {
+        "text": "Käme eine Nachricht sofort an,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       },
+       {
+        "text": "wem würdest du zuerst schreiben?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 3
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Das ist Wer hat heute die Welt verändert,",
+    [
+     "und am 6. Januar erinnern wir an Samuel Morse.",
+     "und am sechsten Januar erinnern wir an Samuel Morse."
+    ],
+    "Wenn's dir gefällt, abonniere und teile. Bis morgen!"
+   ],
+   "data": {
+    "name": "Morse",
+    "years": "1791 – 1872"
+   }
+  }
+ ]
+}

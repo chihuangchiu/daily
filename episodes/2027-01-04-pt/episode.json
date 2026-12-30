@@ -1,0 +1,429 @@
+{
+ "date": "2027-01-04",
+ "mmdd": "01.04",
+ "lang": "pt",
+ "person": "Louis Braille",
+ "event": "nascimento (1809, Coupvray, França)",
+ "title": "Louis Braille: aos 15 anos, abriu os livros para os cegos | Há 218 anos",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Aos quinze anos, ele deu aos cegos o dom da leitura!",
+    [
+     "Quem mudou o mundo hoje? 4 de janeiro.",
+     "Quem mudou o mundo hoje? Quatro de janeiro."
+    ],
+    [
+     "Há 218 anos, em 4 de janeiro de 1809,",
+     "Há duzentos e dezoito anos, em quatro de janeiro de mil oitocentos e nove,"
+    ],
+    "nascia Louis Braille, em Coupvray, perto de Paris,",
+    "cujos seis pontos mudaram a vida de milhões de cegos."
+   ],
+   "data": {
+    "hook": "Aos 15 anos,\nabriu os livros",
+    "sub": "1809  ──  2027",
+    "sub_at": 2,
+    "name": "Braille",
+    "name_years": "Louis Braille · 1809 – 1852",
+    "name_at": 3,
+    "image": "opening.png",
+    "image_shift": 0.27,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 1  A sovela",
+   "lines": [
+    "Seu pai fazia arreios para cavalos;",
+    [
+     "aos 3 anos, Louis brincava com a sovela do pai,",
+     "aos três anos, Louis brincava com a sovela do pai,"
+    ],
+    "quando a ferramenta escorregou e feriu seu olho;",
+    "a infecção passou para o outro olho,",
+    [
+     "e aos 5 anos ele já estava completamente cego.",
+     "e aos cinco anos ele já estava completamente cego."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "A oficina de arreios do pai"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "Cego",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "aos cinco anos",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 2  Livros pesados demais",
+   "lines": [
+    [
+     "Em 1819, aos 10 anos, ganhou uma bolsa",
+     "Em mil oitocentos e dezenove, aos dez anos, ele ganhou uma bolsa"
+    ],
+    "para o Instituto Real dos Jovens Cegos, em Paris;",
+    "lá, os poucos livros tinham letras em relevo, enormes e pesadas;",
+    "ler era lentíssimo, e escrever, impossível."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "1819",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Instituto Real, Paris",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Livros enormes de letras em relevo"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 3  Pontos no escuro",
+   "lines": [
+    [
+     "Em 1821, o capitão Charles Barbier visitou a escola,",
+     "Em mil oitocentos e vinte e um, o capitão Charles Barbier visitou a escola,"
+    ],
+    "trazendo a sua escrita noturna,",
+    "pontos em relevo para soldados lerem mensagens no escuro;",
+    [
+     "mas cada sinal tinha 12 pontos, grande demais para um dedo;",
+     "mas cada sinal tinha doze pontos, grande demais para a ponta de um dedo;"
+    ],
+    [
+     "Louis, com 12 anos, decidiu deixá-la mais simples.",
+     "Louis, com doze anos, decidiu deixá-la mais simples."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Escrita noturna para soldados"
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "12",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "pontos por sinal",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 4  Seis pontos",
+   "lines": [
+    "Durante anos, ele trabalhou à noite,",
+    [
+     "até que, em 1824, aos 15 anos, chegou à resposta:",
+     "até que, em mil oitocentos e vinte e quatro, aos quinze anos, chegou à resposta:"
+    ],
+    "apenas seis pontos, em duas colunas de três;",
+    "uma ponta de dedo sentia a letra inteira de uma só vez;",
+    [
+     "em 1829, publicou o método, para palavras e também para música.",
+     "em mil oitocentos e vinte e nove, publicou o método, para palavras e também para música."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "Seis pontos, feitos de madrugada"
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 4,
+      "items": [
+       {
+        "text": "6",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "pontos, uma letra",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1829",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "palavras e música",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 5  Proibido",
+   "lines": [
+    [
+     "Mas em 1840, um novo diretor proibiu o sistema,",
+     "Mas em mil oitocentos e quarenta, um novo diretor proibiu o sistema,"
+    ],
+    "e os alunos continuaram a usá-lo em segredo;",
+    [
+     "em 1844, a escola finalmente o adotou;",
+     "em mil oitocentos e quarenta e quatro, a escola finalmente o adotou;"
+    ],
+    "doente de tuberculose por muitos anos,",
+    [
+     "Louis Braille morreu em 6 de janeiro de 1852, aos 43 anos.",
+     "Louis Braille morreu em seis de janeiro de mil oitocentos e cinquenta e dois, aos quarenta e três anos."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 2,
+      "items": [
+       {
+        "text": "Proibido",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "usado em segredo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 2,
+      "until": 3,
+      "items": [
+       {
+        "text": "1844",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "a escola diz sim",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "43",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "anos de vida",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Capítulo 6  Até hoje",
+   "lines": [
+    [
+     "Em 1878, um congresso escolheu o braille como padrão mundial;",
+     "Em mil oitocentos e setenta e oito, um congresso em Paris escolheu o braille como padrão internacional;"
+    ],
+    [
+     "em 1952, seus restos foram levados ao Panteão de Paris,",
+     "em mil novecentos e cinquenta e dois, seus restos foram levados ao Panteão de Paris,"
+    ],
+    "mas suas mãos ficaram em Coupvray, a pedido da aldeia;",
+    "hoje, o braille existe em mais de cem línguas;",
+    [
+     "Se você não pudesse ver, que livro leria primeiro?",
+     "se você não pudesse ver, que livro leria primeiro?"
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "until": 1,
+      "items": [
+       {
+        "text": "1878",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "o padrão do mundo",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "until": 3,
+      "items": [
+       {
+        "text": "Panteão",
+        "style": "big",
+        "color": "red"
+       },
+       {
+        "text": "as mãos em Coupvray",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "until": 4,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "Um livro lido com os dedos"
+       }
+      ]
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "A pergunta de hoje",
+        "style": "kicker"
+       },
+       {
+        "text": "Se você não pudesse ver,",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       },
+       {
+        "text": "que livro leria primeiro?",
+        "style": "head",
+        "size": 34,
+        "color": "red",
+        "at": 4
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "Aqui é Quem mudou o mundo hoje,",
+    [
+     "e neste 4 de janeiro, lembramos de Louis Braille.",
+     "e neste quatro de janeiro, lembramos de Louis Braille."
+    ],
+    "Se gostou, inscreva-se e compartilhe. Até amanhã!"
+   ],
+   "data": {
+    "name": "Louis Braille",
+    "years": "1809 – 1852"
+   }
+  }
+ ]
+}

@@ -79,3 +79,4 @@
 | 2027-01-04 | Louis Braille | born (1809, Coupvray, France) | yes |
 | 2027-01-05 | George Washington Carver | died (1943, Tuskegee, Alabama) | yes |
 | 2027-01-06 | Samuel Morse | first successful demonstration of his electric telegraph (1838, Speedwell Ironworks, Morristown, New Jersey) | yes |
+| 2027-01-07 | Galileo Galilei | first saw the moons of Jupiter (1610, Padua, Italy) | yes |

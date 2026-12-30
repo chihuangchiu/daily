@@ -1,0 +1,417 @@
+{
+ "date": "2027-01-07",
+ "mmdd": "01.07",
+ "lang": "en",
+ "person": "Galileo Galilei",
+ "event": "first saw the moons of Jupiter (1610, Padua, Italy)",
+ "title": "Galileo: Three Tiny Stars That Overturned the Sky | 417 Years Ago",
+ "footer": "",
+ "scenes": [
+  {
+   "template": "title",
+   "lines": [
+    "Three tiny stars overturned the whole sky.",
+    [
+     "Who changed the world today? January 7.",
+     "Who changed the world today? January seventh."
+    ],
+    [
+     "417 years ago tonight, on January 7, 1610,",
+     "Four hundred seventeen years ago tonight, on January seventh, sixteen ten,"
+    ],
+    "in Padua, a professor aimed his homemade telescope at Jupiter.",
+    "His name was Galileo Galilei."
+   ],
+   "data": {
+    "hook": "Three tiny stars\noverturned the sky",
+    "sub": "1564  ──  1642",
+    "sub_at": 2,
+    "name": "Galileo",
+    "name_years": "Galileo Galilei · 1564 – 1642",
+    "name_at": 4,
+    "image": "opening.png",
+    "image_shift": 0.27,
+    "video": "opening.mp4",
+    "video_secs": 5,
+    "video_align": "end"
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 1  Medicine or math",
+   "lines": [
+    [
+     "Galileo was born in Pisa, Italy, in 1564;",
+     "Galileo was born in Pisa, Italy, in fifteen sixty-four;"
+    ],
+    [
+     "His father, a musician, sent him to study medicine,",
+     "His father, a musician, sent him to the University of Pisa to study medicine,"
+    ],
+    "but he fell in love with mathematics instead;",
+    [
+     "By 1592, he taught math at the University of Padua,",
+     "By fifteen ninety-two, he was teaching mathematics at the University of Padua,"
+    ],
+    "where he would stay for about eighteen years."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img1.png",
+        "caption": "Pisa in the 1580s"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "text": "1592",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "Professor at Padua",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 2  A spyglass from Holland",
+   "lines": [
+    [
+     "In 1609, he heard about a new Dutch invention,",
+     "In sixteen oh nine, he heard about a new Dutch invention,"
+    ],
+    "a spyglass, so he built his own;",
+    [
+     "That August, he showed his 8× telescope to Venice's lawmakers,",
+     "That August, he showed his eight-power telescope to the lawmakers of Venice,"
+    ],
+    "and Venice doubled his salary and gave him his post for life."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "8×",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "A homemade spyglass",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "items": [
+       {
+        "type": "image",
+        "src": "img2.png",
+        "caption": "Venice, 1609"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 3  Mountains on the Moon",
+   "lines": [
+    "By late that year, his new telescope magnified twenty times;",
+    "He turned it to the Moon,",
+    "and saw mountains and craters, not a perfect, smooth sphere."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "text": "20×",
+        "style": "huge",
+        "size": 130,
+        "color": "red"
+       },
+       {
+        "text": "A sharper telescope",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 1
+     },
+     {
+      "at": 1,
+      "items": [
+       {
+        "text": "Mountains",
+        "style": "huge",
+        "size": 110,
+        "color": "red"
+       },
+       {
+        "text": "on the Moon",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 4  Three little stars",
+   "lines": [
+    [
+     "Then came the night of January 7, 1610;",
+     "Then came the night of January seventh, sixteen ten;"
+    ],
+    "Beside Jupiter, Galileo saw three small stars, lined up in a row,",
+    "two on one side, one on the other;",
+    "The next night, all three had moved to the same side;",
+    "Night after night they shifted, and then a fourth one appeared;",
+    [
+     "Within a week, he knew: they were circling Jupiter.",
+     "Within about a week, he understood: they were circling Jupiter."
+    ]
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img3.png",
+        "caption": "Three little stars by Jupiter"
+       }
+      ],
+      "until": 3
+     },
+     {
+      "at": 3,
+      "until": 5,
+      "items": [
+       {
+        "text": "• • ◯ •",
+        "style": "huge",
+        "size": 100,
+        "color": "red"
+       },
+       {
+        "text": "They kept moving",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "4",
+        "style": "huge",
+        "size": 140,
+        "color": "red"
+       },
+       {
+        "text": "Moons of Jupiter",
+        "style": "head",
+        "delay": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 5  The Starry Messenger",
+   "lines": [
+    [
+     "In March 1610, he published a short book in Venice:",
+     "In March sixteen ten, he published a short book in Venice:"
+    ],
+    "The Starry Messenger;",
+    "He named the moons after the Medici family,",
+    [
+     "and the Grand Duke made him court mathematician in Florence;",
+     "and the Grand Duke made him court mathematician and philosopher in Florence;"
+    ],
+    [
+     "It showed that not everything circles the Earth,",
+     "His discovery showed that not everything in the sky circles the Earth,"
+    ],
+    "just as Copernicus had said."
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img4.png",
+        "caption": "The Starry Messenger in print"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "Not everything",
+        "style": "title",
+        "color": "red"
+       },
+       {
+        "text": "circles the Earth",
+        "style": "title",
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "template": "stack",
+   "chapter": "Chapter 6  His legacy",
+   "lines": [
+    [
+     "In 1632, he defended Copernicus in a famous book;",
+     "In sixteen thirty-two, he defended Copernicus in a famous book;"
+    ],
+    [
+     "In 1633, the Inquisition forced him to take it back;",
+     "In sixteen thirty-three, the Inquisition forced him to take it back;"
+    ],
+    "He spent his last years under house arrest near Florence;",
+    [
+     "He died on January 8, 1642;",
+     "He died on January eighth, sixteen forty-two;"
+    ],
+    [
+     "In 1992, the Pope admitted the Church had erred;",
+     "In nineteen ninety-two, the Pope admitted the Church had erred;"
+    ],
+    "Today, those four worlds are called the Galilean moons;",
+    "If no one believed what you saw, would you still say it?"
+   ],
+   "data": {
+    "phases": [
+     {
+      "at": 0,
+      "items": [
+       {
+        "type": "image",
+        "src": "img5.png",
+        "caption": "His last years at Arcetri"
+       }
+      ],
+      "until": 4
+     },
+     {
+      "at": 4,
+      "items": [
+       {
+        "text": "1992",
+        "style": "huge",
+        "size": 120,
+        "color": "red"
+       },
+       {
+        "text": "The Church admits its error",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 5
+     },
+     {
+      "at": 5,
+      "items": [
+       {
+        "text": "Io · Europa",
+        "style": "huge",
+        "size": 80,
+        "color": "red"
+       },
+       {
+        "text": "Ganymede · Callisto",
+        "style": "head",
+        "delay": 0.4
+       }
+      ],
+      "until": 6
+     },
+     {
+      "at": 6,
+      "items": [
+       {
+        "text": "Today's question",
+        "style": "kicker"
+       },
+       {
+        "text": "If no one believed what you saw,",
+        "style": "head",
+        "color": "red",
+        "size": 32,
+        "at": 6
+       },
+       {
+        "text": "would you still say it?",
+        "style": "head",
+        "color": "red",
+        "size": 32,
+        "at": 6
+       }
+      ],
+      "bg": {
+       "char": "？",
+       "color": "red"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "template": "end",
+   "lines": [
+    "This is Who Changed the World Today,",
+    [
+     "and on January 7, we remember Galileo Galilei.",
+     "and on January seventh, we remember Galileo Galilei."
+    ],
+    "If you enjoyed this story, subscribe and share. See you tomorrow!"
+   ],
+   "data": {
+    "name": "Galileo",
+    "years": "1564 – 1642"
+   }
+  }
+ ]
+}

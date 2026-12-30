@@ -77,3 +77,4 @@
 | 2027-01-02 | Rudolf Clausius | Geburtstag (1822, Köslin, Pommern) |
 | 2027-01-03 | Lucretia Mott | Geburtstag (1793, Nantucket, Massachusetts) |
 | 2027-01-04 | Louis Braille | Geburtstag (1809, Coupvray bei Paris) |
+| 2027-01-05 | George Washington Carver | Todestag (1943, Tuskegee, Alabama) |

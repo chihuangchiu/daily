@@ -48,9 +48,14 @@ end 場景旁白依序：
 ## 人物與共用
 - 中文版選題：優先台灣歷史，其次影響世界的偉人（RUNBOOK 第 2 步的規則）。
 - 英文版：中文主角不是台灣人 → 共用同一位人物；中文主角是台灣人 → 從全世界另選一位在 D 的月日出生、過世或做出關鍵事蹟、對世界有正面影響、全球觀眾認得的人物（兩個來源查證；不可重複 covered-en.md 一年內的人物，也不可和範圍內任何頻道已排定的人物重複）。
-- 西、葡、日、德文版：人物和故事一律和同一天的英文版相同，翻寫成該語言的自然說法，事實、日期、數字不增不減。
-- 同一位人物的圖片與開場片段（opening.png、start.png、img1–img5.png、opening.mp4）所有語言共用，不另外產圖、不另花 Calywood。圖片不存在 git，所以同一個 D 要在同一次執行裡依序做完：中文 → 英文 → 西 → 葡 → 日 → 德；若圖片已不在，就照 4b–4e 重做一次再給所有語言用。
-- 選題盡量換領域：避免連續同一領域（看 covered.md 最近幾集，也看範圍內這次已選的人物），輪換科學、醫學、人權、探險、文學、音樂、科技、法治民主等領域。
+- 西、葡、德文版：人物和故事一律和同一天的英文版相同，翻寫成該語言的自然說法，事實、日期、數字不增不減。
+- 日文版（Nathan 2027-01-01 起）：像中文版優先台灣一樣，日文版優先「改變日本的偉人」，依序：
+  1. 同一天中文或英文版的主角就是日本人（或主要事蹟在日本）→ 日文版共用那位人物與圖片、開場片段，不另花 Calywood。
+  2. 否則找一位在 D 的月日出生、過世或做出關鍵事蹟的日本人物，對日本（或世界）有長遠正面影響，日本觀眾認得；偉人規則同 RUNBOOK 第 2 步，兩個來源查證；不可重複 covered-ja.md 一年內的人物，也不可和範圍內任何頻道已排定或這次已選的人物重複。領域以科學、醫學、教育、文學、藝術、音樂、產業與發明、社會改革、探險等為佳；不選以軍事、戰爭、殖民統治或對外擴張為主要功績的人物（例如軍人、殖民地官員），也不選在世的政治人物，避免在其他國家觀眾間引起爭議。找到就另做日文版（下一點）。
+  3. 找不到合適的日本人物 → 照舊和英文版相同人物（翻寫英文版）。
+- 日文版另選日本人物時：直接用日文寫稿（仍照 D-ja 範本的場景與 phase 結構、約 950 字），所有圖片與開場片段另做（4b–4e，Calywood 同樣用 minimax，多一筆約 NT$15），存在 episodes/D-ja，不和其他語言共用；德文版照常用英文版人物，從 episodes/D-en 複製圖片，不要拿 D-ja 的圖。選日本人物前先 git pull 看最新的 covered-ja.md。
+- 同一位人物的圖片與開場片段（opening.png、start.png、img1–img5.png、opening.mp4）用到這位人物的所有語言共用，不另外產圖、不另花 Calywood。圖片不存在 git，所以同一個 D 要在同一次執行裡依序做完：中文 → 英文 → 西 → 葡 → 日 → 德；若圖片已不在，就照 4b–4e 重做一次再給所有語言用。
+- 選題盡量換領域：避免連續同一領域（看 covered.md 最近幾集（日文版另選時看 covered-ja.md），也看範圍內這次已選的人物），輪換科學、醫學、人權、探險、文學、音樂、科技、法治民主等領域。
 - Calywood 拒絕：「偵測為含真人臉部」→ 開場圖照 RUNBOOK「Calywood refusals」改畫成更明顯的手繪；同一位現代名人連續 3 次「copyright restrictions」→ 改選另一位人物（以約 1980 年前過世、非當代名人為佳）。
 
 ## 各語言的程式與寫法（細節照 RUNBOOK 第 0b、0c、E、S、P/J/D 節；範本是 episodes 裡最近一天的 D、D-en、-es、-pt、-ja、-de）
@@ -103,11 +108,11 @@ end 場景旁白依序：
 - YouTube：content 只放文章（不含標題行），hashtag 行最前面加 #Shorts；settings：title=影片標題 + " #Shorts"（100 字內）、type=public、selfDeclaredMadeForKids=no、tags 5–6 個：Shorts、該語言的「歷史上的今天」與頻道名（中：歷史上的今天、今天誰改變了世界；英：On This Day、Who Changed the World Today；西：Un día como hoy、Quién cambió el mundo hoy；葡：Um dia como hoje、Quem mudou o mundo hoje；日：今日は何の日、今日世界を変えたのは誰；德：An diesem Tag、Wer hat heute die Welt verändert）、人物名、1–2 個主題。
 - 排程後用 postsListTool 確認每則都在、時間與頻道正確；若一次呼叫只成功一則，先查清單再補缺的那一則，不要重複排。
 - 上傳方式：把影片放到 chihuangchiu/daily 的暫存分支 media（分支上只多這一個 mp4），用 `https://raw.githubusercontent.com/chihuangchiu/daily/media/<檔名>` 給 Postiz uploadFromUrlTool，成功後立刻讓 media 分支回到只剩 README.md，再做下一支。用一般 push：`git clone --depth 1 -b media https://github.com/chihuangchiu/daily.git` 到暫存資料夾，加入 mp4 後 commit、`git push origin media`；上傳完 `git rm` 該 mp4、commit、`git push origin media`。Nathan 已於 2026-10-17 同意這樣短暫公開影片。上傳後若又重做影片，要重新推送並重新上傳。
-- 每個語言的 YT 與 FB 都排好後，記進對應的 covered.md、covered-en.md、covered-es.md、covered-pt.md、covered-ja.md、covered-de.md，連同 episode.json、post.txt 推上 main（不要提交 mp4、wav、png 或 check 檔）。結束前把這次的實測字數與長度補進 RUNBOOK 0b。
+- 每個語言的 YT 與 FB 都排好後，記進對應的 covered.md、covered-en.md、covered-es.md、covered-pt.md、covered-ja.md（日文版另選日本人物時，event 欄最後加「（日本選題）」）、covered-de.md，連同 episode.json、post.txt 推上 main（不要提交 mp4、wav、png 或 check 檔）。結束前把這次的實測字數與長度補進 RUNBOOK 0b。
 - 已排程的貼文若要換影片：有 deleteUnpublishedPost 就刪掉舊的再排新的；沒有就把新版排成草稿（type draft），請 Nathan 刪舊的、把草稿改成排程，絕不讓同一頻道同一天有兩則排程中的貼文。
 
 ## 安全原則
 沒通過 RUNBOOK 檢查的影片絕不排程。產圖或片段失敗照上面停止。其他步驟失敗（包括上傳到 media 分支被拒、Postiz 抓不到檔），那一支就用 SendUserFile 把影片（status: proactive）和 post.txt 傳給 Nathan，說明原因，請他在 Postiz 上傳後回覆，再由你排程；這次執行停在這裡。（例外：某一種語言的語音做不出來時只跳過那個語言。）
 
 ## 完成後
-只要這次有製作或補排任何東西，就用 SendUserMessage 傳一則簡短中文訊息給 Nathan，逐日列出範圍內每一天的狀態，按語言分開寫（中文 FB＋YT、日 YT＋FB、德 YT＋FB、葡 YT＋FB、英 YT＋FB、西 YT＋FB，各附當地發布時間與台北時間）。原本就排好的日子一行帶過；這次新做或補排的寫：人物、鉤子那一句、標題、長度、每個頻道的 Postiz 預覽連結；每位人物附 Calywood 花費與用的模型（MiniMax，或改用 Seedance 的原因）、英文是「共用中文版人物」還是「另選世界人物」、開場圖是「照片當臉部參考」還是「背影版」（用了照片就附 Commons 檔案頁與授權）、開場片段的動作、章節圖幾張（各畫什麼）、主要來源、刪掉或不確定的內容；哪幾支用 Gemini 語音、哪幾支改用本機語音；片尾訂閱分享句若因長度省略也要寫。範圍很長時，每做完一整天（6 種語言）就先用 SendUserMessage 傳那一天的結果，最後再傳一則總結。最後提醒他每則貼文在發布前都可以到 Postiz 刪除。若這次沒做完整個範圍（時間不夠或執行中斷），總結裡寫明還缺哪幾天，那些會由之後每晚的檢查補上。
+只要這次有製作或補排任何東西，就用 SendUserMessage 傳一則簡短中文訊息給 Nathan，逐日列出範圍內每一天的狀態，按語言分開寫（中文 FB＋YT、日 YT＋FB、德 YT＋FB、葡 YT＋FB、英 YT＋FB、西 YT＋FB，各附當地發布時間與台北時間）。原本就排好的日子一行帶過；這次新做或補排的寫：人物、鉤子那一句、標題、長度、每個頻道的 Postiz 預覽連結；每位人物附 Calywood 花費與用的模型（MiniMax，或改用 Seedance 的原因）、英文是「共用中文版人物」還是「另選世界人物」、日文是「共用英文版人物」「共用中文版人物」還是「另選日本人物」（另選時 Calywood 花費分開列）、開場圖是「照片當臉部參考」還是「背影版」（用了照片就附 Commons 檔案頁與授權）、開場片段的動作、章節圖幾張（各畫什麼）、主要來源、刪掉或不確定的內容；哪幾支用 Gemini 語音、哪幾支改用本機語音；片尾訂閱分享句若因長度省略也要寫。範圍很長時，每做完一整天（6 種語言）就先用 SendUserMessage 傳那一天的結果，最後再傳一則總結。最後提醒他每則貼文在發布前都可以到 Postiz 刪除。若這次沒做完整個範圍（時間不夠或執行中斷），總結裡寫明還缺哪幾天，那些會由之後每晚的檢查補上。

@@ -648,6 +648,11 @@ check passes). Copy opening.png/start.png/img1/img2/opening.mp4 from `episodes/D
 - post.txt starts `Título: …`; record in `covered-es.md`; media file `D-es.mp4`.
 
 ## P/J/D. Portuguese, Japanese and German channels (Nathan 2026-10-22)
+**Japanese subject rule changed (Nathan 2027-01-01): see ROUTINE.md 「人物與共用」.** The Japanese channel prefers a
+Japanese person who changed Japan (like the Chinese channel prefers Taiwan): share the zh/en subject if that person is
+Japanese; otherwise pick a Japanese person tied to D's month/day (no figures known mainly for war, colonial rule or
+expansion; no living politicians), with its own pictures and clip in `episodes/D-ja`; only if none fits, use the English
+subject as below. German keeps the English subject and copies pictures from `episodes/D-en`, never `D-ja`.
 Same person and story as the English video of D, 06:00 Taipei on D (`(D−1)T22:00:00Z`), each on its own YouTube channel:
 - Portuguese "Quem mudou o mundo hoje?" `cmviqybpp000ws67knh5z6wzo` — `episodes/D-pt`, `"lang": "pt"` (Kokoro pf_dora via
   sherpa-onnx, espeak pt-br; Brazilian Portuguese). Header "Quem mudou o mundo hoje?", kicker "Um dia como hoje".
